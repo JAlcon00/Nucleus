@@ -719,4 +719,4 @@ Evidencia: rama `SCRUM-14-fase-i`, PR #50, sobre `main` @ `84d4b90`. Terminadas 
   - Las pruebas de UI ya no corren siempre a mediodía, sino a la hora real. Si una corrida cruza la medianoche real, "hoy" pasa al día siguiente del fijado a mitad de una prueba.
   - El Apple Watch recibe las horas desplazadas del iPhone: con la fecha fija su descanso no cuadra. Sólo pasa en un iPhone real con el reloj; las pruebas de UI no conectan el reloj.
 
-Evidencia: rama `SCRUM-188-fecha-fija-avanza`, sobre `main` @ `025272d`. Terminada el 2026-11-29.
+Evidencia: rama `SCRUM-188-fecha-fija-avanza`, PR #53, sobre `main` @ `025272d`. Terminada el 2026-11-29.
