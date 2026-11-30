@@ -1,7 +1,7 @@
 # mvp-plan.md — Tablero activo de Nucleus
 
 > **Fuente:** Jira `creadevs.atlassian.net`, proyecto **SCRUM** (épica del POC: SCRUM-180).
-> **Actualizado:** 2026-11-10 (Fase I en revisión por el PR #50; Fase H en `main` por el PR #48, sin el mapa de SCRUM-229; Fases F y G en `main` por los PR #42 y #41, con los gates en dispositivo pendientes, SCRUM-251 y SCRUM-261).
+> **Actualizado:** 2026-11-29 (SCRUM-301, el peso con decimales, en revisión por el PR #__). Antes, 2026-11-10 (Fase I en revisión por el PR #50; Fase H en `main` por el PR #48, sin el mapa de SCRUM-229; Fases F y G en `main` por los PR #42 y #41, con los gates en dispositivo pendientes, SCRUM-251 y SCRUM-261).
 > **Lo terminado** hasta el 2026-11-02 está congelado en [`docs/archivo/mvp-plan-2026-10.md`](docs/archivo/mvp-plan-2026-10.md): el POC (F-01 a F-07, bloques 0 a 13), UX, IA, feedback y las Fases B, C y D, más la deuda. Ahí siguen la evidencia y los criterios de cada historia. No se edita: se cita.
 > **Regla:** mientras quede un `[ ]` en la sección 1, **no se trabaja ninguna historia P1/P2 de `backlog.md`**.
 
@@ -83,6 +83,7 @@ Son de historias ya finalizadas en Jira; casi todas se hacen en una sola sesión
 | SCRUM-276 | En el iPhone durante un entrenamiento real: "está ocupada", "¿por qué este peso?" y "me duele" con una mano entre series; el descanso no se detiene; con letra grande y Reduce Transparency. |
 | SCRUM-277 | Leer el consentimiento y la nota de Perfil en el iPhone (claro, oscuro y letra grande) y confirmar que dice lo que App Review espera. |
 | SCRUM-273 | En el simulador con la llave (SCRUM-201): armar un plan y hacer 3 preguntas al entrenador; en Perfil › Uso de la IA, que los números sean razonables. |
+| SCRUM-301 | En el iPhone, en un entrenamiento: escribir 102.25 con letra grande y ver que cabe entre [−] y [+]; VoiceOver dice el peso con su unidad. |
 
 ## 3. Lo que sigue
 
@@ -180,6 +181,7 @@ Una línea por historia terminada después del 2026-11-02: `SCRUM-XX · título 
 - SCRUM-273 · PR-I004 Medir tokens y latencia de cada llamada a la IA · PR #50 · 2026-11-09 ([detalle](docs/archivo/mvp-plan-2026-11.md#fase-i-en-un-solo-pr-pr-50))
 - SCRUM-275 · PR-I006 Hablar con el entrenador desde Hoy · PR #50 · 2026-11-09 ([detalle](docs/archivo/mvp-plan-2026-11.md#fase-i-en-un-solo-pr-pr-50))
 - SCRUM-276 · PR-I007 El entrenador durante el entrenamiento · PR #50 · 2026-11-09 ([detalle](docs/archivo/mvp-plan-2026-11.md#fase-i-en-un-solo-pr-pr-50))
+- SCRUM-301 · Bug (P0): el peso con decimales se ve tal cual al entrenar · PR #__ · 2026-11-29 ([detalle](docs/archivo/mvp-plan-2026-11.md#scrum-301--bug-p0-el-peso-con-decimales-se-ve-tal-cual-al-entrenar))
 
 ---
 
