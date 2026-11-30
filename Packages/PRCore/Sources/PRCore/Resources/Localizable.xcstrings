@@ -1872,6 +1872,150 @@
       "localizations" : {
         "en" : { "stringUnit" : { "state" : "translated", "value" : "The AI didn't respond: I answered with the on-device interpreter." } }
       }
+    },
+    "press de pecho" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "chest presses" } }
+      }
+    },
+    "press por encima de la cabeza" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "overhead presses" } }
+      }
+    },
+    "remos" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "rows" } }
+      }
+    },
+    "jalones y dominadas" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "pulldowns and pull-ups" } }
+      }
+    },
+    "sentadillas y prensa" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "squats and leg presses" } }
+      }
+    },
+    "peso muerto y bisagras de cadera" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "deadlifts and hip hinges" } }
+      }
+    },
+    "zancadas" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "lunges" } }
+      }
+    },
+    "extensiones de pierna" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "leg extensions" } }
+      }
+    },
+    "curls de pierna" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "leg curls" } }
+      }
+    },
+    "patadas de glúteo" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "glute kickbacks" } }
+      }
+    },
+    "elevaciones laterales" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "lateral raises" } }
+      }
+    },
+    "extensiones de hombro" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "shoulder extensions" } }
+      }
+    },
+    "curls de bíceps" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "biceps curls" } }
+      }
+    },
+    "extensiones de tríceps" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "triceps extensions" } }
+      }
+    },
+    "elevaciones de talones" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "calf raises" } }
+      }
+    },
+    "abdominales de flexión" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "crunches" } }
+      }
+    },
+    "extensiones de espalda" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "back extensions" } }
+      }
+    },
+    "rotaciones de tronco" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "trunk rotations" } }
+      }
+    },
+    "paseos con peso" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "loaded carries" } }
+      }
+    },
+    "ejercicios de cardio" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "cardio work" } }
+      }
+    },
+    "ejercicios de movilidad" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "mobility drills" } }
+      }
+    },
+    "poses" : {
+      "comment" : "Patrón de movimiento, en plural y a media oración",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "posing" } }
+      }
+    },
+    "Cuidamos tu %@: quitamos %@, que es lo que más suele cargar esa zona." : {
+      "comment" : "Por qué tu plan: una zona con restricción y los movimientos que se quitan",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "We look after your %1$@: we leave out %2$@, which load that area the most." } }
+      }
+    },
+    "Cuidamos tu %@: quitamos %@, que es lo que más suele cargar esas zonas." : {
+      "comment" : "Por qué tu plan: varias zonas con restricción y los movimientos que se quitan",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "We look after your %1$@: we leave out %2$@, which load those areas the most." } }
+      }
     }
   },
   "version" : "1.0"

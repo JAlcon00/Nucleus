@@ -180,6 +180,7 @@ Una línea por historia terminada después del 2026-11-02: `SCRUM-XX · título 
 - SCRUM-273 · PR-I004 Medir tokens y latencia de cada llamada a la IA · PR #50 · 2026-11-09 ([detalle](docs/archivo/mvp-plan-2026-11.md#fase-i-en-un-solo-pr-pr-50))
 - SCRUM-275 · PR-I006 Hablar con el entrenador desde Hoy · PR #50 · 2026-11-09 ([detalle](docs/archivo/mvp-plan-2026-11.md#fase-i-en-un-solo-pr-pr-50))
 - SCRUM-276 · PR-I007 El entrenador durante el entrenamiento · PR #50 · 2026-11-09 ([detalle](docs/archivo/mvp-plan-2026-11.md#fase-i-en-un-solo-pr-pr-50))
+- SCRUM-302 · "Por qué tu plan" dice qué quita de verdad una restricción · PR NUMERO_PR · 2026-11-29 ([detalle](docs/archivo/mvp-plan-2026-11.md#scrum-302--por-qué-tu-plan-dice-qué-quita-de-verdad-una-restricción))
 
 ---
 

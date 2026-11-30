@@ -73,6 +73,35 @@ public struct TrainingVocabularyPresenter: Sendable {
         }
     }
 
+    /// Nombre visible de un patrón de movimiento, en plural y en minúsculas para ir a media
+    /// oración ("quitamos zancadas y extensiones de pierna", SCRUM-302).
+    public func movementPatternName(_ pattern: MovementPattern) -> String {
+        switch pattern {
+        case .horizontalPress: return resource("press de pecho", "Patrón de movimiento, en plural y a media oración")
+        case .verticalPress: return resource("press por encima de la cabeza", "Patrón de movimiento, en plural y a media oración")
+        case .horizontalPull: return resource("remos", "Patrón de movimiento, en plural y a media oración")
+        case .verticalPull: return resource("jalones y dominadas", "Patrón de movimiento, en plural y a media oración")
+        case .squat: return resource("sentadillas y prensa", "Patrón de movimiento, en plural y a media oración")
+        case .hinge: return resource("peso muerto y bisagras de cadera", "Patrón de movimiento, en plural y a media oración")
+        case .lunge: return resource("zancadas", "Patrón de movimiento, en plural y a media oración")
+        case .kneeExtension: return resource("extensiones de pierna", "Patrón de movimiento, en plural y a media oración")
+        case .kneeFlexion: return resource("curls de pierna", "Patrón de movimiento, en plural y a media oración")
+        case .hipExtension: return resource("patadas de glúteo", "Patrón de movimiento, en plural y a media oración")
+        case .shoulderAbduction: return resource("elevaciones laterales", "Patrón de movimiento, en plural y a media oración")
+        case .shoulderExtension: return resource("extensiones de hombro", "Patrón de movimiento, en plural y a media oración")
+        case .elbowFlexion: return resource("curls de bíceps", "Patrón de movimiento, en plural y a media oración")
+        case .elbowExtension: return resource("extensiones de tríceps", "Patrón de movimiento, en plural y a media oración")
+        case .calfPlantarFlexion: return resource("elevaciones de talones", "Patrón de movimiento, en plural y a media oración")
+        case .trunkFlexion: return resource("abdominales de flexión", "Patrón de movimiento, en plural y a media oración")
+        case .trunkExtension: return resource("extensiones de espalda", "Patrón de movimiento, en plural y a media oración")
+        case .trunkRotation: return resource("rotaciones de tronco", "Patrón de movimiento, en plural y a media oración")
+        case .carry: return resource("paseos con peso", "Patrón de movimiento, en plural y a media oración")
+        case .conditioning: return resource("ejercicios de cardio", "Patrón de movimiento, en plural y a media oración")
+        case .mobility: return resource("ejercicios de movilidad", "Patrón de movimiento, en plural y a media oración")
+        case .posing: return resource("poses", "Patrón de movimiento, en plural y a media oración")
+        }
+    }
+
     /// Inicial de un día para los chips de la semana (SCRUM-196). Martes "M" y miércoles
     /// "Mi" para que no se repitan.
     public func weekdayInitial(_ day: WeekDay) -> String {
