@@ -717,4 +717,4 @@ Evidencia: rama `SCRUM-14-fase-i`, PR #50, sobre `main` @ `84d4b90`. Terminadas 
 - **E2E:** `make test-ui-smoke` 8 de 8 OK; `make test-ui-journey RECORRIDO="ProfileJourney PendingPlanJourney SupersetJourney"` 4 de 4 OK, con el paso nuevo de `ProfileJourney` ("quitamos curls de bíceps y extensiones de tríceps"). El simulador quedó apagado en las dos corridas. La carga de la Mac rondaba 150–230.
 - **Pendiente aparte (sin tarjeta):** en "¿Por qué este orden?" todos los ejercicios dicen "Trabaja un músculo que priorizas", porque los 8 grupos principales están en prioridad normal y esa prioridad también suma puntos. El orden sale bien; la frase no.
 
-Evidencia: rama `SCRUM-302-textos-restriccion`, PR NUMERO_PR, sobre `main` @ `025272d`. Terminada el 2026-11-29.
+Evidencia: rama `SCRUM-302-textos-restriccion`, PR #52, sobre `main` @ `025272d`. Terminada el 2026-11-29.
