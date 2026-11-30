@@ -688,7 +688,7 @@ Evidencia: rama `SCRUM-14-fase-i`, PR #50, sobre `main` @ `84d4b90`. Terminadas 
 
 - **Prioridad:** P0, porque la app mostraba una carga distinta a la que propone y a la que escribió el usuario ("Peso y reps del usuario son la verdad"). Sin épica.
 - **Encontrado** el 2026-11-29 al grabar el video de respaldo de SCRUM-188 en el simulador: 7.5 kg se veía "8 kg".
-- **Estado:** PR #__, 2026-11-29. Carril: no toca rutas de `CODEOWNERS`, pero sin épica autorizada no va con auto-merge; lo fusiona Jesús.
+- **Estado:** PR #51, 2026-11-29. Carril: no toca rutas de `CODEOWNERS`, pero sin épica autorizada no va con auto-merge; lo fusiona Jesús.
 
 **Qué pasaba:**
 - `SetInputControl` redondeaba a entero siempre que el paso era de 1 o más, y el paso del peso es 2.5 o 5: 7.5 se veía "8" y 42.5 se veía "43".
@@ -723,4 +723,4 @@ Evidencia: rama `SCRUM-14-fase-i`, PR #50, sobre `main` @ `84d4b90`. Terminadas 
   - `testWatchEnergyShowsOnceAndActivityStaysApart` terminó con SIGTERM: otra sesión corrió `make test-ui-build` a las 22:59 y apagó el simulador compartido a media prueba.
   - Repetido con `make test-ui-journey RECORRIDO="FirstWorkoutJourney"`, sin recompilar: 5 de 5 OK.
 
-Evidencia: rama `SCRUM-301-peso-con-decimales`, PR #__, sobre `main` @ `025272d`. Terminada el 2026-11-29.
+Evidencia: rama `SCRUM-301-peso-con-decimales`, PR #51, sobre `main` @ `025272d`. Terminada el 2026-11-29.
