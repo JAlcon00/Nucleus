@@ -30,7 +30,7 @@ Las partes del agente están hechas en todas. Falta lo 👤.
 - [ ] **SCRUM-188 · Ambiente demo (S-01):**
   - firma de desarrollo o TestFlight (requiere cuenta de Apple Developer);
   - instalar en el iPhone;
-  - grabar el video de respaldo en el simulador.
+  - grabar el video de respaldo en el simulador. Desde 2026-11-29 `-PRFixedDate` ya no congela el reloj: el descanso y la duración avanzan, así que el video se puede grabar con la fecha fija ([detalle](docs/archivo/mvp-plan-2026-11.md#scrum-188--s-01-la-fecha-fija-desplaza-el-reloj-no-lo-congela)).
 - [ ] **SCRUM-191 · GitHub–Jira (S-04):** instalar la app "GitHub for Jira" en `creadevs` y conectarla a `JAlcon00/Nucleus`.
   - Al instalarla, revisar si enlaza la rama en minúsculas `scrum-193-198-cierre-huecos`. Desde el 2026-11-02 las ramas nuevas ya van en mayúsculas.
   - Opcional: una automatización que mueva la historia a **TEST** al fusionar el PR.

@@ -5,8 +5,9 @@
 //  Recorrido 4 · Entrenamiento con cierre forzado y dolor (smoke, SCRUM-228). Arranca con el
 //  perfil ya contestado. Empezar muestra la primera serie; un cierre forzado a la mitad ofrece
 //  continuar en la serie siguiente (SCRUM-24); el dolor reportado en el descanso sigue
-//  guardado al reabrir (SCRUM-226); dejar para después, saltar y retomar llega al resumen
-//  (SCRUM-212). Cada tramo usa su propio entrenamiento nuevo, como las pruebas de antes.
+//  guardado al reabrir (SCRUM-226) y el descanso marca lo que de verdad queda (SCRUM-188);
+//  dejar para después, saltar y retomar llega al resumen (SCRUM-212). Cada tramo usa su
+//  propio entrenamiento nuevo, como las pruebas de antes.
 //
 
 import XCTest
@@ -87,7 +88,7 @@ final class WorkoutRecoveryJourney: PRUITestCase {
         // SCRUM-226: en el descanso se reporta el dolor de la serie. Moderado da la
         // recomendación y se puede decir dónde; al reabrir la app sigue guardado. Alto ofrece
         // saltar el ejercicio, que queda para retomar.
-        step("El dolor se reporta en el descanso y sigue al reabrir (testPainIsReportedDuringRestAndKeptAfterReopening)") {
+        step("El dolor se reporta en el descanso y sigue al reabrir, con el tiempo que de verdad queda (testPainIsReportedDuringRestAndKeptAfterReopening, SCRUM-188)") {
             let painStore = newStoreID()
             let app = launchWithPlan(storeID: painStore)
             tap(app, "today.start")
@@ -99,6 +100,16 @@ final class WorkoutRecoveryJourney: PRUITestCase {
             }
             XCTAssertTrue(pain.exists, "En el descanso se puede reportar el dolor")
             XCTAssertTrue(pain.label.contains("Reportar dolor"), "Antes de reportar: '\(pain.label)'")
+
+            // SCRUM-188: con la fecha fija el descanso cuenta desde su duración, no desde un
+            // reloj congelado (marcaba "00:00" o "885:16"). "+30 s" dos veces le deja tiempo de
+            // sobra para seguir al reabrir.
+            let started = restSecondsShown(app) ?? 0
+            XCTAssertTrue(started >= 1 && started <= 60, "El descanso empieza en su duración: \(started) s")
+            app.buttons["+30 s"].firstMatch.tap()
+            app.buttons["+30 s"].firstMatch.tap()
+            let extended = restSecondsShown(app) ?? 0
+            XCTAssertGreaterThan(extended, started, "\"+30 s\" alarga el descanso")
 
             pain.tap()
             tap(app, "pain.level.moderate")
@@ -121,6 +132,10 @@ final class WorkoutRecoveryJourney: PRUITestCase {
             let painAfter = element(reopened, "workout.pain")
             XCTAssertTrue(painAfter.appears(within: 10), "Al reabrir sigue el descanso")
             XCTAssertTrue(painAfter.label.contains("Moderado"), "El dolor sigue en la serie: '\(painAfter.label)'")
+            // Guion del demo, 3d: "el descanso marca el tiempo que de verdad queda". Ni 0 (reloj
+            // congelado) ni más que antes de cerrar (la hora retrocedió al reabrir).
+            let left = restSecondsShown(reopened) ?? 0
+            XCTAssertTrue(left >= 1 && left <= extended, "Al reabrir quedan \(left) s de \(extended) s")
 
             painAfter.tap()
             tap(reopened, "pain.level.high")

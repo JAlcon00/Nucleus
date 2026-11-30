@@ -545,6 +545,10 @@ extension WorkoutSessionCoordinator {
     /// Estado del descanso actual (para un ticker de UI).
     public var currentRest: RestTimerState { rest }
 
+    /// La hora del reloj inyectado, con la que se cuenta el descanso (SCRUM-188). La UI la
+    /// usa en vez de `Date()`: con `-PRFixedDate` el reloj de la app no es el real.
+    public var now: Date { clock() }
+
     /// Re-sincroniza `phase` con el reloj inyectado (lo llama un ticker de UI).
     public func tick() {
         phase = currentPhase()

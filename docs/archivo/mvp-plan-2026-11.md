@@ -683,3 +683,40 @@ Evidencia: rama `SCRUM-13-fase-h`, PR #48, sobre `main` @ `216f698`. Terminadas 
 - **No verificado en dispositivo:** todo lo 👤 de la sección 2 de `mvp-plan.md` (SCRUM-273 a 277); la IA real (Debug con llave) no se probó en esta sesión.
 
 Evidencia: rama `SCRUM-14-fase-i`, PR #50, sobre `main` @ `84d4b90`. Terminadas el 2026-11-09 y 2026-11-10.
+
+## SCRUM-188 · S-01 La fecha fija desplaza el reloj, no lo congela
+
+**Qué pasó:** al grabar el video del demo (2026-11-29, simulador, `main` en `025272d`) con `-PRFakeSignIn -PRFixedDate 2026-11-30`, lanzado un domingo a las 21:15, el descanso tras la primera serie marcó "885:16" en vez de ~1:00. El reloj de la app se congelaba en el mediodía del día fijado, pero la pantalla contaba el descanso con la hora real: 14 h 45 min de diferencia. La duración de un entrenamiento salía en 0. El video se grabó sin fecha fija.
+
+**Qué cambió:**
+- `AppClock` (PRCore, nuevo): con `-PRFixedDate` el reloj es el real desplazado días enteros. "Hoy" es el día fijado, la hora es la real y avanza.
+  - El desfase depende sólo del día real del arranque: reabrir el mismo día no hace retroceder la hora (guion del demo, 3d "Cerrar y retomar").
+  - Se descartó anclar al mediodía en cada arranque: al reabrir, la hora volvería a mediodía y el descanso marcaría más de lo que le queda.
+- `AppEnvironment`: un solo reloj para toda la app. Antes había 11 cierres `fixedDate ?? Date()` congelados y otro que avanzaba sólo con la Salud falsa (SCRUM-247).
+- `WorkoutModeView`: el descanso se cuenta con `WorkoutSessionCoordinator.now` (nuevo), no con `Date()`, también en el primer cuadro.
+- `UITestLaunchOptions.allowsHealthWrites`: con la fecha fija y la Salud de verdad, `health.workouts.enabled` queda apagado. Antes lo evitaba de rebote la duración 0; las fechas desplazadas no deben llegar a la Salud real.
+- `RestTimerView`: identificador `workout.restTimer` para la prueba de UI.
+- `docs/poc/ambiente-demo.md`: qué cambia con la fecha fija.
+
+**Criterios:**
+- [x] Con `-PRFixedDate`, al arrancar "ahora" es el día fijado con la hora real, para un día pasado, futuro o el mismo (`AppClockTests.launchFallsOnTheFixedDayAtTheRealTime`).
+- [x] El reloj avanza al paso del real y reabrir el mismo día da el mismo desfase (`advancesWithTheRealClock`, `relaunchSameDayKeepsTheOffset`).
+- [x] Con un cambio de horario entre los dos días se conserva la hora local, y una hora que no existe ese día sigue en el día fijado.
+- [x] Con la fecha fija, el descanso baja de 60 a 40 s en 20 s reales y la duración del entrenamiento es la real (`restAndDurationAdvanceWithFixedDate`).
+- [x] Sin fecha fija, en Release o con una fecha que no existe, el reloj es el real.
+- [x] Con la fecha fija no se guarda en la Salud de verdad; con la Salud falsa de las pruebas, sí (`realHealthWritesNeedTheRealDate`).
+- [x] E2E: en `WorkoutRecoveryJourney` el descanso empieza en su duración, "+30 s" lo alarga y al reabrir marca lo que de verdad queda.
+- **👤 pendiente:** grabar otra vez el video de respaldo con `-PRFixedDate` y revisar el descanso y la duración del resumen.
+
+**Evidencia:**
+- **Línea base** (`make test` sobre `025272d`): `✔ Test run with 671 tests in 93 suites passed` + `✔ Test run with 1046 tests in 142 suites passed` + `Executed 151 tests, with 0 failures`.
+- **Rojo primero:**
+  - `AppClockTests` no compilaba sin `AppClock`, `coordinator.now` ni `allowsHealthWrites`.
+  - El paso nuevo de `WorkoutRecoveryJourney`, corrido contra la app de `main`, falló con `El descanso empieza en su duración: 0 s`.
+- **`make ci`:** `✔ Test run with 671 tests in 93 suites passed` + `✔ Test run with 1055 tests in 143 suites passed` + `Executed 151 tests, with 0 failures`; guard `OK: ninguna prueba se borra, desactiva ni reduce (base 025272d, 1883 → 1892 pruebas).`; builds de iOS y watchOS OK. Warnings nuevos: ninguno (siguen los dos de `ProfileView.swift`).
+- **E2E completa** (`make test-ui`): **15 de 15 OK** en 726 s (`Executed 15 tests, with 0 failures`). Incluye los 3 recorridos del smoke y el paso nuevo de `WorkoutRecoveryJourney`. Todas las pruebas de UI arrancan con `-PRFixedDate`, así que todas corrieron con el reloj nuevo.
+- **Riesgos:**
+  - Las pruebas de UI ya no corren siempre a mediodía, sino a la hora real. Si una corrida cruza la medianoche real, "hoy" pasa al día siguiente del fijado a mitad de una prueba.
+  - El Apple Watch recibe las horas desplazadas del iPhone: con la fecha fija su descanso no cuadra. Sólo pasa en un iPhone real con el reloj; las pruebas de UI no conectan el reloj.
+
+Evidencia: rama `SCRUM-188-fecha-fija-avanza`, sobre `main` @ `025272d`. Terminada el 2026-11-29.

@@ -36,7 +36,9 @@ struct WorkoutModeView: View {
 
     @State private var weight: Double = 0
     @State private var reps: Int = 0
-    @State private var now: Date = Date()
+    /// Última hora del ticker, del reloj del coordinador (SCRUM-188: nunca `Date()`, que con
+    /// `-PRFixedDate` no es el reloj de la app). `nil` antes del primer tick.
+    @State private var now: Date?
     @State private var timer: Timer?
     @State private var dismissedCards: Set<CoachingCardID> = []
 
@@ -51,7 +53,7 @@ struct WorkoutModeView: View {
                 liveContent(active: set, resting: nil)
             case .resting(let next, rest: let rest):
                 liveContent(active: nil, resting: RestTimerView(
-                    remainingSeconds: rest.remaining(at: now),
+                    remainingSeconds: rest.remaining(at: now ?? coordinator.now),
                     onSkip: { coordinator.skipRest() },
                     onExtend: { coordinator.extendRest() }
                 ), next: next)
@@ -558,11 +560,11 @@ struct WorkoutModeView: View {
     // MARK: - Ticker para el descanso (cuenta desde wall-clock, SKILL §41/§42)
 
     private func syncTicker() {
-        now = Date()
+        now = coordinator.now
         timer?.invalidate()
         timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { _ in
             Task { @MainActor in
-                now = Date()
+                now = coordinator.now
                 coordinator.tick()
             }
         }
