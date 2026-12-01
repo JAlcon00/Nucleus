@@ -8,8 +8,9 @@
 //  en builds Debug; en Release se ignoran siempre, aunque vengan los argumentos:
 //  - `-PRUITestReset`: la persistencia vive en un directorio temporal NUEVO, aparte de
 //    los datos reales (cada prueba empieza de cero y nunca toca datos del usuario).
-//  - `-PRFixedDate yyyy-MM-dd`: fija "hoy" (mediodía local) para probar lunes/domingo
-//    sin cambiar la fecha del simulador.
+//  - `-PRFixedDate yyyy-MM-dd`: fija "hoy" para probar lunes/domingo sin cambiar la fecha
+//    del simulador. La hora es la real y avanza (`AppClock`, SCRUM-188); con ella no se
+//    escribe en la Salud de verdad.
 //  - `-PRUITestStoreID <id>`: junto con el reset, el directorio temporal lleva ese id y se
 //    REUTILIZA al relanzar la app (para probar que cierra y reabre recordando el plan).
 //  - `-PRUITestPlanDelay <segundos>` (1…10): demora la activación del plan para probar que,
@@ -122,6 +123,13 @@ public struct UITestLaunchOptions: Equatable, Sendable {
                   year: fixedDay.year, month: fixedDay.month, day: fixedDay.day
               ) else { return nil }
         return date
+    }
+
+    /// ¿Se puede guardar en Salud? (SCRUM-188). Con la fecha fija y la Salud de verdad, no:
+    /// las fechas de la app están desplazadas y ensuciarían los datos reales de la persona.
+    /// La Salud falsa vive en memoria y sí puede.
+    public var allowsHealthWrites: Bool {
+        fixedDay == nil || fakeHealth != nil
     }
 
     /// Segundos enteros dentro de `allowedPlanDelaySeconds`; cualquier otro valor se ignora.

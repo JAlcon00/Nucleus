@@ -8,7 +8,9 @@ Cómo arrancar Nucleus con un perfil de ejemplo y 2 semanas de historial, para m
 - Intermedio, hipertrofia y mantenimiento.
 - Entrena lunes, martes, jueves y viernes, 60 minutos.
 - "Sobre ti" completo.
-- Restricción de rodilla con la nota "Me molesta la rodilla al bajar escaleras". Sale en Perfil › Restricciones, y el plan evita lo que la carga.
+- Restricción de rodilla con la nota "Me molesta la rodilla al bajar escaleras". Sale en Perfil › Restricciones.
+  - El plan quita zancadas y extensiones de pierna, lo que dice la regla de rodilla (SCRUM-209, versión 1). La prensa y la sentadilla sí salen.
+  - "Por qué tu plan es así" lo dice con esas palabras (SCRUM-302).
 
 **Historial:**
 - 8 entrenamientos completos en las 2 semanas anteriores al primer arranque, en los días elegidos.
@@ -59,6 +61,13 @@ xcrun simctl launch booted creadevs.PR -PRDemoData
 ```bash
 xcrun simctl launch booted creadevs.PR -PRDemoData -PRFixedDate 2026-10-26
 ```
+
+Con la fecha fija sólo cambia el día (SCRUM-188):
+- **La hora es la real y avanza.** El descanso cuenta hacia atrás desde su duración y el resumen da la duración real del entrenamiento. Antes el reloj se congelaba a mediodía: el descanso marcaba cientos de minutos y la duración salía en 0.
+- **Cerrar y reabrir el mismo día no hace retroceder la hora,** así que el descanso sigue con lo que de verdad le queda. Reabre con el mismo comando y los mismos argumentos: tocar el ícono abre la app sin ellos, con tus datos de siempre y la fecha real.
+- **Pasada la medianoche,** si la app sigue abierta, "hoy" pasa al día siguiente del fijado, como con el reloj real.
+- **No se guarda nada en Salud.** Las fechas de la app no son las reales y ensuciarían tus datos, así que con la fecha fija Salud queda apagada. Las pruebas de UI usan una Salud falsa y sí la ven.
+- **No uses el Apple Watch con la fecha fija.** El reloj cuenta el descanso con su propia hora, que es la real.
 
 ## Empezar el demo de cero
 

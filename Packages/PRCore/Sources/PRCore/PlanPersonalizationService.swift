@@ -295,11 +295,29 @@ public struct PlanRationalePresenter: Sendable {
         for substitution in substitutions {
             lines.append(resource("\(substitution.to) en lugar de \(substitution.from).", "Por qué tu plan: ejercicio cambiado"))
         }
-        // SCRUM-209: zonas cuidadas y músculos omitidos por una restricción.
+        // SCRUM-209: zonas cuidadas y músculos omitidos por una restricción. SCRUM-302: si el
+        // motor dejó los patrones que quita, la frase los nombra; un plan guardado antes no
+        // los trae y conserva la frase anterior.
         let regions = Self.list(value["restrictedRegions"], BodyRegion.init(rawValue:)).map(vocabulary.bodyRegionName)
         if !regions.isEmpty {
             let names = regions.formatted(.list(type: .and).locale(locale))
-            lines.append(resource("Cuidamos tu \(names): evitamos los movimientos de más riesgo para esa zona.", "Por qué tu plan: zonas con restricción"))
+            let avoided = Self.list(value["avoidedPatterns"], MovementPattern.init(rawValue:)).map(vocabulary.movementPatternName)
+            if avoided.isEmpty {
+                lines.append(resource("Cuidamos tu \(names): evitamos los movimientos de más riesgo para esa zona.", "Por qué tu plan: zonas con restricción"))
+            } else {
+                let movements = avoided.formatted(.list(type: .and).locale(locale))
+                if regions.count == 1 {
+                    lines.append(resource(
+                        "Cuidamos tu \(names): quitamos \(movements), que es lo que más suele cargar esa zona.",
+                        "Por qué tu plan: una zona con restricción y los movimientos que se quitan"
+                    ))
+                } else {
+                    lines.append(resource(
+                        "Cuidamos tu \(names): quitamos \(movements), que es lo que más suele cargar esas zonas.",
+                        "Por qué tu plan: varias zonas con restricción y los movimientos que se quitan"
+                    ))
+                }
+            }
         }
         let skipped = Self.list(value["restrictedMuscles"], MuscleGroup.init(rawValue:)).map(vocabulary.muscleName)
         if !skipped.isEmpty {

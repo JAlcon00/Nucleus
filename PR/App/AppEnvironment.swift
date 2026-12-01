@@ -449,10 +449,9 @@ public final class AppEnvironment {
     /// `persistence`, que lo separa por cuenta (SCRUM-26).
     private let basePersistence: LocalPersistence?
 
-    /// "Hoy" fijo para las pruebas de UI (sólo Debug); `nil` = reloj real.
-    private let fixedDate: Date?
-    /// Desde cuándo avanza el reloj fijo; `nil` = no avanza (pruebas de UI, SCRUM-247).
-    private let fixedClockStart: Date?
+    /// El reloj de la app: el real o, con `-PRFixedDate` (sólo Debug), el real desplazado al
+    /// día fijado, que avanza igual (SCRUM-188).
+    private let appClock: AppClock
 
     /// Demora de la activación del plan para las pruebas de UI (sólo Debug, SCRUM-193).
     public let uiTestPlanDelay: Duration?
@@ -638,7 +637,7 @@ public final class AppEnvironment {
         todayPlan.refreshState(activeSession: record)
     }
 
-    /// "Hoy" del reloj de la app (fijo en las pruebas de UI).
+    /// "Ahora" del reloj de la app (el día fijado en las pruebas de UI, con la hora real).
     public var now: Date { clock() }
 
     /// Perfil de la sesión ya contestado; `nil` mientras no hay plan.
@@ -663,15 +662,8 @@ public final class AppEnvironment {
     }
 
     private var clock: () -> Date {
-        let fixed = fixedDate
-        let launchedAt = fixedClockStart
-        return {
-            guard let fixed else { return Date() }
-            // Con Salud falsa el reloj avanza desde el arranque: un entrenamiento sin duración
-            // no va a Salud (SCRUM-247).
-            guard let launchedAt else { return fixed }
-            return fixed.addingTimeInterval(Date().timeIntervalSince(launchedAt))
-        }
+        let appClock = appClock
+        return { appClock.now(real: Date()) }
     }
 
     /// Construye un coordinador de WORKOUT MODE para la sesión planeada hoy.
@@ -757,10 +749,12 @@ public final class AppEnvironment {
         )
         let demoData = DemoDataLaunch.isRequested(arguments: ProcessInfo.processInfo.arguments, isDebugBuild: isDebugBuild)
         self.demoData = demoData
-        // Con `-PRFixedDate` (sólo Debug) "hoy" es ese día; si no, el reloj real.
-        let fixedDate = testOptions.fixedDate(timeZone: .current)
-        self.fixedDate = fixedDate
-        self.fixedClockStart = testOptions.fakeHealth == nil ? nil : Date()
+        // Con `-PRFixedDate` (sólo Debug) "hoy" es ese día y la hora, la real, que avanza
+        // (SCRUM-188); si no, el reloj real. Un solo reloj para toda la app: el descanso, la
+        // duración y "hoy" nunca mezclan dos.
+        let appClock = AppClock(options: testOptions, launchedAt: Date(), timeZone: .current)
+        self.appClock = appClock
+        let appNow: @Sendable () -> Date = { appClock.now(real: Date()) }
         self.uiTestPlanDelay = testOptions.planDelay
         self.uiTestSeededProfile = testOptions.seededProfile
         var featureFlags = FeatureFlags.forApp(
@@ -768,6 +762,11 @@ public final class AppEnvironment {
             isDebugBuild: isDebugBuild,
             isDeviceTestBuild: isDeviceTestBuild
         )
+        // SCRUM-188: con la fecha fija las fechas de la app están desplazadas y nunca van a la
+        // Salud de verdad. Antes lo evitaba de rebote el reloj congelado (duración 0).
+        if !testOptions.allowsHealthWrites {
+            featureFlags = featureFlags.setting(.healthWorkoutsEnabled, to: false)
+        }
         let healthProvider: any HealthKitProvider
         var healthIsAvailable = true
         switch testOptions.fakeHealth {
@@ -785,7 +784,7 @@ public final class AppEnvironment {
             self.healthWriter = store
             self.healthReader = store
             if mode == .watch {
-                let otherAppStart = (fixedDate ?? Date()).addingTimeInterval(-3 * 3600)
+                let otherAppStart = appNow().addingTimeInterval(-3 * 3600)
                 Task {
                     await store.setEchoedWatchKilocalories(240)
                     await store.setOtherSamples([HealthWorkoutSample(
@@ -818,11 +817,11 @@ public final class AppEnvironment {
         self.healthPrefill = HealthPrefillCoordinator(
             reader: testOptions.isolatedPersistence ? nil : HealthKitProfileReader(),
             isEnabled: featureFlags.isEnabled(.healthPrefillEnabled),
-            clock: { fixedDate ?? Date() }
+            clock: appNow
         )
         self.onboarding = OnboardingCoordinator(
             authProvider: authProvider ?? mode.provider(appleID: SignInWithAppleProvider()),
-            clock: { fixedDate ?? Date() }
+            clock: appNow
         )
         self.basePersistence = persistence ?? Self.makeDefaultPersistence(
             isolated: testOptions.isolatedPersistence ? testOptions.isolatedDirectoryName : nil,
@@ -864,7 +863,7 @@ public final class AppEnvironment {
         let aiConsent = AIConsentCoordinator(
             store: consentStore,
             isOffered: AIConsentCoordinator.isOffered(flags: featureFlags, connection: aiConnection.status),
-            clock: { fixedDate ?? Date() }
+            clock: appNow
         )
         self.aiConsent = aiConsent
         var healthPreferenceStore: HealthPreferenceStore?
@@ -876,7 +875,7 @@ public final class AppEnvironment {
             }
         }
         self.healthPreference = HealthPreferenceCoordinator(
-            store: healthPreferenceStore, clock: { fixedDate ?? Date() }
+            store: healthPreferenceStore, clock: appNow
         )
         var coachingStore: CoachingPreferenceStore?
         if let persistence = self.basePersistence {
@@ -887,8 +886,8 @@ public final class AppEnvironment {
                 persistence.log.saveFailed(.coachingPreference)
             }
         }
-        self.coachingPreference = CoachingPreferenceCoordinator(store: coachingStore, clock: { fixedDate ?? Date() })
-        self.gym = GymCoordinator(defaultName: String(localized: "Mi gimnasio"), clock: { fixedDate ?? Date() })
+        self.coachingPreference = CoachingPreferenceCoordinator(store: coachingStore, clock: appNow)
+        self.gym = GymCoordinator(defaultName: String(localized: "Mi gimnasio"), clock: appNow)
         var checkInStore: SleepCheckInStore?
         if let persistence = self.basePersistence {
             do {
@@ -897,7 +896,7 @@ public final class AppEnvironment {
                 persistence.log.saveFailed(.checkIns)
             }
         }
-        let sleepCheckIns = SleepCheckInCoordinator(store: checkInStore, clock: { fixedDate ?? Date() })
+        let sleepCheckIns = SleepCheckInCoordinator(store: checkInStore, clock: appNow)
         var usageStore: AgentUsageStore?
         if let persistence = self.basePersistence {
             do {
@@ -920,7 +919,7 @@ public final class AppEnvironment {
         self.todayPlan = TodayPlanCoordinator(
             catalog: resolvedCatalog,
             planStore: planStore,
-            clock: { fixedDate ?? Date() },
+            clock: appNow,
             // SCRUM-205: la IA personaliza sólo con conexión; sin consentimiento el contexto
             // es `nil` y no se manda nada.
             personalizer: aiConnection.status.isLive
@@ -937,7 +936,7 @@ public final class AppEnvironment {
             planStore: planStore,
             aiConsent: self.aiConsent,
             sleepCheckIns: self.sleepCheckIns,
-            clock: { fixedDate ?? Date() }
+            clock: appNow
         )
         let onboarding = self.onboarding
         self.restrictionScreen = RestrictionScreenModel(
@@ -948,7 +947,7 @@ public final class AppEnvironment {
             },
             catalog: resolvedCatalog.exercises,
             presenter: RestrictionListPresenter(locale: Self.presentationLocale),
-            clock: { fixedDate ?? Date() }
+            clock: appNow
         )
         self.simulatesSetConflict = testOptions.simulatesSetConflict
         // SCRUM-255: el reloj sólo se conecta en la app de verdad, nunca en pruebas de UI.
@@ -993,7 +992,7 @@ public final class AppEnvironment {
                     audit: auditRepository,
                     onAuditFailure: { auditLog?.saveFailed(.agentAudit) },
                     presenter: CoachReplyPresenter(locale: Self.presentationLocale),
-                    clock: { fixedDate ?? Date() }
+                    clock: appNow
                 )
             }
             todayCoach = makeCoach(today)

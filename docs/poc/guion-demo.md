@@ -115,7 +115,8 @@ Las frases para decir van en *cursiva*. Lo que se toca va **en negritas**.
    - el **Registro** con cada entrenamiento.
 
    *"Veo que voy subiendo de peso semana a semana."*
-2. **Perfil › Restricciones:** "Rodilla · La declaraste tú · Tu plan la cuida." *"Mi plan nunca me pone algo que la cargue."*
+2. **Perfil › Restricciones:** "Rodilla · La declaraste tú · Tu plan la cuida." *"Mi plan quita lo que más carga la rodilla: zancadas y extensiones de pierna."*
+   - No decir que el plan quita todo lo que carga la rodilla: con la regla actual, la prensa y la sentadilla sí salen (SCRUM-302).
 3. **Perfil › Exportar:** muestra el número real de sesiones, **JSON completo** y **Series (CSV)**. *"Mis datos son míos: me los llevo cuando quiera."*
 
 ---

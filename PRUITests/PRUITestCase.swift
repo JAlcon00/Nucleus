@@ -15,9 +15,9 @@
 //  `completeOnboarding()` (lo prueba `UITestProfileSeederTests` en `make ci`).
 //
 //  Cada arranque empieza de cero: `-PRUITestReset` usa un directorio de datos temporal y
-//  `-PRFixedDate` fija "hoy" (2026-10-19 es lunes). Con `storeID` el directorio se
-//  reutiliza al relanzar (los datos siguen; la pantalla vuelve a empezar en Hoy). Estos
-//  modos sólo existen en Debug.
+//  `-PRFixedDate` fija "hoy" (2026-10-19 es lunes; la hora es la real y avanza, SCRUM-188).
+//  Con `storeID` el directorio se reutiliza al relanzar (los datos siguen; la pantalla vuelve
+//  a empezar en Hoy). Estos modos sólo existen en Debug.
 //
 
 import XCTest
@@ -98,6 +98,16 @@ class PRUITestCase: XCTestCase {
             swipes += 1
         }
         return target
+    }
+
+    /// Segundos que marca el descanso ("Descanso 1 minutos 5 segundos" → 65); `nil` si no se
+    /// ve en 5 s (SCRUM-188).
+    func restSecondsShown(_ app: XCUIApplication) -> Int? {
+        let timer = element(app, "workout.restTimer")
+        guard timer.appears(within: 5) else { return nil }
+        let numbers = timer.label.split(whereSeparator: { !$0.isNumber }).compactMap { Int($0) }
+        guard numbers.count == 2 else { return nil }
+        return numbers[0] * 60 + numbers[1]
     }
 
     func tap(_ app: XCUIApplication, _ id: String, file: StaticString = #filePath, line: UInt = #line) {
