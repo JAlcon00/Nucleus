@@ -13,6 +13,7 @@
 
 import SwiftUI
 import PRCore
+import PRDomain
 
 // MARK: - PrimaryActionButton (SKILL §73)
 
@@ -59,15 +60,19 @@ struct SetInputControl: View {
     @Binding var value: Double
     let step: Double
     let suffix: String
+    /// Raíz de los `accessibilityIdentifier` para las pruebas de UI: `<id>.value` es el número
+    /// y `<id>.field`, el teclado.
+    var identifier: String? = nil
 
     @State private var isEditing = false
     @State private var text = ""
 
-    private var formatted: String {
-        if step >= 1 {
-            return "\(Int(value.rounded()))"
-        }
-        return String(format: "%.1f", value)
+    /// SCRUM-301: el valor tal cual se guarda; 7.5 kg es "7.5", nunca "8".
+    private var formatted: String { LoadText.value(value) }
+
+    /// VoiceOver dice el número con su unidad: "Peso: 7.5 kg".
+    private var spoken: String {
+        suffix.isEmpty ? formatted : "\(formatted) \(suffix)"
     }
 
     var body: some View {
@@ -87,7 +92,8 @@ struct SetInputControl: View {
 
                 Button { presentEditor() } label: {
                     VStack(spacing: 0) {
-                        Text((suffix.isEmpty ? formatted : "\(formatted) \(suffix)"))
+                        // La unidad va una sola vez, abajo: así "102.25" cabe entre [−] y [+].
+                        Text(formatted)
                             .font(.system(.largeTitle, design: .rounded, weight: .bold))
                             .monospacedDigit()
                         if !suffix.isEmpty {
@@ -100,8 +106,9 @@ struct SetInputControl: View {
                     .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel("\(label): \(formatted)")
+                .accessibilityLabel("\(label): \(spoken)")
                 .accessibilityHint("Toca para editar con teclado numérico")
+                .accessibilityIdentifier(identifier.map { "\($0).value" } ?? "")
 
                 Button {
                     value = value + step
@@ -137,6 +144,7 @@ struct SetInputControl: View {
             .keyboardType(.decimalPad)
             .textFieldStyle(.roundedBorder)
             .font(.title3.monospacedDigit())
+            .accessibilityIdentifier(identifier.map { "\($0).field" } ?? "")
             .onSubmit { commit() }
             .onChange(of: text) { _, newValue in
                 if let parsed = Double(newValue.replacingOccurrences(of: ",", with: ".")) {
@@ -159,11 +167,10 @@ struct SetInputControl: View {
         }
     }
 
+    /// El mismo texto que se ve: el teclado lo lee de vuelta sin perder el segundo decimal
+    /// (con "%.1f", 41.25 se volvía 41.2 al tocar [−] [+] con el teclado abierto).
     private func displayValue(_ newValue: Double) -> String {
-        if newValue.rounded() == newValue {
-            return "\(Int(newValue.rounded()))"
-        }
-        return String(format: "%.1f", newValue)
+        LoadText.value(newValue)
     }
 }
 
@@ -250,6 +257,15 @@ struct SupersetTag: View {
         .padding()
         .screenBackground()
         .ironEnergyTheme()
+}
+
+#Preview("Peso con dos decimales · oscuro · accessibility3") {
+    SetInputControl(label: "Peso", value: .constant(102.25), step: 5, suffix: "kg")
+        .padding()
+        .screenBackground()
+        .dynamicTypeSize(.accessibility3)
+        .ironEnergyTheme()
+        .preferredColorScheme(.dark)
 }
 
 #Preview("Reps · accessibility3") {

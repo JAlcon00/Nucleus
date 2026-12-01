@@ -684,6 +684,47 @@ Evidencia: rama `SCRUM-13-fase-h`, PR #48, sobre `main` @ `216f698`. Terminadas 
 
 Evidencia: rama `SCRUM-14-fase-i`, PR #50, sobre `main` @ `84d4b90`. Terminadas el 2026-11-09 y 2026-11-10.
 
+## SCRUM-301 · Bug (P0): el peso con decimales se ve tal cual al entrenar
+
+- **Prioridad:** P0, porque la app mostraba una carga distinta a la que propone y a la que escribió el usuario ("Peso y reps del usuario son la verdad"). Sin épica.
+- **Encontrado** el 2026-11-29 al grabar el video de respaldo de SCRUM-188 en el simulador: 7.5 kg se veía "8 kg".
+- **Estado:** PR #51, 2026-11-29. Carril: no toca rutas de `CODEOWNERS`, pero sin épica autorizada no va con auto-merge; lo fusiona Jesús.
+
+**Qué pasaba:**
+- `SetInputControl` redondeaba a entero siempre que el paso era de 1 o más, y el paso del peso es 2.5 o 5: 7.5 se veía "8" y 42.5 se veía "43".
+- Lo guardado sí era 7.5 o 42.5.
+- El teclado usaba `%.1f`: con 41.25 mostraba "41.2", y tocar [−] o [+] con el teclado abierto dejaba el peso en 41.2.
+- La unidad salía dos veces ("40 kg" y debajo "kg"), y VoiceOver decía "Peso: 8", sin unidad.
+
+**Qué cambió:**
+- `LoadText.value(_:)` en PRDomain: hasta dos decimales, sin ceros de más, con punto y sin separador de miles. Es lo que el teclado lee de vuelta.
+- `SetInputControl` lo usa para el número, el teclado y VoiceOver ("Peso: 7.5 kg"). El número grande va sin unidad y la unidad queda una sola vez, abajo.
+- Identificadores `workout.weight.value` y `workout.weight.field` para la prueba de UI.
+- Una vista previa nueva: 102.25 kg en oscuro con `accessibility3`.
+
+**Criterios:**
+- [x] 7.5, 42.5 y 41.25 se ven "7.5", "42.5" y "41.25"; 40 se ve "40" (`LoadTextTests`).
+- [x] El ruido de punto flotante no se ve: 7.4999999 es "7.5" y 0.1 + 0.2 es "0.3".
+- [x] El teclado lee de vuelta el mismo número que se muestra, así abrirlo no cambia el peso.
+- [x] Las repeticiones se siguen viendo enteras.
+- [x] Escribir 7.5 en la serie se ve "Peso: 7.5 kg" (paso E2E en `WorkoutRecoveryJourney`, en el smoke).
+- **👤 pendiente:** en el iPhone, un peso de 102.25 con letra grande entre [−] y [+], y VoiceOver diciendo el peso con su unidad.
+
+**Fuera de alcance:**
+- El paso de 2.5 o 5 lo decide la vista con un 25 fijo (`WorkoutModeView`); va como deuda aparte.
+- El reloj ya mostraba 2 decimales.
+
+**Pruebas:**
+- **Línea base** (`make test` sobre `025272d`): `✔ Test run with 671 tests in 93 suites passed` + `✔ Test run with 1046 tests in 142 suites passed` + `Executed 151 tests, with 0 failures`.
+- **En rojo:** `LoadTextTests` no compilaba sin `LoadText` (`cannot find 'LoadText' in scope`).
+- **`make ci`:** `✔ Test run with 678 tests in 94 suites passed` + `✔ Test run with 1046 tests in 142 suites passed`; guard `OK: ninguna prueba se borra, desactiva ni reduce (base 025272d, 1883 → 1890 pruebas).`; builds de iOS y watchOS OK.
+- **Warnings nuevos:** ninguno. Siguen los dos de `ProfileView.swift`, que ya estaban en `main`.
+- **Smoke** (`make test-ui-smoke`): 7 de 8 OK, incluido el paso nuevo de `WorkoutRecoveryJourney` (escribe 7.5 y ve "Peso: 7.5 kg").
+  - `testWatchEnergyShowsOnceAndActivityStaysApart` terminó con SIGTERM: otra sesión corrió `make test-ui-build` a las 22:59 y apagó el simulador compartido a media prueba.
+  - Repetido con `make test-ui-journey RECORRIDO="FirstWorkoutJourney"`, sin recompilar: 5 de 5 OK.
+
+Evidencia: rama `SCRUM-301-peso-con-decimales`, PR #51, sobre `main` @ `025272d`. Terminada el 2026-11-29.
+
 ## SCRUM-188 · S-01 La fecha fija desplaza el reloj, no lo congela
 
 **Qué pasó:** al grabar el video del demo (2026-11-29, simulador, `main` en `025272d`) con `-PRFakeSignIn -PRFixedDate 2026-11-30`, lanzado un domingo a las 21:15, el descanso tras la primera serie marcó "885:16" en vez de ~1:00. El reloj de la app se congelaba en el mediodía del día fijado, pero la pantalla contaba el descanso con la hora real: 14 h 45 min de diferencia. La duración de un entrenamiento salía en 0. El video se grabó sin fecha fija.

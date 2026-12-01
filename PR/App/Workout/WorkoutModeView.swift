@@ -492,7 +492,8 @@ struct WorkoutModeView: View {
                 label: "Peso",
                 value: $weight,
                 step: set.draft.targetWeight < 25 ? 2.5 : 5,
-                suffix: set.draft.targetUnit == .pounds ? "lb" : "kg"
+                suffix: set.draft.targetUnit == .pounds ? "lb" : "kg",
+                identifier: "workout.weight"
             )
             if set.draft.weightFromHistory {
                 Text(set.loadIsPerMachine ? "Tu último peso en esta máquina" : "Tu último peso")
