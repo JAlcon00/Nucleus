@@ -789,6 +789,15 @@ public struct BlockPlanner: Sendable {
         if !regions.isEmpty {
             facts.append(DecisionFact(key: "restrictedRegions", value: regions.map(\.rawValue).joined(separator: ", ")))
         }
+        // SCRUM-302: qué patrones quitan esas restricciones, para que "Por qué tu plan es así"
+        // diga lo que de verdad se quita (con rodilla, zancadas y extensiones de pierna; no
+        // "todo lo que la carga"). Sin repetir y en el orden de `MovementPattern`.
+        let avoided = MovementPattern.allCases.filter { pattern in
+            input.restrictions.contains { $0.status != .resolved && $0.forbids(pattern) }
+        }
+        if !avoided.isEmpty {
+            facts.append(DecisionFact(key: "avoidedPatterns", value: avoided.map(\.rawValue).joined(separator: ", ")))
+        }
         if !restrictedMuscles.isEmpty {
             facts.append(DecisionFact(key: "restrictedMuscles", value: restrictedMuscles.map(\.rawValue).joined(separator: ", ")))
         }

@@ -16,7 +16,7 @@ final class ProfileJourney: PRUITestCase {
 
     func testProfileRestrictionsSignOutAndRedo() {
         // SCRUM-36: una restricción se agrega desde Perfil sin rehacer el cuestionario y el plan
-        // la cuida desde ese momento ("Por qué tu plan" lo dice y Hoy no trae curls ni tríceps).
+        // la cuida desde ese momento ("Por qué tu plan" dice qué quita y Hoy no trae curls ni tríceps).
         // "Ya no me molesta" pide confirmación, la deja en el historial y el plan deja de cuidarla.
         step("Una restricción se agrega y se resuelve desde Perfil (testRestrictionIsAddedAndResolvedFromProfile)") {
             let app = launchWithPlan()
@@ -34,6 +34,11 @@ final class ProfileJourney: PRUITestCase {
             let rationale = scrollTo(app, "plan.rationale", upwards: true)
             XCTAssertTrue(rationale.appears(within: 15), "Debe verse \"Por qué tu plan es así\"")
             XCTAssertTrue(rationale.label.localizedCaseInsensitiveContains("codo"), "El plan cuida el codo: \(rationale.label)")
+            // SCRUM-302: dice qué quita de verdad, no "los movimientos de más riesgo".
+            XCTAssertTrue(
+                rationale.label.localizedCaseInsensitiveContains("quitamos curls de bíceps y extensiones de tríceps"),
+                "Dice qué quita: \(rationale.label)"
+            )
 
             openTab(app, "Hoy")
             XCTAssertTrue(element(app, "today.start").appears(within: 15))

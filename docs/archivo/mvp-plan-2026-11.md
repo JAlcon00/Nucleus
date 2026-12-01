@@ -725,6 +725,41 @@ Evidencia: rama `SCRUM-14-fase-i`, PR #50, sobre `main` @ `84d4b90`. Terminadas 
 
 Evidencia: rama `SCRUM-301-peso-con-decimales`, PR #51, sobre `main` @ `025272d`. Terminada el 2026-11-29.
 
+## SCRUM-302 · "Por qué tu plan" dice qué quita de verdad una restricción
+
+- **Prioridad y carril:** High (bug de texto, no P0) · sin épica · carril 🟢 verde. Sin auto-merge: no hay epic autorizado, lo fusiona Jesús.
+- **Por qué:** grabando el demo (2026-11-29, `main` en `025272d`), con restricción de Rodilla el plan trae Prensa de piernas (5 series, "Ideal para dropset") y Sentadilla con barra.
+  - **No es un bug del motor.** La regla de rodilla v1 (`BodyRegionRestrictionRule`, SCRUM-209) sólo quita zancadas y extensiones de pierna, y la prueba de SCRUM-37 (`CatalogClassificationTests.loads`) lo fija. Si quitara también la sentadilla, cuádriceps se quedaría sin ejercicios.
+  - **Lo que fallaba eran los textos:** el guion prometía "Mi plan nunca me pone algo que la cargue" y la tarjeta decía "evitamos los movimientos de más riesgo para esa zona", sin decir cuáles.
+- **Decisión de Jesús (2026-11-29):** opción A, la regla se queda y los textos dicen la verdad. Siguen abiertas:
+  - B, con rodilla quitar también la sentadilla libre y dejar la prensa;
+  - C, quitar todo el patrón de sentadilla (cuádriceps sale del plan);
+  - D, no recomendar dropset en ejercicios de una zona restringida.
+
+**Qué cambió:**
+- `BlockPlanner`: hecho nuevo `avoidedPatterns` con los patrones de las restricciones en vigor, sin repetir y en el orden de `MovementPattern`. No viaja a la IA (`PlanRationaleFacts.userFacingKeys` no cambia).
+- `PlanRationalePresenter`: con el hecho, la frase nombra lo que se quita: "Cuidamos tu Rodilla: quitamos zancadas y extensiones de pierna, que es lo que más suele cargar esa zona." Con varias zonas dice "esas zonas". Sin el hecho (plan guardado antes, o restricción sólo por ejercicio) queda la frase anterior.
+- `TrainingVocabularyPresenter.movementPatternName`: nombre de cada uno de los 22 patrones, en plural y a media oración. `Localizable.xcstrings`: 24 textos nuevos al final, con inglés.
+- `docs/poc/guion-demo.md` §3f: *"Mi plan quita lo que más carga la rodilla: zancadas y extensiones de pierna."*, con la nota de no decir que quita todo. `docs/poc/ambiente-demo.md` dice que la prensa y la sentadilla sí salen.
+- `PRUITests/Journeys/ProfileJourney.swift`: el paso de la restricción de codo revisa que "Por qué tu plan" diga "quitamos curls de bíceps y extensiones de tríceps".
+- No se sube la versión del generador: un plan guardado conserva su frase hasta que se regenere (al cambiar el perfil o una restricción).
+
+**Criterios:**
+- [x] Una restricción en vigor con patrones deja el hecho `avoidedPatterns`, sin repetir y en orden estable; sin restricciones, con todas resueltas o sólo por ejercicio, no hay hecho; una revisión vencida sigue contando (`RestrictionRationaleTests`).
+- [x] "Por qué tu plan es así" nombra lo que se quita, en español y en inglés, y con varias zonas dice "esas zonas" (`RestrictionRationaleTests`; paso E2E en `ProfileJourney`).
+- [x] Un plan guardado sin el hecho muestra la frase anterior; un valor desconocido no rompe la frase (`savedPlanWithoutFactKeepsOldSentence`).
+- [x] Cada patrón tiene nombre en español y en inglés, sin repetirse (`everyPatternHasAName`, `patternNamesAreDistinct`).
+- [x] El guion §3f y el ambiente demo dicen lo que el plan de verdad quita.
+
+**Evidencia:**
+- **Línea base** (`make test` sobre `025272d`): `✔ Test run with 671 tests in 93 suites passed` + `✔ Test run with 1046 tests in 142 suites passed` + `Executed 151 tests, with 0 failures`.
+- **Pruebas primero:** con el vocabulario listo y sin el hecho, 7 de las 12 pruebas nuevas fallaron por lo esperado (no había `avoidedPatterns` ni frase nueva).
+- **`make ci`:** `✔ Test run with 671 tests in 93 suites passed` + `✔ Test run with 1058 tests in 143 suites passed` + `Executed 151 tests, with 0 failures`; guard `OK: ninguna prueba se borra, desactiva ni reduce (base 025272d, 1883 → 1895 pruebas).`; builds de iOS y watchOS OK. Warnings nuevos: ninguno (siguen los dos de `ProfileView.swift`).
+- **E2E:** `make test-ui-smoke` 8 de 8 OK; `make test-ui-journey RECORRIDO="ProfileJourney PendingPlanJourney SupersetJourney"` 4 de 4 OK, con el paso nuevo de `ProfileJourney` ("quitamos curls de bíceps y extensiones de tríceps"). El simulador quedó apagado en las dos corridas. La carga de la Mac rondaba 150–230.
+- **Pendiente aparte (sin tarjeta):** en "¿Por qué este orden?" todos los ejercicios dicen "Trabaja un músculo que priorizas", porque los 8 grupos principales están en prioridad normal y esa prioridad también suma puntos. El orden sale bien; la frase no.
+
+Evidencia: rama `SCRUM-302-textos-restriccion`, PR #52, sobre `main` @ `025272d`. Terminada el 2026-11-29.
+
 ## SCRUM-188 · S-01 La fecha fija desplaza el reloj, no lo congela
 
 **Qué pasó:** al grabar el video del demo (2026-11-29, simulador, `main` en `025272d`) con `-PRFakeSignIn -PRFixedDate 2026-11-30`, lanzado un domingo a las 21:15, el descanso tras la primera serie marcó "885:16" en vez de ~1:00. El reloj de la app se congelaba en el mediodía del día fijado, pero la pantalla contaba el descanso con la hora real: 14 h 45 min de diferencia. La duración de un entrenamiento salía en 0. El video se grabó sin fecha fija.

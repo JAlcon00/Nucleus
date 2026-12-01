@@ -8,7 +8,9 @@ Cómo arrancar Nucleus con un perfil de ejemplo y 2 semanas de historial, para m
 - Intermedio, hipertrofia y mantenimiento.
 - Entrena lunes, martes, jueves y viernes, 60 minutos.
 - "Sobre ti" completo.
-- Restricción de rodilla con la nota "Me molesta la rodilla al bajar escaleras". Sale en Perfil › Restricciones, y el plan evita lo que la carga.
+- Restricción de rodilla con la nota "Me molesta la rodilla al bajar escaleras". Sale en Perfil › Restricciones.
+  - El plan quita zancadas y extensiones de pierna, lo que dice la regla de rodilla (SCRUM-209, versión 1). La prensa y la sentadilla sí salen.
+  - "Por qué tu plan es así" lo dice con esas palabras (SCRUM-302).
 
 **Historial:**
 - 8 entrenamientos completos en las 2 semanas anteriores al primer arranque, en los días elegidos.

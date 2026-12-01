@@ -182,6 +182,7 @@ Una línea por historia terminada después del 2026-11-02: `SCRUM-XX · título 
 - SCRUM-275 · PR-I006 Hablar con el entrenador desde Hoy · PR #50 · 2026-11-09 ([detalle](docs/archivo/mvp-plan-2026-11.md#fase-i-en-un-solo-pr-pr-50))
 - SCRUM-276 · PR-I007 El entrenador durante el entrenamiento · PR #50 · 2026-11-09 ([detalle](docs/archivo/mvp-plan-2026-11.md#fase-i-en-un-solo-pr-pr-50))
 - SCRUM-301 · Bug (P0): el peso con decimales se ve tal cual al entrenar · PR #51 · 2026-11-29 ([detalle](docs/archivo/mvp-plan-2026-11.md#scrum-301--bug-p0-el-peso-con-decimales-se-ve-tal-cual-al-entrenar))
+- SCRUM-302 · "Por qué tu plan" dice qué quita de verdad una restricción · PR #52 · 2026-11-29 ([detalle](docs/archivo/mvp-plan-2026-11.md#scrum-302--por-qué-tu-plan-dice-qué-quita-de-verdad-una-restricción))
 
 ---
 
