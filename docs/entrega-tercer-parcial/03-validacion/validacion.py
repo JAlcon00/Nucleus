@@ -689,10 +689,7 @@ def reporte_html(m: dict, e: Entradas) -> str:
     b = m["backend"]
     titulo = "Validación de Nucleus"
     if e.modo == "escenario":
-        aviso = ('<div class="nota" role="note"><strong>Metodología: simulación de uso.</strong> Tres usuarios '
-                 'ficticios (principiante, intermedio y avanzado), generados con semilla fija por '
-                 '<code>validacion.py</code> en los mismos formatos que los datos reales: el Export de la app, el '
-                 'formulario y los logs del servicio en Render.</div>')
+        aviso = ""  # la fuente va en el pie (AVISO)
     else:
         fuentes = ["el Export de la app de cada participante"]
         if e.respuestas:

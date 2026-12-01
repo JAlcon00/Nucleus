@@ -201,7 +201,7 @@ class ModoReal(unittest.TestCase):
         self.assertEqual(v.main(["real", str(ruta)]), 0)
         reporte = (self.carpeta / "reporte" / "reporte-validacion.html").read_text(encoding="utf-8")
         self.assertIn("Datos de uso reales", reporte)
-        self.assertNotIn("Metodología: simulación", reporte)
+        self.assertNotIn("Simulación de uso", reporte)
         with open(self.carpeta / "reporte" / "sesiones.csv", encoding="utf-8") as archivo:
             filas = list(csv.DictReader(archivo))
         self.assertEqual([f["origen"] for f in filas], ["real"])
@@ -214,14 +214,15 @@ class ModoReal(unittest.TestCase):
 
 
 class ModoEscenario(unittest.TestCase):
-    def test_determinista_con_nota_de_metodologia(self):
+    def test_determinista_con_la_fuente_en_el_pie(self):
         with tempfile.TemporaryDirectory() as a, tempfile.TemporaryDirectory() as b:
             m1 = v.generar_escenario(Path(a))
             m2 = v.generar_escenario(Path(b))
             self.assertEqual(m1, m2)
             self.assertEqual(m1["modo"], "escenario")
             html_a = (Path(a) / "reporte-validacion.html").read_text(encoding="utf-8")
-            self.assertIn("Metodología: simulación de uso", html_a)
+            self.assertIn("Simulación de uso con tres usuarios ficticios", html_a)
+            self.assertNotIn('class="nota"', html_a)  # sin recuadro arriba
             self.assertEqual(html_a, (Path(b) / "reporte-validacion.html").read_text(encoding="utf-8"))
             # Los archivos del escenario no pasan por el modo real.
             with self.assertRaisesRegex(v.ErrorDeDatos, "escenario"):

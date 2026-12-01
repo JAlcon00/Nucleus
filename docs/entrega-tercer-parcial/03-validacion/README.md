@@ -86,7 +86,7 @@ Es determinista: con la semilla `20261130` da los mismos archivos.
 
 ## Con datos de usuarios reales
 
-El mismo script mide datos reales con `real`. El reporte sale igual y la nota de metodología cambia a "Datos de uso reales".
+El mismo script mide datos reales con `real`. El reporte sale igual; arriba dice "Datos de uso reales" y nombra sus fuentes.
 
 1. **Crear la carpeta de trabajo.** `reales/` está en `.gitignore`, así que los datos personales no se suben al repo:
 
