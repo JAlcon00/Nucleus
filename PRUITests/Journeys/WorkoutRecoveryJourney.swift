@@ -148,6 +148,17 @@ final class WorkoutRecoveryJourney: PRUITestCase {
             XCTAssertTrue(element(app, "why.reason.0").appears(within: 5), "Dice de dónde salió el peso")
             tap(app, "why.done")
             XCTAssertTrue(element(app, "workout.completeSet").appears(within: 5), "\"Completar serie\" sigue a la mano")
+
+            // SCRUM-301: el peso que se escribe se ve tal cual; antes 7.5 se veía "8 kg".
+            tap(app, "workout.weight.value")
+            let field = element(app, "workout.weight.field")
+            XCTAssertTrue(field.appears(within: 5), "Abre el teclado del peso")
+            field.tap()
+            let typed = (field.value as? String) ?? ""
+            field.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: typed.count) + "7.5")
+            let shown = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Peso: 7.5 ")).firstMatch
+            XCTAssertTrue(shown.appears(within: 5),
+                          "El peso se ve con su medio kilo: '\(element(app, "workout.weight.value").label)'")
         }
 
         // SCRUM-234: con todo ocupado se ofrece un sustituto; al elegirlo se sigue con él.
