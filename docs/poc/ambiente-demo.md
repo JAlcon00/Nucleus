@@ -62,6 +62,13 @@ xcrun simctl launch booted creadevs.PR -PRDemoData
 xcrun simctl launch booted creadevs.PR -PRDemoData -PRFixedDate 2026-10-26
 ```
 
+Con la fecha fija sólo cambia el día (SCRUM-188):
+- **La hora es la real y avanza.** El descanso cuenta hacia atrás desde su duración y el resumen da la duración real del entrenamiento. Antes el reloj se congelaba a mediodía: el descanso marcaba cientos de minutos y la duración salía en 0.
+- **Cerrar y reabrir el mismo día no hace retroceder la hora,** así que el descanso sigue con lo que de verdad le queda. Reabre con el mismo comando y los mismos argumentos: tocar el ícono abre la app sin ellos, con tus datos de siempre y la fecha real.
+- **Pasada la medianoche,** si la app sigue abierta, "hoy" pasa al día siguiente del fijado, como con el reloj real.
+- **No se guarda nada en Salud.** Las fechas de la app no son las reales y ensuciarían tus datos, así que con la fecha fija Salud queda apagada. Las pruebas de UI usan una Salud falsa y sí la ven.
+- **No uses el Apple Watch con la fecha fija.** El reloj cuenta el descanso con su propia hora, que es la real.
+
 ## Empezar el demo de cero
 
 El historial se fecha respecto al **primer** arranque con `-PRDemoData`. Si sembraste días antes, vuelve a sembrar el mismo día del demo.

@@ -177,7 +177,7 @@ struct SetInputControl: View {
 // MARK: - RestTimerView (SKILL §41)
 
 /// Vista del descanso: tiempo restante grande + "Skip" y "+30 sec". Sólo envía intents;
-/// la cuenta la hace la vista con el reloj de la UI (no posesión de estado de negocio).
+/// la cuenta la hace el owner con el reloj de la app (no posesión de estado de negocio).
 struct RestTimerView: View {
     /// Segundos restantes (computados por el owner contra `RestTimerState.remaining(at:)`).
     let remainingSeconds: Int
@@ -202,6 +202,7 @@ struct RestTimerView: View {
                 .font(.system(size: digitsSize, weight: .bold, design: .rounded))
                 .monospacedDigit()
                 .accessibilityLabel("Descanso \(minutes) minutos \(seconds) segundos")
+                .accessibilityIdentifier("workout.restTimer")
 
             HStack(spacing: DSpace.m) {
                 Button("Saltar", action: onSkip)
