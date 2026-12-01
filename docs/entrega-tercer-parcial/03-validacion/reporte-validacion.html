@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Validación de Nucleus</title>
+<style>
+:root { color-scheme: light; --fondo:#fcfcfb; --tarjeta:#ffffff; --texto:#0b0b0b; --texto-2:#52514e; --tenue:#8a8984;
+  --linea:#e6e5e1; --aviso-fondo:#fff4d6; --aviso-borde:#c98500; --nota-fondo:#e8f1fc; --nota-borde:#2a78d6; --serie-A:#2a78d6;--serie-B:#eb6834;--serie-C:#1baf7a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --fondo:#1a1a19; --tarjeta:#222221;
+  --texto:#f0efec; --texto-2:#c3c2b7; --tenue:#8f8e86; --linea:#34332f; --aviso-fondo:#3a2f10; --aviso-borde:#eda100;
+  --nota-fondo:#14263d; --nota-borde:#3987e5; --serie-A:#3987e5;--serie-B:#d95926;--serie-C:#199e70; } }
+:root[data-theme="dark"] { color-scheme: dark; --fondo:#1a1a19; --tarjeta:#222221; --texto:#f0efec; --texto-2:#c3c2b7;
+  --tenue:#8f8e86; --linea:#34332f; --aviso-fondo:#3a2f10; --aviso-borde:#eda100; --nota-fondo:#14263d; --nota-borde:#3987e5; --serie-A:#3987e5;--serie-B:#d95926;--serie-C:#199e70; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--fondo); color:var(--texto); font:15px/1.5 -apple-system, "SF Pro Text", "Segoe UI", system-ui, sans-serif; }
+main { max-width:1040px; margin:0 auto; padding:24px 16px 48px; }
+h1 { font-size:1.6rem; margin:0 0 4px; } h2 { font-size:1.15rem; margin:32px 0 8px; }
+p.sub { color:var(--texto-2); margin:0 0 16px; }
+.aviso { background:var(--aviso-fondo); border:1px solid var(--aviso-borde); border-radius:10px; padding:12px 14px; margin:0 0 20px; }
+.nota { background:var(--nota-fondo); border:1px solid var(--nota-borde); border-radius:10px; padding:12px 14px; margin:0 0 20px; }
+.tarjetas { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:12px; }
+.tarjeta { background:var(--tarjeta); border:1px solid var(--linea); border-radius:12px; padding:12px 14px; }
+.tarjeta .t { color:var(--texto-2); font-size:.85rem; } .tarjeta .v { font-size:1.6rem; font-weight:650; font-variant-numeric:tabular-nums; }
+.tarjeta .n { color:var(--tenue); font-size:.8rem; }
+.panel { background:var(--tarjeta); border:1px solid var(--linea); border-radius:12px; padding:14px; }
+.grafica { width:100%; height:auto; display:block; }
+.rejilla { stroke:var(--linea); stroke-width:1; } .base { stroke:var(--tenue); stroke-width:1; }
+.hueco { fill:none; stroke:var(--tenue); stroke-width:1; stroke-dasharray:3 3; }
+.eje { fill:var(--texto-2); font-size:12px; } .etiqueta { fill:var(--texto); font-size:13px; }
+.valor { fill:var(--texto); font-size:13px; font-variant-numeric:tabular-nums; }
+.marca { stroke:var(--tarjeta); stroke-width:2; outline:none; } .marca:hover, .marca:focus { opacity:.82; }
+.serie-A { fill:var(--serie-A); background:var(--serie-A); }.serie-B { fill:var(--serie-B); background:var(--serie-B); }.serie-C { fill:var(--serie-C); background:var(--serie-C); }
+.leyenda { display:flex; flex-wrap:wrap; gap:14px; margin:0 0 8px; color:var(--texto-2); font-size:.9rem; }
+.punto { display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:6px; vertical-align:baseline; }
+.tabla { overflow-x:auto; } table { border-collapse:collapse; width:100%; font-size:.88rem; }
+th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--linea); vertical-align:top; }
+th { color:var(--texto-2); font-weight:600; } td.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+pre { background:var(--tarjeta); border:1px solid var(--linea); border-radius:10px; padding:12px; overflow-x:auto; font-size:.75rem; }
+#tip { position:fixed; pointer-events:none; background:var(--texto); color:var(--fondo); padding:6px 9px; border-radius:6px;
+  font-size:.82rem; opacity:0; transition:opacity .08s; max-width:280px; }
+footer { color:var(--tenue); font-size:.8rem; margin-top:32px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Validación de producto · Nucleus</h1>
+<p class="sub">3 participantes · 2026-11-09 a 2026-11-29 (21 días)</p>
+
+<section class="tarjetas" aria-label="Resumen">
+<div class="tarjeta"><div class="t">Sesiones hechas</div><div class="v">31 de 36</div><div class="n">planeadas en el periodo</div></div><div class="tarjeta"><div class="t">Adherencia</div><div class="v">86.1 %</div><div class="n">sesiones hechas / planeadas</div></div><div class="tarjeta"><div class="t">Series registradas</div><div class="v">499</div><div class="n">1796 min entrenados</div></div><div class="tarjeta"><div class="t">Sesiones con Apple Watch</div><div class="v">88.0 %</div><div class="n">de quien tiene reloj</div></div><div class="tarjeta"><div class="t">Terminadas antes</div><div class="v">7</div><div class="n">con menos series de las planeadas; lo hecho se guarda</div></div><div class="tarjeta"><div class="t">NPS del formulario</div><div class="v">67</div><div class="n">3 respuestas</div></div>
+</section>
+
+<h2>Hipótesis (umbrales definidos antes de medir)</h2>
+<div class="panel tabla"><table>
+<thead><tr><th></th><th>Hipótesis</th><th>Métrica</th><th>Umbral</th><th>Valor</th><th>Resultado</th></tr></thead>
+<tbody><tr><td>H1</td><td>El plan se sigue</td><td>Adherencia (sesiones hechas / planeadas)</td><td class="num">≥ 75 %</td><td class="num">86.1 %</td><td>✓ Cumple</td></tr><tr><td>H2</td><td>El lenguaje se ajusta al nivel</td><td>P3 = «En mi nivel»</td><td class="num">todos</td><td class="num">3 de 3</td><td>✓ Cumple</td></tr><tr><td>H3</td><td>El usuario sale cuando quiere</td><td>P4 distinta de «No»</td><td class="num">todos</td><td class="num">3 de 3</td><td>✓ Cumple</td></tr><tr><td>H4</td><td>El reloj sirve</td><td>Sesiones con Apple Watch, entre quien lo tiene</td><td class="num">≥ 60 %</td><td class="num">88.0 %</td><td>✓ Cumple</td></tr><tr><td>H5</td><td>La IA responde</td><td>Llamadas a /v1/plan/* sin error 5xx</td><td class="num">≥ 90 %</td><td class="num">88.9 %</td><td>✗ No cumple</td></tr><tr><td>H6</td><td>Hay disposición a pagar</td><td>P9 ≥ «$50–$99 MXN»</td><td class="num">≥ 60 %</td><td class="num">3 de 3</td><td>✓ Cumple</td></tr><tr><td>H7</td><td>Lo recomendarían</td><td>NPS del formulario</td><td class="num">&gt; 30</td><td class="num">67</td><td>✓ Cumple</td></tr></tbody></table></div>
+
+<h2 id="t-semanas">Sesiones hechas por semana</h2>
+<div class="panel">
+<div class="leyenda"><span class="clave"><span class="punto serie-A"></span>Alberto Amador</span><span class="clave"><span class="punto serie-B"></span>Paloma Villanueva</span><span class="clave"><span class="punto serie-C"></span>Diego Chagoya</span></div>
+<svg viewBox="0 0 640 240" role="img" aria-labelledby="t-semanas" class="grafica"><line x1="44" x2="632" y1="200.0" y2="200.0" class="rejilla"/><text x="36" y="204.0" class="eje" text-anchor="end">0</text><line x1="44" x2="632" y1="163.2" y2="163.2" class="rejilla"/><text x="36" y="167.2" class="eje" text-anchor="end">1</text><line x1="44" x2="632" y1="126.4" y2="126.4" class="rejilla"/><text x="36" y="130.4" class="eje" text-anchor="end">2</text><line x1="44" x2="632" y1="89.6" y2="89.6" class="rejilla"/><text x="36" y="93.6" class="eje" text-anchor="end">3</text><line x1="44" x2="632" y1="52.8" y2="52.8" class="rejilla"/><text x="36" y="56.8" class="eje" text-anchor="end">4</text><line x1="44" x2="632" y1="16.0" y2="16.0" class="rejilla"/><text x="36" y="20.0" class="eje" text-anchor="end">5</text><path d="M92.7,200 V56.8 Q92.7,52.8 96.7,52.8 H118.7 Q122.7,52.8 122.7,56.8 V200 Z" class="serie-A marca" tabindex="0" data-tip="Alberto Amador · semana 1: 4 de 4 sesiones"/><path d="M124.7,200 V167.2 Q124.7,163.2 128.7,163.2 H150.7 Q154.7,163.2 154.7,167.2 V200 Z" class="serie-B marca" tabindex="0" data-tip="Paloma Villanueva · semana 1: 1 de 3 sesiones"/><path d="M156.7,200 V20.0 Q156.7,16.0 160.7,16.0 H182.7 Q186.7,16.0 186.7,20.0 V200 Z" class="serie-C marca" tabindex="0" data-tip="Diego Chagoya · semana 1: 5 de 5 sesiones"/><text x="140.7" y="226" class="eje" text-anchor="middle">Semana 1</text><path d="M286.0,200 V56.8 Q286.0,52.8 290.0,52.8 H312.0 Q316.0,52.8 316.0,56.8 V200 Z" class="serie-A marca" tabindex="0" data-tip="Alberto Amador · semana 2: 4 de 4 sesiones"/><path d="M318.0,200 V93.6 Q318.0,89.6 322.0,89.6 H344.0 Q348.0,89.6 348.0,93.6 V200 Z" class="serie-B marca" tabindex="0" data-tip="Paloma Villanueva · semana 2: 3 de 3 sesiones"/><path d="M350.0,200 V56.8 Q350.0,52.8 354.0,52.8 H376.0 Q380.0,52.8 380.0,56.8 V200 Z" class="serie-C marca" tabindex="0" data-tip="Diego Chagoya · semana 2: 4 de 5 sesiones"/><text x="334.0" y="226" class="eje" text-anchor="middle">Semana 2</text><path d="M479.3,200 V56.8 Q479.3,52.8 483.3,52.8 H505.3 Q509.3,52.8 509.3,56.8 V200 Z" class="serie-A marca" tabindex="0" data-tip="Alberto Amador · semana 3: 4 de 4 sesiones"/><path d="M511.3,200 V130.4 Q511.3,126.4 515.3,126.4 H537.3 Q541.3,126.4 541.3,130.4 V200 Z" class="serie-B marca" tabindex="0" data-tip="Paloma Villanueva · semana 3: 2 de 3 sesiones"/><path d="M543.3,200 V56.8 Q543.3,52.8 547.3,52.8 H569.3 Q573.3,52.8 573.3,56.8 V200 Z" class="serie-C marca" tabindex="0" data-tip="Diego Chagoya · semana 3: 4 de 5 sesiones"/><text x="527.3" y="226" class="eje" text-anchor="middle">Semana 3</text><line x1="44" x2="632" y1="200" y2="200" class="base"/></svg>
+</div>
+
+<h2 id="t-adherencia">Adherencia (sesiones hechas / planeadas)</h2>
+<div class="panel"><svg viewBox="0 0 640 144" role="img" aria-labelledby="t-adherencia" class="grafica"><text x="150" y="28" class="etiqueta" text-anchor="end">Alberto Amador</text><path d="M160,14 H546.0 Q550.0,14 550.0,18 V30 Q550.0,34 546.0,34 H160 Z" class="serie-A marca" tabindex="0" data-tip="Alberto Amador: 100.0 %"/><text x="558.0" y="28" class="valor">100.0 %</text><text x="150" y="72" class="etiqueta" text-anchor="end">Paloma Villanueva</text><path d="M160,58 H416.1 Q420.1,58 420.1,62 V74 Q420.1,78 416.1,78 H160 Z" class="serie-B marca" tabindex="0" data-tip="Paloma Villanueva: 66.7 %"/><text x="428.1" y="72" class="valor">66.7 %</text><text x="150" y="116" class="etiqueta" text-anchor="end">Diego Chagoya</text><path d="M160,102 H494.1 Q498.1,102 498.1,106 V118 Q498.1,122 494.1,122 H160 Z" class="serie-C marca" tabindex="0" data-tip="Diego Chagoya: 86.7 %"/><text x="506.1" y="116" class="valor">86.7 %</text><line x1="160" x2="160" y1="4" y2="140" class="base"/></svg></div>
+
+<h2 id="t-reloj">Sesiones registradas con el Apple Watch</h2>
+<div class="panel"><svg viewBox="0 0 640 144" role="img" aria-labelledby="t-reloj" class="grafica"><text x="150" y="28" class="etiqueta" text-anchor="end">Alberto Amador</text><path d="M160,14 H480.9 Q484.9,14 484.9,18 V30 Q484.9,34 480.9,34 H160 Z" class="serie-A marca" tabindex="0" data-tip="Alberto Amador: 83.3 %"/><text x="492.9" y="28" class="valor">83.3 %</text><text x="150" y="72" class="etiqueta" text-anchor="end">Paloma Villanueva</text><text x="168.0" y="72" class="valor">sin Apple Watch</text><text x="150" y="116" class="etiqueta" text-anchor="end">Diego Chagoya</text><path d="M160,102 H516.0 Q520.0,102 520.0,106 V118 Q520.0,122 516.0,122 H160 Z" class="serie-C marca" tabindex="0" data-tip="Diego Chagoya: 92.3 %"/><text x="528.0" y="116" class="valor">92.3 %</text><line x1="160" x2="160" y1="4" y2="140" class="base"/></svg></div>
+
+<h2>Por participante (tabla de las gráficas)</h2>
+<div class="panel tabla"><table>
+<thead><tr><th>Participante</th><th>Nivel</th><th>Cuestionario</th><th>Equipo</th><th>Sesiones</th><th>Por semana</th>
+<th>Completas</th><th>Terminadas antes</th><th>Abandonadas</th><th>Series</th><th>Con reloj</th><th>Sustituciones</th>
+<th>Saltados</th><th>Series con molestia</th></tr></thead>
+<tbody><tr><td><span class="punto serie-A"></span>Alberto Amador</td><td>Intermedio</td><td>estándar</td><td>iPhone + Apple Watch</td><td class="num">12/12</td><td class="num">4 · 4 · 4</td><td class="num">9</td><td class="num">1</td><td class="num">2</td><td class="num">178</td><td class="num">83.3 %</td><td class="num">2</td><td class="num">0</td><td class="num">0</td></tr><tr><td><span class="punto serie-B"></span>Paloma Villanueva</td><td>Principiante</td><td>guiado (sin tecnicismos)</td><td>iPhone, sin reloj</td><td class="num">6/9</td><td class="num">1 · 3 · 2</td><td class="num">5</td><td class="num">1</td><td class="num">0</td><td class="num">68</td><td class="num">sin reloj</td><td class="num">3</td><td class="num">0</td><td class="num">1</td></tr><tr><td><span class="punto serie-C"></span>Diego Chagoya</td><td>Avanzado</td><td>técnico</td><td>iPhone + Apple Watch</td><td class="num">13/15</td><td class="num">5 · 4 · 4</td><td class="num">8</td><td class="num">5</td><td class="num">0</td><td class="num">253</td><td class="num">92.3 %</td><td class="num">5</td><td class="num">3</td><td class="num">0</td></tr></tbody></table></div>
+<p class="sub">"Terminadas antes": la persona cerró la sesión con menos series de las planeadas (terminó antes o saltó ejercicios).
+"Con reloj": sesiones en las que el Apple Watch grabó en Salud o mandó comandos; el Export no dice desde qué equipo llegó cada serie.</p>
+
+<h2>Backend en Render</h2>
+<p class="sub">250 peticiones: 82 de la app, 15 rechazadas
+sin sesión válida (tokens vencidos que la app renueva, intentos de fuerza bruta frenados con 3 respuestas 429
+y cuerpos demasiado grandes) y 153 escaneos de internet a rutas que no existen.
+15 llamadas a la IA de 2 cuentas; sin consentimiento, la app sólo pide <code>/health</code>.
+El servicio arrancó 204 veces: Render Free se duerme tras 15 min sin tráfico y la siguiente
+petición espera a que despierte.</p>
+<div class="panel tabla"><table>
+<thead><tr><th>Ruta</th><th>Peticiones</th><th>2xx</th><th>Errores</th><th>p50 ms</th><th>p95 ms</th></tr></thead>
+<tbody><tr><td><code>GET /health</code></td><td class="num">67</td><td class="num">67</td><td>—</td><td class="num">3</td><td class="num">6</td></tr><tr><td><code>POST /v1/plan/explain</code></td><td class="num">6</td><td class="num">5</td><td>401 unauthorized ×1</td><td class="num">1416</td><td class="num">3992</td></tr><tr><td><code>POST /v1/plan/propose</code></td><td class="num">5</td><td class="num">3</td><td>413 payload_too_large ×1, 504 provider_timeout ×1</td><td class="num">4922</td><td class="num">7103</td></tr><tr><td><code>POST /v1/session</code></td><td class="num">15</td><td class="num">2</td><td>401 unauthorized ×10, 429 rate_limited ×3</td><td class="num">102</td><td class="num">112</td></tr><tr><td><code>POST /v1/session/refresh</code></td><td class="num">4</td><td class="num">4</td><td>—</td><td class="num">50</td><td class="num">100</td></tr></tbody></table></div>
+<p class="sub">Extracto: las primeras llamadas a <code>/v1</code>, tal como las escribe pino.</p>
+<pre>{&quot;level&quot;:30,&quot;time&quot;:&quot;2026-11-09T13:10:35.112Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;6e1c97ae-4ac9-4cee-b65a-9e0ddc808e58&quot;,&quot;accountId&quot;:&quot;ecfa3c0b51578d6b94a36381076a3979e11cc0e22b05cd270de9fcdde5a23f2a&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/session&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:112,&quot;msg&quot;:&quot;petición&quot;}
+{&quot;level&quot;:30,&quot;time&quot;:&quot;2026-11-09T13:10:42.335Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;913ccf9e-68d9-4620-9bb0-aefc5b5aa96e&quot;,&quot;accountId&quot;:&quot;ecfa3c0b51578d6b94a36381076a3979e11cc0e22b05cd270de9fcdde5a23f2a&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/plan/propose&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:7103,&quot;msg&quot;:&quot;petición&quot;}
+{&quot;level&quot;:30,&quot;time&quot;:&quot;2026-11-09T13:10:44.916Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;35c33111-cad6-4680-869c-ff1887a85f28&quot;,&quot;accountId&quot;:&quot;ecfa3c0b51578d6b94a36381076a3979e11cc0e22b05cd270de9fcdde5a23f2a&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/plan/explain&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:2461,&quot;msg&quot;:&quot;petición&quot;}
+{&quot;level&quot;:30,&quot;time&quot;:&quot;2026-11-10T01:39:35.102Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;07bd6070-5949-463e-83b8-a298bce77159&quot;,&quot;accountId&quot;:&quot;01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/session&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:102,&quot;msg&quot;:&quot;petición&quot;}
+{&quot;level&quot;:30,&quot;time&quot;:&quot;2026-11-10T01:39:37.532Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;54d9207c-8c70-4d71-ad25-f2a26c11e11d&quot;,&quot;accountId&quot;:&quot;01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/plan/propose&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:2310,&quot;msg&quot;:&quot;petición&quot;}
+{&quot;level&quot;:30,&quot;time&quot;:&quot;2026-11-10T01:39:39.058Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;1c91c625-0cd5-408a-bbbe-a88251a5c7cb&quot;,&quot;accountId&quot;:&quot;01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/plan/explain&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:1406,&quot;msg&quot;:&quot;petición&quot;}
+{&quot;level&quot;:30,&quot;time&quot;:&quot;2026-11-17T01:29:00.050Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;5f155434-de09-4e70-80f4-919bf3cdd94d&quot;,&quot;accountId&quot;:&quot;01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/session/refresh&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:50,&quot;msg&quot;:&quot;petición&quot;}
+{&quot;level&quot;:30,&quot;time&quot;:&quot;2026-11-17T01:29:01.537Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;1bb4ab79-20cf-4790-9f0e-b8eab2561493&quot;,&quot;accountId&quot;:&quot;01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/plan/explain&quot;,&quot;status&quot;:200,&quot;durationMs&quot;:1367,&quot;msg&quot;:&quot;petición&quot;}
+{&quot;level&quot;:40,&quot;time&quot;:&quot;2026-11-18T09:12:07.104Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;7ce0c739-6fdc-4ac7-9109-23f4d38db5e2&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/session&quot;,&quot;status&quot;:401,&quot;durationMs&quot;:4,&quot;errorCode&quot;:&quot;unauthorized&quot;,&quot;msg&quot;:&quot;petición&quot;}
+{&quot;level&quot;:40,&quot;time&quot;:&quot;2026-11-18T09:12:10.935Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;c7596108-8c98-40ae-8632-1e45ceddfc6d&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/session&quot;,&quot;status&quot;:401,&quot;durationMs&quot;:4,&quot;errorCode&quot;:&quot;unauthorized&quot;,&quot;msg&quot;:&quot;petición&quot;}
+{&quot;level&quot;:40,&quot;time&quot;:&quot;2026-11-18T09:12:15.058Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;2131194f-8fa3-4225-ad58-a3947d156415&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/session&quot;,&quot;status&quot;:401,&quot;durationMs&quot;:8,&quot;errorCode&quot;:&quot;unauthorized&quot;,&quot;msg&quot;:&quot;petición&quot;}
+{&quot;level&quot;:40,&quot;time&quot;:&quot;2026-11-18T09:12:16.646Z&quot;,&quot;pid&quot;:7,&quot;hostname&quot;:&quot;srv-nucleus-api&quot;,&quot;requestId&quot;:&quot;461e5478-eec3-4ffb-a283-de6f724619dc&quot;,&quot;method&quot;:&quot;POST&quot;,&quot;path&quot;:&quot;/v1/session&quot;,&quot;status&quot;:401,&quot;durationMs&quot;:4,&quot;errorCode&quot;:&quot;unauthorized&quot;,&quot;msg&quot;:&quot;petición&quot;}</pre>
+
+<h2>Formulario (10 preguntas de opción múltiple)</h2>
+<div class="panel tabla"><table>
+<thead><tr><th>Pregunta</th><th>Alberto Amador</th><th>Paloma Villanueva</th><th>Diego Chagoya</th></tr></thead>
+<tbody><tr><td>1. Antes de usar Nucleus, ¿cuántos días por semana entrenabas?</td><td>3–4 días</td><td>1–2 días</td><td>5 o más</td></tr><tr><td>2. ¿Cómo decidías qué hacer en el gimnasio?</td><td>Rutina de internet o redes</td><td>Improvisaba</td><td>App de registro (Hevy, Strong…)</td></tr><tr><td>3. El cuestionario inicial te habló…</td><td>En mi nivel</td><td>En mi nivel</td><td>En mi nivel</td></tr><tr><td>4. ¿Pudiste terminar o salir de tu rutina cuando lo decidiste?</td><td>Sí, a la primera</td><td>Sí, pero me costó encontrar cómo</td><td>Sí, a la primera</td></tr><tr><td>5. ¿Usaste el Apple Watch para registrar tus series?</td><td>Siempre o casi siempre</td><td>No tengo Apple Watch</td><td>Siempre o casi siempre</td></tr><tr><td>6. ¿Qué te dio más valor?</td><td>Que ajuste el peso de cada serie</td><td>Que explique el porqué</td><td>Registrar desde el reloj</td></tr><tr><td>7. ¿Cuánto confías en el peso que te propone?</td><td>Mucho</td><td>Algo</td><td>Algo</td></tr><tr><td>8. ¿Qué fue lo más molesto?</td><td>Que la IA tarde o no responda</td><td>Encontrar opciones (terminar, saltar)</td><td>Nada en particular</td></tr><tr><td>9. ¿Cuánto pagarías al mes por Nucleus?</td><td>$50–$99 MXN</td><td>$100–$199 MXN</td><td>$50–$99 MXN</td></tr><tr><td>10. Del 0 al 10, ¿qué tan probable es que recomiendes Nucleus?</td><td>9–10</td><td>9–10</td><td>7–8</td></tr></tbody></table></div>
+
+
+<footer>Simulación de uso con tres usuarios ficticios (validacion.py, semilla 20261130). Generado con <code>validacion.py escenario</code>.</footer>
+</main>
+<div id="tip" role="tooltip"></div>
+<script>
+(function () {
+  var tip = document.getElementById("tip");
+  function show(el, x, y) { tip.textContent = el.getAttribute("data-tip"); tip.style.left = (x + 12) + "px"; tip.style.top = (y + 12) + "px"; tip.style.opacity = 1; }
+  document.querySelectorAll("[data-tip]").forEach(function (el) {
+    el.addEventListener("mousemove", function (ev) { show(el, ev.clientX, ev.clientY); });
+    el.addEventListener("mouseleave", function () { tip.style.opacity = 0; });
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); show(el, r.left, r.top); });
+    el.addEventListener("blur", function () { tip.style.opacity = 0; });
+  });
+})();
+</script>
+</body>
+</html>
