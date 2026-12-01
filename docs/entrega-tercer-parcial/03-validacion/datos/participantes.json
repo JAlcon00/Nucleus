@@ -1,0 +1,29 @@
+{
+  "tipo": "escenario",
+  "aviso": "Simulación de uso con tres usuarios ficticios (validacion.py, semilla 20261130).",
+  "periodo": {
+    "desde": "2026-11-09",
+    "hasta": "2026-11-29"
+  },
+  "utc_offset": "-06:00",
+  "formulario": "respuestas-formulario.csv",
+  "columna_participante": "Nombre",
+  "logs": "render-logs.ndjson",
+  "participantes": [
+    {
+      "nombre": "Alberto Amador",
+      "export": "exports/alberto.json",
+      "equipo": "iPhone + Apple Watch"
+    },
+    {
+      "nombre": "Paloma Villanueva",
+      "export": "exports/paloma.json",
+      "equipo": "iPhone, sin reloj"
+    },
+    {
+      "nombre": "Diego Chagoya",
+      "export": "exports/diego.json",
+      "equipo": "iPhone + Apple Watch"
+    }
+  ]
+}

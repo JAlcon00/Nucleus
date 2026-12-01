@@ -1,0 +1,658 @@
+{"level":30,"time":"2026-11-09T06:28:59.955Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-09T06:29:00.711Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c4f05393-0980-43cc-b22c-37e470f615ee","method":"GET","path":"/xmlrpc.php","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-09T06:44:02.954Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-09T08:12:59.409Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-09T08:13:00.486Z","pid":7,"hostname":"srv-nucleus-api","requestId":"5c613a9f-574a-4712-86c7-6beb27bdf80b","method":"POST","path":"/phpmyadmin/","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-09T08:21:00.402Z","pid":7,"hostname":"srv-nucleus-api","requestId":"3075861a-f057-4a56-b902-be5ddb390753","method":"GET","path":"/api/v1/users","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-09T08:36:01.442Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-09T10:52:59.990Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-09T10:53:00.511Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d80d96b0-d9cc-4e25-9ebc-51c6ad6b3f04","method":"POST","path":"/robots.txt","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-09T11:08:01.032Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-09T11:55:59.569Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-09T11:56:00.565Z","pid":7,"hostname":"srv-nucleus-api","requestId":"52fa1566-96bc-4e8a-b58e-99da79574f40","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-09T12:11:04.098Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-09T13:08:59.309Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-09T13:09:00.098Z","pid":7,"hostname":"srv-nucleus-api","requestId":"cceb5f2c-0b6e-46ad-b532-6e4997bc46e2","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-09T13:10:35.112Z","pid":7,"hostname":"srv-nucleus-api","requestId":"6e1c97ae-4ac9-4cee-b65a-9e0ddc808e58","accountId":"ecfa3c0b51578d6b94a36381076a3979e11cc0e22b05cd270de9fcdde5a23f2a","method":"POST","path":"/v1/session","status":200,"durationMs":112,"msg":"petición"}
+{"level":30,"time":"2026-11-09T13:10:42.335Z","pid":7,"hostname":"srv-nucleus-api","requestId":"913ccf9e-68d9-4620-9bb0-aefc5b5aa96e","accountId":"ecfa3c0b51578d6b94a36381076a3979e11cc0e22b05cd270de9fcdde5a23f2a","method":"POST","path":"/v1/plan/propose","status":200,"durationMs":7103,"msg":"petición"}
+{"level":30,"time":"2026-11-09T13:10:44.916Z","pid":7,"hostname":"srv-nucleus-api","requestId":"35c33111-cad6-4680-869c-ff1887a85f28","accountId":"ecfa3c0b51578d6b94a36381076a3979e11cc0e22b05cd270de9fcdde5a23f2a","method":"POST","path":"/v1/plan/explain","status":200,"durationMs":2461,"msg":"petición"}
+{"level":30,"time":"2026-11-09T13:25:48.329Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-09T22:10:59.770Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-09T22:11:00.512Z","pid":7,"hostname":"srv-nucleus-api","requestId":"3d7c9671-da90-43f9-a081-5de53685d74e","method":"HEAD","path":"/server-status","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-09T22:26:01.981Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T00:21:59.484Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-10T00:22:00.679Z","pid":7,"hostname":"srv-nucleus-api","requestId":"4748ea21-b117-4880-8396-04262575d324","method":"GET","path":"/xmlrpc.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-10T00:30:00.981Z","pid":7,"hostname":"srv-nucleus-api","requestId":"713e1e42-c67f-44a2-afbd-a63da48c489f","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-10T00:45:03.041Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T01:37:59.564Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-10T01:38:00.137Z","pid":7,"hostname":"srv-nucleus-api","requestId":"8620cfca-4b24-406a-91ee-5f8af7c78094","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-10T01:39:35.102Z","pid":7,"hostname":"srv-nucleus-api","requestId":"07bd6070-5949-463e-83b8-a298bce77159","accountId":"01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002","method":"POST","path":"/v1/session","status":200,"durationMs":102,"msg":"petición"}
+{"level":30,"time":"2026-11-10T01:39:37.532Z","pid":7,"hostname":"srv-nucleus-api","requestId":"54d9207c-8c70-4d71-ad25-f2a26c11e11d","accountId":"01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002","method":"POST","path":"/v1/plan/propose","status":200,"durationMs":2310,"msg":"petición"}
+{"level":30,"time":"2026-11-10T01:39:39.058Z","pid":7,"hostname":"srv-nucleus-api","requestId":"1c91c625-0cd5-408a-bbbe-a88251a5c7cb","accountId":"01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002","method":"POST","path":"/v1/plan/explain","status":200,"durationMs":1406,"msg":"petición"}
+{"level":30,"time":"2026-11-10T01:54:39.745Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T02:56:00.009Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-10T02:56:00.539Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f8039725-33c7-4551-990e-a69b254d2009","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-10T03:11:02.547Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T06:25:00.051Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-10T06:25:00.821Z","pid":7,"hostname":"srv-nucleus-api","requestId":"b3d16668-28f9-4427-8f03-9f4fa4e1c54c","method":"GET","path":"/actuator/health","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-10T06:40:04.386Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T07:43:00.045Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-10T07:43:00.773Z","pid":7,"hostname":"srv-nucleus-api","requestId":"de865d40-b80b-41ea-b53b-56fedde31fd9","method":"POST","path":"/wp-admin/setup-config.php","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-10T07:58:03.248Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T08:05:59.924Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-10T08:06:00.470Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c7b5c565-6792-4d96-bf87-f0c653c2ab8a","method":"GET","path":"/actuator/health","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-10T08:21:03.470Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T11:36:59.417Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-10T11:37:00.120Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e1c3560a-e9d5-4716-a2cf-e5dc5e57979e","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-10T11:52:03.362Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T12:43:59.703Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-10T12:44:00.128Z","pid":7,"hostname":"srv-nucleus-api","requestId":"85e96db7-900a-4fe7-9a54-9ff981db707d","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-10T12:59:01.144Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T15:28:59.903Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-10T15:29:00.925Z","pid":7,"hostname":"srv-nucleus-api","requestId":"5d231548-9bbf-4510-b194-6002824b3bee","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-10T15:44:02.503Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T17:18:58.973Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-10T17:19:00.339Z","pid":7,"hostname":"srv-nucleus-api","requestId":"853a0c43-a5e0-44ff-91b6-7961dfd2adb4","method":"GET","path":"/phpmyadmin/","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-10T17:34:03.701Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T18:20:00.407Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-10T18:20:00.894Z","pid":7,"hostname":"srv-nucleus-api","requestId":"faaf48e2-3c64-4554-8943-79684fe85204","method":"GET","path":"/health","status":200,"durationMs":5,"msg":"petición"}
+{"level":30,"time":"2026-11-10T18:35:01.185Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T20:50:59.246Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-10T20:51:00.587Z","pid":7,"hostname":"srv-nucleus-api","requestId":"0188253a-cc29-40df-89e6-1cf00691c397","method":"GET","path":"/cgi-bin/luci","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-10T21:06:03.288Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-10T21:11:59.823Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-10T21:12:00.976Z","pid":7,"hostname":"srv-nucleus-api","requestId":"3532f0c8-d4aa-4747-8bed-b0724f22e9a9","method":"POST","path":"/config.json","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-10T21:27:01.659Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-11T02:58:59.701Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-11T02:59:00.432Z","pid":7,"hostname":"srv-nucleus-api","requestId":"6a93b4a8-40f0-43dc-a5a8-dff6e44f8c11","method":"GET","path":"/.env.production","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-11T03:14:03.801Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-11T05:38:59.968Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-11T05:39:00.728Z","pid":7,"hostname":"srv-nucleus-api","requestId":"46d927f4-56dc-44ac-ab2d-f0d21493cecd","method":"POST","path":"/cgi-bin/luci","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-11T05:54:04.159Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-11T06:34:59.274Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-11T06:35:00.487Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d9974dd6-45aa-4391-90bd-09104f242e9d","method":"GET","path":"/.git/config","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-11T06:50:04.076Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-11T07:22:58.962Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-11T07:23:00.127Z","pid":7,"hostname":"srv-nucleus-api","requestId":"ba7fbcbe-a2e8-4066-9c96-e8f7a0faf860","method":"GET","path":"/server-status","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-11T07:38:00.578Z","pid":7,"hostname":"srv-nucleus-api","requestId":"af340541-a189-4296-8405-9cbef2195070","method":"GET","path":"/cgi-bin/luci","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-11T07:53:01.150Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-11T10:11:59.221Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-11T10:12:00.061Z","pid":7,"hostname":"srv-nucleus-api","requestId":"0f2bbe14-c1d1-4a90-8029-bb2d021b4f01","method":"GET","path":"/api/v1/users","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-11T10:27:02.260Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-11T11:50:59.999Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-11T11:51:00.765Z","pid":7,"hostname":"srv-nucleus-api","requestId":"680fd418-cb91-4dfd-8a65-cee691a3c38b","method":"GET","path":"/health","status":200,"durationMs":5,"msg":"petición"}
+{"level":30,"time":"2026-11-11T12:06:01.870Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-11T13:06:00.366Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-11T13:06:00.957Z","pid":7,"hostname":"srv-nucleus-api","requestId":"07b6fcc7-49d6-458c-91bd-f5bb4e2f9f67","method":"GET","path":"/wp-login.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-11T13:21:04.650Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-11T16:51:59.950Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-11T16:52:00.362Z","pid":7,"hostname":"srv-nucleus-api","requestId":"b94116f9-bc64-4f84-80b8-ea987d82c2a2","method":"GET","path":"/.git/config","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-11T17:07:02.084Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-11T17:53:59.479Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-11T17:54:00.359Z","pid":7,"hostname":"srv-nucleus-api","requestId":"571c395c-fb29-4c5b-b972-423c2e637d9d","method":"GET","path":"/phpmyadmin/","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-11T18:09:04.217Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-11T21:31:59.234Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-11T21:32:00.725Z","pid":7,"hostname":"srv-nucleus-api","requestId":"166af29c-d9f5-47a0-9f45-de1b40367341","method":"GET","path":"/health","status":200,"durationMs":5,"msg":"petición"}
+{"level":30,"time":"2026-11-11T21:47:02.079Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-11T21:54:00.193Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-11T21:54:00.874Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d6dad650-d964-43cd-9ad8-3aba00941d1f","method":"GET","path":"/api/v1/users","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-11T22:09:01.972Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T00:12:58.598Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-12T00:13:00.079Z","pid":7,"hostname":"srv-nucleus-api","requestId":"9441332b-eac5-4ba7-a38b-8253d6e53d13","method":"HEAD","path":"/.aws/credentials","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-12T00:28:04.022Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T01:46:59.629Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-12T01:47:00.779Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f534d47d-6ac6-44de-8ccb-cf32dd270429","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-12T02:02:03.089Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T02:35:59.968Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-12T02:36:00.600Z","pid":7,"hostname":"srv-nucleus-api","requestId":"1f43b59a-f767-4311-832c-1f9b1208b7a4","method":"HEAD","path":"/phpmyadmin/","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-12T02:51:02.688Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T08:22:59.538Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-12T08:23:00.477Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f3a1e271-cd0f-4b99-9ad7-145c3444e028","method":"GET","path":"/actuator/health","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-12T08:38:00.745Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T08:40:59.631Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-12T08:41:00.968Z","pid":7,"hostname":"srv-nucleus-api","requestId":"a13563e2-547f-401d-bbdf-7034e46d699e","method":"GET","path":"/favicon.ico","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-12T08:56:04.276Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T12:12:59.992Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-12T12:13:00.832Z","pid":7,"hostname":"srv-nucleus-api","requestId":"83ca075a-a370-4482-bf0b-9d193597ba15","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-12T12:28:02.936Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T12:39:59.554Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-12T12:40:00.745Z","pid":7,"hostname":"srv-nucleus-api","requestId":"326a7b7e-0804-4f8c-bf9c-aa9644450b40","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-12T12:55:04.210Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T13:06:59.479Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-12T13:07:00.814Z","pid":7,"hostname":"srv-nucleus-api","requestId":"194781e0-8299-485a-84d5-8aee5310228d","method":"POST","path":"/wp-login.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-12T13:22:02.557Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T14:17:00.328Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-12T14:17:00.864Z","pid":7,"hostname":"srv-nucleus-api","requestId":"ac08d886-6a1c-4cbe-b3db-ae43270633f4","method":"POST","path":"/phpmyadmin/","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-12T14:20:00.510Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d2cb0c4e-60c8-4699-810b-5c13c5abda8e","method":"GET","path":"/api/v1/users","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-12T14:35:03.475Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T15:33:59.125Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-12T15:34:00.059Z","pid":7,"hostname":"srv-nucleus-api","requestId":"79f765b1-2dda-46a9-ac52-7770da594b27","method":"GET","path":"/health","status":200,"durationMs":6,"msg":"petición"}
+{"level":40,"time":"2026-11-12T15:38:00.726Z","pid":7,"hostname":"srv-nucleus-api","requestId":"6c138b93-b6a6-4f5a-965b-6125bbb619bf","method":"GET","path":"/xmlrpc.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-12T15:53:01.064Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T16:53:59.269Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-12T16:54:00.219Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e5b3f821-96e3-4b59-9b1e-35e0e719a9d7","method":"GET","path":"/health","status":200,"durationMs":1,"msg":"petición"}
+{"level":30,"time":"2026-11-12T17:09:03.914Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T17:29:59.666Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-12T17:30:00.616Z","pid":7,"hostname":"srv-nucleus-api","requestId":"23f389b1-4f1a-4974-847d-315e5ad99c49","method":"HEAD","path":"/","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-12T17:45:02.564Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T18:26:59.804Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-12T18:27:00.834Z","pid":7,"hostname":"srv-nucleus-api","requestId":"110a9024-57b6-4f2a-b348-5707e64e1793","method":"GET","path":"/.env.production","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-12T18:42:03.419Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-12T20:43:59.831Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-12T20:44:00.751Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c9452ecb-7a3b-4a60-ae60-76e4cd82db9b","method":"GET","path":"/.git/config","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-12T20:59:03.408Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-13T00:19:59.353Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-13T00:35:03.307Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-13T01:53:59.854Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-13T01:54:00.910Z","pid":7,"hostname":"srv-nucleus-api","requestId":"ad091300-3046-4758-aa14-49399b84f2cd","method":"HEAD","path":"/cgi-bin/luci","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-13T02:09:03.093Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-13T06:18:59.209Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-13T06:19:00.147Z","pid":7,"hostname":"srv-nucleus-api","requestId":"6b4ef595-6309-4c5b-91b0-0a65e49f4e9a","method":"GET","path":"/robots.txt","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-13T06:34:03.773Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-13T10:33:59.412Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-13T10:34:00.332Z","pid":7,"hostname":"srv-nucleus-api","requestId":"712a4510-8012-435c-a94f-c67997735a7d","method":"GET","path":"/.env","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-13T10:49:02.311Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-13T11:40:59.995Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-13T11:41:00.571Z","pid":7,"hostname":"srv-nucleus-api","requestId":"31a92433-3298-49b3-ab97-9823906a5eee","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-13T11:56:03.874Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-13T12:41:59.658Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-13T12:42:00.410Z","pid":7,"hostname":"srv-nucleus-api","requestId":"1eedb105-80a9-48a2-bd20-d93a1a0ff427","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-13T12:57:03.642Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-13T14:09:59.421Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-13T14:10:00.069Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f9cd0b48-d04e-407c-ada3-71f7c26a84cc","method":"GET","path":"/cgi-bin/luci","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-13T14:25:01.144Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-13T22:30:58.830Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-13T22:31:00.019Z","pid":7,"hostname":"srv-nucleus-api","requestId":"857382cf-dbad-4795-9d8b-f26ab03d2e5b","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-13T22:46:02.679Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-13T22:49:59.983Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-13T22:50:00.390Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c4ba88f4-db54-4414-aef6-1efd21813a54","method":"GET","path":"/phpmyadmin/","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-13T23:05:01.160Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-14T01:07:59.685Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-14T01:08:00.903Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d02bfae9-52e8-4ac8-979e-192271dfacba","method":"GET","path":"/actuator/health","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-14T01:23:02.192Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-14T03:48:59.971Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-14T03:49:00.875Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d970603b-6e90-4aea-8ae5-aa033a3723b4","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-14T04:04:02.256Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-14T10:44:59.378Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-14T10:45:00.361Z","pid":7,"hostname":"srv-nucleus-api","requestId":"20d7edc7-6354-41ae-ba55-6c6de2941257","method":"GET","path":"/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-14T11:00:03.029Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-14T14:58:59.481Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-14T14:59:00.156Z","pid":7,"hostname":"srv-nucleus-api","requestId":"44d09419-5dba-4015-b237-0fdcddf91245","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-14T15:14:03.708Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-14T15:53:59.414Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-14T15:54:00.257Z","pid":7,"hostname":"srv-nucleus-api","requestId":"11dc0cf3-8a74-4f1b-b1ff-660ed82542af","method":"GET","path":"/wp-login.php","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-14T16:09:03.736Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-14T16:34:59.704Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-14T16:35:00.439Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f1acbf79-c1d8-48d8-9986-5854c89f1740","method":"GET","path":"/server-status","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-14T16:50:01.713Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-14T18:13:58.988Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-14T18:14:00.297Z","pid":7,"hostname":"srv-nucleus-api","requestId":"2610343a-760e-4df5-84f2-8fc79ff0d107","method":"GET","path":"/xmlrpc.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-14T18:29:03.642Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-14T19:18:59.211Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-14T19:19:00.428Z","pid":7,"hostname":"srv-nucleus-api","requestId":"1d2a1df7-e98f-46ae-988e-b0c35bfdf672","method":"GET","path":"/actuator/health","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-14T19:34:01.961Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-14T20:28:59.658Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-14T20:29:00.422Z","pid":7,"hostname":"srv-nucleus-api","requestId":"7ccc2582-eea1-4e70-a0aa-bfbd9fcdecd8","method":"POST","path":"/robots.txt","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-14T20:44:03.750Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-14T23:16:59.299Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-14T23:17:00.612Z","pid":7,"hostname":"srv-nucleus-api","requestId":"cf78914b-11b0-4dd4-807e-60d5333b16dd","method":"HEAD","path":"/phpmyadmin/","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-14T23:32:03.857Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-15T03:21:59.670Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-15T03:22:00.342Z","pid":7,"hostname":"srv-nucleus-api","requestId":"b72d6a77-e65e-4b10-9125-e2e63dca8d5a","method":"POST","path":"/wp-content/plugins/","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-15T03:37:03.266Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-15T05:14:59.496Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-15T05:15:00.151Z","pid":7,"hostname":"srv-nucleus-api","requestId":"6740b95d-0b42-408b-b9c4-fd8989e86c98","method":"GET","path":"/actuator/health","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-15T05:30:03.368Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-15T05:34:00.032Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-15T05:34:00.484Z","pid":7,"hostname":"srv-nucleus-api","requestId":"a55b89a9-59d2-4080-b257-2618f689032a","method":"GET","path":"/wp-login.php","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-15T05:49:01.012Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-15T13:06:58.872Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-15T13:07:00.326Z","pid":7,"hostname":"srv-nucleus-api","requestId":"49db9b7a-14b6-4780-993d-fd680bceae3b","method":"GET","path":"/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-15T13:22:01.862Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-15T16:35:59.620Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-15T16:36:00.391Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d5346ff0-a798-4e86-b4f5-0be67ee46cf7","method":"GET","path":"/health","status":200,"durationMs":5,"msg":"petición"}
+{"level":30,"time":"2026-11-15T16:51:02.352Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-15T17:44:59.730Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-15T17:45:00.126Z","pid":7,"hostname":"srv-nucleus-api","requestId":"7ed31aca-db20-46dc-851d-f83d51780922","method":"GET","path":"/xmlrpc.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-15T18:00:01.534Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-15T20:54:59.908Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-15T20:55:00.641Z","pid":7,"hostname":"srv-nucleus-api","requestId":"aafcd7e5-3bc1-47f9-a3c2-db3a519f40f5","method":"GET","path":"/robots.txt","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-15T21:10:02.046Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-15T21:27:59.797Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-15T21:28:00.825Z","pid":7,"hostname":"srv-nucleus-api","requestId":"3f9c3e3c-c143-4535-bb84-2908d717a2cd","method":"GET","path":"/wp-login.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-15T21:43:04.035Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-15T23:38:59.032Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-15T23:39:00.208Z","pid":7,"hostname":"srv-nucleus-api","requestId":"7bc928c2-4621-4cde-a9c8-68a72380f741","method":"GET","path":"/wp-content/plugins/","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-15T23:54:00.733Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-16T00:12:59.881Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-16T00:13:00.820Z","pid":7,"hostname":"srv-nucleus-api","requestId":"4f6e2bf7-d86b-4403-94c0-e5ef816ad058","method":"GET","path":"/","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-16T00:23:00.819Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d450e12f-e8a7-4008-ba3c-1a0342920656","method":"GET","path":"/wp-login.php","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-16T00:38:01.847Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-16T05:50:59.842Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-16T05:51:00.515Z","pid":7,"hostname":"srv-nucleus-api","requestId":"964bc309-fbe9-490f-bd76-ff3df0e549ae","method":"HEAD","path":"/","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-16T06:06:01.403Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-16T08:28:00.214Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-16T08:28:00.943Z","pid":7,"hostname":"srv-nucleus-api","requestId":"3879b964-d013-4dc0-990d-42f9daaac5a8","method":"GET","path":"/.git/config","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-16T08:43:04.022Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-16T09:36:59.850Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-16T09:37:00.225Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c112c28f-2f27-4c4c-a23d-5ea3185bf0da","method":"GET","path":"/actuator/health","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-16T09:52:02.456Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-16T10:50:58.739Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-16T10:51:00.134Z","pid":7,"hostname":"srv-nucleus-api","requestId":"94af647f-4059-48c1-be90-a04c43656ac9","method":"GET","path":"/.aws/credentials","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-16T11:06:01.435Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-16T11:28:00.105Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-16T11:28:00.910Z","pid":7,"hostname":"srv-nucleus-api","requestId":"9c654e5a-83ab-4ccb-b13f-564b104eeec7","method":"GET","path":"/phpmyadmin/","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-16T11:43:03.859Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-16T12:59:59.957Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-16T13:00:00.833Z","pid":7,"hostname":"srv-nucleus-api","requestId":"1be86893-60d6-4878-ba9d-98720505796d","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-16T13:15:01.737Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-16T21:27:59.143Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-16T21:28:00.640Z","pid":7,"hostname":"srv-nucleus-api","requestId":"4e303b25-4b55-4685-a169-0034ca8782d6","method":"GET","path":"/xmlrpc.php","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-16T21:43:02.675Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-16T23:43:00.373Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-16T23:43:00.870Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f77e9a2c-4ab6-4bd3-a17a-f9f3b7eeafc0","method":"GET","path":"/","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-16T23:58:01.200Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-17T00:25:59.172Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-17T00:26:00.032Z","pid":7,"hostname":"srv-nucleus-api","requestId":"4da3f7d8-8528-4696-bc57-605f8b2abb42","method":"GET","path":"/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-17T00:41:03.058Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-17T01:27:59.748Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-17T01:28:00.541Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f5d3d83b-250a-45be-8d11-5c042652e962","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-17T01:29:00.050Z","pid":7,"hostname":"srv-nucleus-api","requestId":"5f155434-de09-4e70-80f4-919bf3cdd94d","accountId":"01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002","method":"POST","path":"/v1/session/refresh","status":200,"durationMs":50,"msg":"petición"}
+{"level":30,"time":"2026-11-17T01:29:01.537Z","pid":7,"hostname":"srv-nucleus-api","requestId":"1bb4ab79-20cf-4790-9f0e-b8eab2561493","accountId":"01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002","method":"POST","path":"/v1/plan/explain","status":200,"durationMs":1367,"msg":"petición"}
+{"level":30,"time":"2026-11-17T01:44:01.804Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-17T03:42:59.032Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-17T03:43:00.271Z","pid":7,"hostname":"srv-nucleus-api","requestId":"4fb0e56f-9608-4437-b7fc-4deca507e280","method":"GET","path":"/server-status","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-17T03:58:02.077Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-17T11:38:59.163Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-17T11:39:00.173Z","pid":7,"hostname":"srv-nucleus-api","requestId":"77a6515f-0868-49d0-9b32-473bfaa0c4ea","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-17T11:54:03.195Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-17T12:14:59.466Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-17T12:15:00.876Z","pid":7,"hostname":"srv-nucleus-api","requestId":"4a7ce65e-6fa5-40cf-8d40-f7d4d82296bc","method":"GET","path":"/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-17T12:30:01.495Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-17T12:31:59.905Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-17T12:32:00.763Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f747fff2-111d-4f38-b773-182536e56580","method":"GET","path":"/admin","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-17T12:42:00.185Z","pid":7,"hostname":"srv-nucleus-api","requestId":"1423aba4-6fca-4ec1-bd40-4a7c1428a498","method":"GET","path":"/health","status":200,"durationMs":6,"msg":"petición"}
+{"level":30,"time":"2026-11-17T12:57:03.656Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-17T14:58:59.565Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-17T14:59:00.147Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e7e51205-6049-4b2b-92d6-7ce2d703d64f","method":"GET","path":"/.aws/credentials","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-17T15:14:01.992Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-17T15:16:59.863Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-17T15:17:00.363Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c69fcdf2-4135-4e1f-9652-33a0d652d647","method":"GET","path":"/health","status":200,"durationMs":6,"msg":"petición"}
+{"level":30,"time":"2026-11-17T15:32:02.117Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-17T18:46:00.279Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-17T18:46:00.977Z","pid":7,"hostname":"srv-nucleus-api","requestId":"17dd6601-1350-4a98-8522-37f127e05a57","method":"GET","path":"/health","status":200,"durationMs":1,"msg":"petición"}
+{"level":30,"time":"2026-11-17T19:01:02.780Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-17T22:26:59.817Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-17T22:27:00.612Z","pid":7,"hostname":"srv-nucleus-api","requestId":"fa6ee7e7-7c64-482b-954e-28f579c8ff96","method":"GET","path":"/api/v1/users","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-17T22:42:02.755Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-18T06:32:59.498Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-18T06:33:00.772Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f9218fab-546e-463a-9bda-4a15d61ff5a6","method":"GET","path":"/api/v1/users","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-18T06:48:03.927Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-18T08:04:59.209Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-18T08:05:00.223Z","pid":7,"hostname":"srv-nucleus-api","requestId":"537785ef-69f3-4a27-9b02-581351b00254","method":"POST","path":"/wp-content/plugins/","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-18T08:20:02.058Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-18T09:12:05.799Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-18T09:12:07.104Z","pid":7,"hostname":"srv-nucleus-api","requestId":"7ce0c739-6fdc-4ac7-9109-23f4d38db5e2","method":"POST","path":"/v1/session","status":401,"durationMs":4,"errorCode":"unauthorized","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:10.935Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c7596108-8c98-40ae-8632-1e45ceddfc6d","method":"POST","path":"/v1/session","status":401,"durationMs":4,"errorCode":"unauthorized","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:15.058Z","pid":7,"hostname":"srv-nucleus-api","requestId":"2131194f-8fa3-4225-ad58-a3947d156415","method":"POST","path":"/v1/session","status":401,"durationMs":8,"errorCode":"unauthorized","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:16.646Z","pid":7,"hostname":"srv-nucleus-api","requestId":"461e5478-eec3-4ffb-a283-de6f724619dc","method":"POST","path":"/v1/session","status":401,"durationMs":4,"errorCode":"unauthorized","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:20.163Z","pid":7,"hostname":"srv-nucleus-api","requestId":"2ce442c6-c1cc-4480-9856-5be67a5970e2","method":"POST","path":"/v1/session","status":401,"durationMs":4,"errorCode":"unauthorized","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:23.087Z","pid":7,"hostname":"srv-nucleus-api","requestId":"fd85ccd1-74da-4236-8802-0d7f035d7022","method":"POST","path":"/v1/session","status":401,"durationMs":4,"errorCode":"unauthorized","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:25.575Z","pid":7,"hostname":"srv-nucleus-api","requestId":"69e7e3bc-f5fc-4eb8-a558-69240872fd39","method":"POST","path":"/v1/session","status":401,"durationMs":5,"errorCode":"unauthorized","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:27.678Z","pid":7,"hostname":"srv-nucleus-api","requestId":"9f26d61c-c0b8-42fe-82d1-b8022606468a","method":"POST","path":"/v1/session","status":401,"durationMs":6,"errorCode":"unauthorized","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:30.923Z","pid":7,"hostname":"srv-nucleus-api","requestId":"99a4b2d2-2d1c-481b-b0ff-06662e41050c","method":"POST","path":"/v1/session","status":401,"durationMs":3,"errorCode":"unauthorized","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:33.939Z","pid":7,"hostname":"srv-nucleus-api","requestId":"dc88f5ae-61cf-40b6-bc3f-d31cc032256f","method":"POST","path":"/v1/session","status":401,"durationMs":6,"errorCode":"unauthorized","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:36.507Z","pid":7,"hostname":"srv-nucleus-api","requestId":"5054dd13-f58c-4188-97ae-02452ea027ce","method":"POST","path":"/v1/session","status":429,"durationMs":4,"errorCode":"rate_limited","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:37.950Z","pid":7,"hostname":"srv-nucleus-api","requestId":"deec66ce-e02f-4534-8c69-9583ee59dae0","method":"POST","path":"/v1/session","status":429,"durationMs":9,"errorCode":"rate_limited","msg":"petición"}
+{"level":40,"time":"2026-11-18T09:12:40.283Z","pid":7,"hostname":"srv-nucleus-api","requestId":"3da973c7-66b7-446a-a0a4-2f1d708ef8df","method":"POST","path":"/v1/session","status":429,"durationMs":9,"errorCode":"rate_limited","msg":"petición"}
+{"level":30,"time":"2026-11-18T09:27:42.628Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-18T12:28:59.211Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-18T12:29:00.326Z","pid":7,"hostname":"srv-nucleus-api","requestId":"55a5f549-49ee-4a8a-b409-29f9fce4709c","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-18T12:44:03.744Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-18T15:47:59.873Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-18T15:48:00.884Z","pid":7,"hostname":"srv-nucleus-api","requestId":"1a89a240-6f7a-46af-8a15-c15ba43a6f42","method":"POST","path":"/wp-login.php","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-18T16:03:04.170Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-18T17:10:59.198Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-18T17:11:00.493Z","pid":7,"hostname":"srv-nucleus-api","requestId":"a087289f-6aa7-4b13-be47-3380f0b2ebe2","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-18T17:26:03.123Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T00:10:00.180Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-19T00:10:00.713Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f608dc4e-b8a8-433b-972e-a5c4732aa5a2","method":"GET","path":"/health","status":200,"durationMs":5,"msg":"petición"}
+{"level":30,"time":"2026-11-19T00:25:03.905Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T00:34:59.292Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-19T00:35:00.466Z","pid":7,"hostname":"srv-nucleus-api","requestId":"66144a33-d325-4044-971c-a0fdb4dad5b0","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-19T00:50:02.720Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T01:08:59.510Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-19T01:09:00.944Z","pid":7,"hostname":"srv-nucleus-api","requestId":"335455a3-a44d-4258-baa0-06f517f85e03","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-19T01:24:02.405Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T02:27:59.756Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-19T02:28:00.423Z","pid":7,"hostname":"srv-nucleus-api","requestId":"2fc3c4ba-0abf-430b-83c3-59f80cb5e023","method":"GET","path":"/wp-content/plugins/","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-19T02:43:03.082Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T03:29:59.401Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-19T03:30:00.291Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d3250f2a-fcbe-403f-83dc-189425f5f096","method":"GET","path":"/favicon.ico","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-19T03:45:02.970Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T05:36:59.682Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-19T05:37:00.626Z","pid":7,"hostname":"srv-nucleus-api","requestId":"a52bdac0-a4ad-4027-8876-c4345166479d","method":"GET","path":"/wp-content/plugins/","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-19T05:39:00.788Z","pid":7,"hostname":"srv-nucleus-api","requestId":"595016b4-4784-448d-b47e-1a2c3b2d142d","method":"GET","path":"/.env.production","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-19T05:54:04.786Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T06:39:59.392Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-19T06:40:00.324Z","pid":7,"hostname":"srv-nucleus-api","requestId":"9b875450-b22b-4d9f-8b6d-d668646b0882","method":"HEAD","path":"/.env","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-19T06:46:00.731Z","pid":7,"hostname":"srv-nucleus-api","requestId":"bc7e28fb-ea23-4098-86ea-203cf9c28fab","method":"GET","path":"/","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-19T06:53:00.392Z","pid":7,"hostname":"srv-nucleus-api","requestId":"6a364f18-52ef-4247-b468-e8d71da5e61c","method":"GET","path":"/.env.production","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-19T07:08:01.569Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T08:02:59.090Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-19T08:03:00.153Z","pid":7,"hostname":"srv-nucleus-api","requestId":"7a0a541e-6870-4500-9d69-6a914474b938","method":"GET","path":"/actuator/health","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-19T08:18:03.580Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T09:49:59.875Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-19T09:50:00.900Z","pid":7,"hostname":"srv-nucleus-api","requestId":"9eb070a1-de77-4e50-95c7-3a2feee92c22","method":"GET","path":"/.aws/credentials","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-19T10:05:03.113Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T11:41:59.175Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-19T11:42:00.065Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c7e66db5-9751-4dc7-ba06-efe8c5e7d0c3","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-19T11:57:01.018Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T13:17:59.594Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-19T13:18:00.549Z","pid":7,"hostname":"srv-nucleus-api","requestId":"a1bdc8fc-8cb6-4914-ba09-6ae668df759e","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-19T13:33:03.517Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T17:25:59.722Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-19T17:26:00.681Z","pid":7,"hostname":"srv-nucleus-api","requestId":"0ec0e93c-1eca-4a72-8eb2-4390a029a7ad","method":"POST","path":"/favicon.ico","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-19T17:41:01.855Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T19:24:59.491Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-19T19:25:00.677Z","pid":7,"hostname":"srv-nucleus-api","requestId":"000b0457-d6dd-4fec-b9f2-242e0ed532b2","method":"GET","path":"/xmlrpc.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-19T19:40:01.638Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-19T23:04:59.301Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-19T23:20:01.089Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-20T01:18:59.404Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-20T01:19:00.654Z","pid":7,"hostname":"srv-nucleus-api","requestId":"b419cae0-c808-4903-8baf-9c4ba2cdec2d","method":"GET","path":"/favicon.ico","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-20T01:34:04.071Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-20T04:13:00.458Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-20T04:13:00.880Z","pid":7,"hostname":"srv-nucleus-api","requestId":"28b2bba9-9b7a-4c74-8644-42047e108d1d","method":"GET","path":"/wp-login.php","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-20T04:28:04.705Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-20T05:51:59.077Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-20T05:52:00.088Z","pid":7,"hostname":"srv-nucleus-api","requestId":"79990ccb-75bf-4896-895e-390c70f9ec22","method":"GET","path":"/cgi-bin/luci","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-20T06:07:00.648Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-20T06:53:59.220Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-20T06:54:00.487Z","pid":7,"hostname":"srv-nucleus-api","requestId":"dd6d9593-b39e-4756-bb5f-542aceeb4fed","method":"GET","path":"/wp-login.php","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-20T07:09:02.315Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-20T10:43:59.690Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-20T10:44:00.706Z","pid":7,"hostname":"srv-nucleus-api","requestId":"acc048fc-502c-4b07-8858-f63451585ae1","method":"GET","path":"/.aws/credentials","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-20T10:59:04.174Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-20T11:50:59.642Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-20T11:51:00.998Z","pid":7,"hostname":"srv-nucleus-api","requestId":"059f78c3-a82d-494a-81c3-316dbbcd0124","method":"GET","path":"/health","status":200,"durationMs":5,"msg":"petición"}
+{"level":30,"time":"2026-11-20T12:06:01.900Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-20T13:21:00.264Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-20T13:21:00.839Z","pid":7,"hostname":"srv-nucleus-api","requestId":"7893afe9-bb96-4013-a6a5-b3cc70f7cce6","method":"GET","path":"/health","status":200,"durationMs":5,"msg":"petición"}
+{"level":30,"time":"2026-11-20T13:36:03.803Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-20T18:20:59.422Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-20T18:21:00.458Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e7a7df96-746e-4e55-afb6-3cd29ad406d8","method":"GET","path":"/server-status","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-20T18:29:00.245Z","pid":7,"hostname":"srv-nucleus-api","requestId":"51948191-90bf-4835-a363-7724216cca21","method":"GET","path":"/api/v1/users","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-20T18:35:00.761Z","pid":7,"hostname":"srv-nucleus-api","requestId":"84cd6943-6328-4c06-8594-45584e18e66e","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-20T18:50:01.568Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-20T20:04:59.657Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-20T20:05:00.491Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e9e6c818-b2f4-4167-81ce-0a248cdedc44","method":"GET","path":"/.env.production","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-20T20:20:02.192Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-20T23:53:59.845Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-20T23:54:00.967Z","pid":7,"hostname":"srv-nucleus-api","requestId":"7f8cbda6-19f4-40de-8c96-c91abfd8851a","method":"GET","path":"/.git/config","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-21T00:09:04.176Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-21T01:20:59.871Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-21T01:21:00.283Z","pid":7,"hostname":"srv-nucleus-api","requestId":"5eebdb26-e0ce-4068-af49-08b709476cda","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-21T01:36:03.522Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-21T03:03:00.369Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-21T03:03:00.986Z","pid":7,"hostname":"srv-nucleus-api","requestId":"2dcf6fac-5722-4b11-bddf-f12ab60af660","method":"HEAD","path":"/.env","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-21T03:06:00.122Z","pid":7,"hostname":"srv-nucleus-api","requestId":"3c1ae218-293c-49e1-a21a-dda151564cb5","method":"GET","path":"/health","status":200,"durationMs":6,"msg":"petición"}
+{"level":30,"time":"2026-11-21T03:21:03.763Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-21T04:04:59.472Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-21T04:05:00.464Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f1ce9fe4-5f06-4cb3-bf36-c312fae4fb21","method":"GET","path":"/robots.txt","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-21T04:20:04.081Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-21T08:58:59.999Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-21T08:59:00.676Z","pid":7,"hostname":"srv-nucleus-api","requestId":"0445d2d0-b781-4d47-89c6-159a49f48f50","method":"GET","path":"/.env.production","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-21T09:14:02.315Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-21T11:01:00.238Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-21T11:01:00.624Z","pid":7,"hostname":"srv-nucleus-api","requestId":"399af15e-066e-44cd-918a-687d3d73dc08","method":"GET","path":"/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-21T11:16:03.583Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-21T18:48:59.691Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-21T18:49:00.989Z","pid":7,"hostname":"srv-nucleus-api","requestId":"a628a7b3-d110-4819-937e-468b8be76f33","method":"GET","path":"/.git/config","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-21T19:04:03.766Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-21T19:51:59.620Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-21T19:52:00.808Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f68ee5c9-28ff-4667-bb90-8ead35f90267","method":"GET","path":"/.env","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-21T20:07:01.675Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-21T22:11:59.530Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-21T22:12:00.117Z","pid":7,"hostname":"srv-nucleus-api","requestId":"5c2191d8-dd92-45b1-940b-0985510bc60c","method":"GET","path":"/config.json","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-21T22:27:03.005Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-22T00:29:59.446Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-22T00:30:00.586Z","pid":7,"hostname":"srv-nucleus-api","requestId":"2a378ecd-b5d0-4737-a940-1255c9f6d4a1","method":"GET","path":"/server-status","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-22T00:45:03.940Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-22T01:45:59.940Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-22T01:46:00.994Z","pid":7,"hostname":"srv-nucleus-api","requestId":"dc1572c4-1960-4b76-91e5-99333388c06f","method":"GET","path":"/xmlrpc.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-22T02:01:02.502Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-22T02:42:58.944Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-22T02:43:00.323Z","pid":7,"hostname":"srv-nucleus-api","requestId":"81bf9cde-3173-4b73-9b4e-6b208f7cc437","method":"POST","path":"/wp-login.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-22T02:55:00.779Z","pid":7,"hostname":"srv-nucleus-api","requestId":"bbcd9a78-caed-4ded-86dc-20501eb3d0ef","method":"GET","path":"/cgi-bin/luci","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-22T03:10:03.390Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-22T16:05:59.145Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-22T16:06:00.528Z","pid":7,"hostname":"srv-nucleus-api","requestId":"373bc4df-6d48-4514-8b9e-45ec61eaf3a4","method":"GET","path":"/health","status":200,"durationMs":1,"msg":"petición"}
+{"level":30,"time":"2026-11-22T16:21:04.414Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-22T20:41:29.212Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-22T20:41:30.044Z","pid":7,"hostname":"srv-nucleus-api","requestId":"6f950e70-e53b-4d57-a9e7-da243ebaf4c5","method":"POST","path":"/v1/plan/propose","status":413,"durationMs":3,"errorCode":"payload_too_large","msg":"petición"}
+{"level":30,"time":"2026-11-22T20:56:31.767Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-22T22:29:59.965Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-22T22:30:00.487Z","pid":7,"hostname":"srv-nucleus-api","requestId":"0c21a9f1-f3fa-4d64-ab86-715820179c23","method":"HEAD","path":"/wp-admin/setup-config.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-22T22:45:03.032Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-22T23:54:58.733Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-22T23:55:00.008Z","pid":7,"hostname":"srv-nucleus-api","requestId":"eb04b9ee-fbbe-4d96-9036-11bdc0a809a2","method":"GET","path":"/favicon.ico","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-23T00:10:02.888Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-23T01:48:00.263Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-23T01:48:00.937Z","pid":7,"hostname":"srv-nucleus-api","requestId":"b2a9ac16-52a8-4f4d-9109-c8f93cf70796","method":"GET","path":"/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-23T02:03:01.300Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-23T03:09:59.730Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-23T03:10:00.243Z","pid":7,"hostname":"srv-nucleus-api","requestId":"66c17a56-3c9b-4631-8d88-b9570387c150","method":"GET","path":"/config.json","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-23T03:11:00.948Z","pid":7,"hostname":"srv-nucleus-api","requestId":"a6d9e36a-62c5-412f-afaa-b258ed41a322","method":"GET","path":"/health","status":200,"durationMs":1,"msg":"petición"}
+{"level":30,"time":"2026-11-23T03:26:03.524Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-23T04:19:59.175Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-23T04:20:00.040Z","pid":7,"hostname":"srv-nucleus-api","requestId":"6a82a422-25a1-4fae-b604-7f6a09b3a390","method":"GET","path":"/server-status","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-23T04:35:01.665Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-23T05:35:59.349Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-23T05:36:00.202Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c3eb6529-e7cc-4025-aabb-f408e7af9495","method":"GET","path":"/wp-content/plugins/","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-23T05:51:02.793Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-23T12:47:59.329Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-23T12:48:00.495Z","pid":7,"hostname":"srv-nucleus-api","requestId":"72e172e1-ce5d-40fa-9442-2ae47d29ce1b","method":"GET","path":"/health","status":200,"durationMs":5,"msg":"petición"}
+{"level":30,"time":"2026-11-23T13:03:03.218Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-23T19:08:58.774Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-23T19:09:00.004Z","pid":7,"hostname":"srv-nucleus-api","requestId":"5021dfd3-e68c-4cc1-afd3-e4d20b9a3b3b","method":"GET","path":"/phpmyadmin/","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-23T19:24:03.685Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-23T19:56:59.361Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-23T19:57:00.052Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e9326c40-d106-40ba-b789-2b3b247136ab","method":"GET","path":"/wp-content/plugins/","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-23T20:12:01.380Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-23T22:53:00.090Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-23T22:53:00.517Z","pid":7,"hostname":"srv-nucleus-api","requestId":"ccab73f3-3c65-4a31-8a01-9c33885f27ef","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":40,"time":"2026-11-23T23:02:00.148Z","pid":7,"hostname":"srv-nucleus-api","requestId":"19420feb-2194-441b-8b0a-0159c6d43fc0","method":"GET","path":"/cgi-bin/luci","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-23T23:17:00.926Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T01:11:00.273Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-24T01:11:00.880Z","pid":7,"hostname":"srv-nucleus-api","requestId":"67a5d70a-28ec-4422-bf28-b293bf0da6f7","method":"GET","path":"/health","status":200,"durationMs":1,"msg":"petición"}
+{"level":30,"time":"2026-11-24T01:26:04.252Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T03:16:59.989Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-24T03:17:00.336Z","pid":7,"hostname":"srv-nucleus-api","requestId":"4152e396-39aa-4cdd-b954-c67d77afd35b","method":"GET","path":"/.git/config","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-24T03:32:01.099Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T04:04:00.338Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-24T04:04:00.743Z","pid":7,"hostname":"srv-nucleus-api","requestId":"aace555c-070e-49a3-8f89-aafb25313552","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-24T04:19:01.352Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T05:08:59.361Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-24T05:09:00.341Z","pid":7,"hostname":"srv-nucleus-api","requestId":"21a925ea-860e-4056-9b93-78aae144370e","method":"GET","path":"/actuator/health","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-24T05:24:03.500Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T05:49:00.018Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-24T05:49:00.505Z","pid":7,"hostname":"srv-nucleus-api","requestId":"da7ebdf4-fc8b-4401-b2bc-cfcf02260d8c","method":"HEAD","path":"/wp-admin/setup-config.php","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-24T06:04:02.555Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T06:24:59.478Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-24T06:25:00.695Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d3a14955-caf3-40ec-af61-6d74fbdf8dab","method":"GET","path":"/actuator/health","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-24T06:40:02.677Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T09:26:59.821Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-24T09:27:00.248Z","pid":7,"hostname":"srv-nucleus-api","requestId":"b11a26ea-0ef9-4ffb-ba28-1e086f2a45b8","method":"GET","path":"/api/v1/users","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-24T09:42:03.205Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T11:41:00.099Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-24T11:41:00.463Z","pid":7,"hostname":"srv-nucleus-api","requestId":"6f075b11-2b2a-4b02-87ee-2ea8062a36f4","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-24T11:56:03.850Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T12:59:59.261Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-24T13:00:00.291Z","pid":7,"hostname":"srv-nucleus-api","requestId":"387f47a3-01ff-43a6-9741-8935eefea4ec","method":"GET","path":"/health","status":200,"durationMs":6,"msg":"petición"}
+{"level":30,"time":"2026-11-24T13:00:40.026Z","pid":7,"hostname":"srv-nucleus-api","requestId":"2293db5d-1274-4e0c-a911-03904760a517","accountId":"ecfa3c0b51578d6b94a36381076a3979e11cc0e22b05cd270de9fcdde5a23f2a","method":"POST","path":"/v1/session/refresh","status":200,"durationMs":26,"msg":"petición"}
+{"level":50,"time":"2026-11-24T13:00:55.162Z","pid":7,"hostname":"srv-nucleus-api","requestId":"83306403-08f1-4800-9885-c0c09a8a549f","accountId":"ecfa3c0b51578d6b94a36381076a3979e11cc0e22b05cd270de9fcdde5a23f2a","method":"POST","path":"/v1/plan/propose","status":504,"durationMs":15016,"errorCode":"provider_timeout","msg":"petición"}
+{"level":30,"time":"2026-11-24T13:15:57.977Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T15:24:59.626Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-24T15:25:00.073Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f99ea8d9-f52d-443d-9708-a97f822e3499","method":"GET","path":"/api/v1/users","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-24T15:40:03.250Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T16:08:59.485Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-24T16:09:00.149Z","pid":7,"hostname":"srv-nucleus-api","requestId":"bcf8b0fa-e9e0-4478-bc35-8e5cf3b59cbd","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-24T16:09:30.024Z","pid":7,"hostname":"srv-nucleus-api","requestId":"9c422ddb-ac8b-4e2a-8583-4c485fc71011","accountId":"ecfa3c0b51578d6b94a36381076a3979e11cc0e22b05cd270de9fcdde5a23f2a","method":"POST","path":"/v1/session/refresh","status":200,"durationMs":24,"msg":"petición"}
+{"level":30,"time":"2026-11-24T16:09:35.066Z","pid":7,"hostname":"srv-nucleus-api","requestId":"ed3d6baf-485b-478b-bc1c-49390fab359f","accountId":"ecfa3c0b51578d6b94a36381076a3979e11cc0e22b05cd270de9fcdde5a23f2a","method":"POST","path":"/v1/plan/propose","status":200,"durationMs":4922,"msg":"petición"}
+{"level":30,"time":"2026-11-24T16:09:36.602Z","pid":7,"hostname":"srv-nucleus-api","requestId":"a538491e-3838-4f33-b477-162b65c01a3f","accountId":"ecfa3c0b51578d6b94a36381076a3979e11cc0e22b05cd270de9fcdde5a23f2a","method":"POST","path":"/v1/plan/explain","status":200,"durationMs":1416,"msg":"petición"}
+{"level":30,"time":"2026-11-24T16:24:37.305Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-24T17:09:00.369Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-24T17:09:00.977Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c83755fe-c8f1-41d9-a983-af7a7e2381fe","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-24T17:24:01.667Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-25T00:28:00.225Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-25T00:28:00.809Z","pid":7,"hostname":"srv-nucleus-api","requestId":"317a5bab-47a4-4113-a354-0c827e8b2780","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-25T00:43:03.603Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-25T01:55:59.316Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-25T01:56:00.343Z","pid":7,"hostname":"srv-nucleus-api","requestId":"67800fe9-33e7-4e05-9f3c-216f24fa42fa","method":"GET","path":"/wp-content/plugins/","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-25T02:08:00.896Z","pid":7,"hostname":"srv-nucleus-api","requestId":"b975cb15-add8-4089-a35a-3d80384a3ac3","method":"GET","path":"/","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-25T02:23:02.097Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-25T06:52:58.854Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-25T06:53:00.128Z","pid":7,"hostname":"srv-nucleus-api","requestId":"b0ab7419-5cf8-4f90-bdae-17f11dc386ff","method":"GET","path":"/cgi-bin/luci","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-25T07:08:01.114Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-25T12:01:59.816Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-25T12:02:00.902Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e041732a-e69f-4410-9959-e156fc662ba4","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-25T12:17:02.232Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-25T16:59:58.596Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-25T17:00:00.066Z","pid":7,"hostname":"srv-nucleus-api","requestId":"889f3a7b-eb85-48ae-96d3-5c4861f6382e","method":"GET","path":"/wp-admin/setup-config.php","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-25T17:15:01.757Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-25T17:28:59.231Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-25T17:29:00.504Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e9d71ba9-21f2-4b23-b1c5-2b450d529a27","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":40,"time":"2026-11-25T17:29:45.020Z","pid":7,"hostname":"srv-nucleus-api","requestId":"9214ddf7-ce37-4967-96bb-47a622f31647","method":"POST","path":"/v1/plan/explain","status":401,"durationMs":20,"errorCode":"unauthorized","msg":"petición"}
+{"level":30,"time":"2026-11-25T17:29:45.240Z","pid":7,"hostname":"srv-nucleus-api","requestId":"98fa28aa-8d71-49e3-8d2c-7522e8170513","accountId":"01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002","method":"POST","path":"/v1/session/refresh","status":200,"durationMs":100,"msg":"petición"}
+{"level":30,"time":"2026-11-25T17:29:49.352Z","pid":7,"hostname":"srv-nucleus-api","requestId":"eb96968e-ae58-403f-9df4-c262bdecc1fd","accountId":"01ff80f9791fcba78857f709140ed0e438260db5bc6aec577a4499af95487002","method":"POST","path":"/v1/plan/explain","status":200,"durationMs":3992,"msg":"petición"}
+{"level":30,"time":"2026-11-25T17:44:51.255Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-25T20:40:59.829Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-25T20:41:00.941Z","pid":7,"hostname":"srv-nucleus-api","requestId":"1c033a0e-0559-46df-8cdb-79e4fd833aa3","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-25T20:56:03.516Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-25T22:20:59.377Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-25T22:21:00.237Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d5e88870-0fb0-43c4-b3ae-7c7db897a3df","method":"GET","path":"/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-25T22:36:02.141Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-26T01:19:59.539Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-26T01:20:00.497Z","pid":7,"hostname":"srv-nucleus-api","requestId":"31898314-3548-4248-bb7c-b5d52424b0b6","method":"GET","path":"/.env","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-26T01:35:02.017Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-26T04:38:59.108Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-26T04:39:00.094Z","pid":7,"hostname":"srv-nucleus-api","requestId":"ee6c5fac-5990-42d3-99ed-8473c5c7437d","method":"GET","path":"/actuator/health","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-26T04:54:00.366Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-26T09:01:58.755Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-26T09:02:00.018Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c580fea0-cf48-4e77-bade-2cb9f4a7eb50","method":"GET","path":"/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-26T09:17:03.492Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-26T09:22:59.917Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-26T09:23:00.741Z","pid":7,"hostname":"srv-nucleus-api","requestId":"2c057c39-dbbd-413b-adf4-e125d228d0a5","method":"GET","path":"/cgi-bin/luci","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-26T09:38:04.660Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-26T12:04:59.429Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-26T12:05:00.412Z","pid":7,"hostname":"srv-nucleus-api","requestId":"6eb3c3e8-9548-4b3d-afc8-3880887d4e22","method":"GET","path":"/health","status":200,"durationMs":1,"msg":"petición"}
+{"level":30,"time":"2026-11-26T12:20:02.589Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-26T12:39:59.357Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-26T12:40:00.687Z","pid":7,"hostname":"srv-nucleus-api","requestId":"c73b2fe3-a169-4fbd-b5f3-01c7ec420bd1","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":40,"time":"2026-11-26T12:42:00.984Z","pid":7,"hostname":"srv-nucleus-api","requestId":"8f8fa986-f071-49ec-9ec1-d9c763f7d53e","method":"GET","path":"/favicon.ico","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-26T12:57:02.902Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-26T14:04:00.154Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-26T14:04:00.952Z","pid":7,"hostname":"srv-nucleus-api","requestId":"ed1d09b4-8f84-428d-8625-de83b6269692","method":"GET","path":"/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-26T14:19:04.471Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-26T20:05:59.593Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-26T20:06:00.054Z","pid":7,"hostname":"srv-nucleus-api","requestId":"5d03d986-8d51-48b1-a1c5-031d3432f08a","method":"GET","path":"/robots.txt","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-26T20:21:02.301Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T00:03:00.020Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-27T00:03:00.367Z","pid":7,"hostname":"srv-nucleus-api","requestId":"9cfdedf6-53a3-42ab-aaed-91f61ef9302b","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":40,"time":"2026-11-27T00:06:00.236Z","pid":7,"hostname":"srv-nucleus-api","requestId":"325f8270-736b-4cf2-ae6b-085557ee8cc4","method":"GET","path":"/.aws/credentials","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-27T00:21:01.108Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T01:47:00.368Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-27T01:47:00.688Z","pid":7,"hostname":"srv-nucleus-api","requestId":"6f6b2308-8d47-4509-b92c-a3ee97023627","method":"GET","path":"/.env.production","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-27T02:02:04.293Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T02:39:59.050Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-27T02:55:00.505Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T03:42:59.384Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-27T03:43:00.090Z","pid":7,"hostname":"srv-nucleus-api","requestId":"a8e7bbd6-3f1f-41d3-8b92-173f8636a2e3","method":"GET","path":"/.env","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-27T03:58:02.709Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T07:02:00.246Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-27T07:02:00.900Z","pid":7,"hostname":"srv-nucleus-api","requestId":"91cd7bfc-e467-47e2-ab2f-7f98dfacff82","method":"GET","path":"/.env.production","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-27T07:17:04.878Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T11:32:00.264Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-27T11:32:00.882Z","pid":7,"hostname":"srv-nucleus-api","requestId":"5503590e-e3c1-40fe-afae-78205404a548","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-27T11:47:04.259Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T12:38:00.060Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-27T12:38:00.515Z","pid":7,"hostname":"srv-nucleus-api","requestId":"8a5ef784-0a80-4341-84fe-ef222e1f3e32","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-27T12:53:03.353Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T17:29:59.491Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-27T17:30:00.929Z","pid":7,"hostname":"srv-nucleus-api","requestId":"8e1d8c50-86b3-44d8-9257-ab63744c9161","method":"GET","path":"/api/v1/users","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-27T17:45:02.383Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T19:04:59.270Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-27T19:05:00.651Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e9952b2c-20b7-4025-b49c-acf6ba9b3180","method":"GET","path":"/health","status":200,"durationMs":6,"msg":"petición"}
+{"level":30,"time":"2026-11-27T19:20:01.516Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T20:22:59.371Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-27T20:23:00.516Z","pid":7,"hostname":"srv-nucleus-api","requestId":"36cb9b3f-a55c-4550-b8f4-a20b02751f14","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-27T20:38:00.847Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T21:24:00.516Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-27T21:24:00.948Z","pid":7,"hostname":"srv-nucleus-api","requestId":"4663fb2e-8df2-49a6-9a6b-4c31d25a4055","method":"HEAD","path":"/.aws/credentials","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-27T21:36:00.933Z","pid":7,"hostname":"srv-nucleus-api","requestId":"7c4cb5a6-3b52-4e65-8b51-fa8004bab54c","method":"GET","path":"/wp-content/plugins/","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-27T21:51:02.857Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T22:16:59.789Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-27T22:17:00.628Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f94ff0fd-8f5a-4d49-9a56-5a27e6587c08","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-27T22:32:04.318Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T22:47:59.577Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-27T22:48:00.350Z","pid":7,"hostname":"srv-nucleus-api","requestId":"fc59eac0-9275-417e-b5dc-593d2ae04cc3","method":"GET","path":"/.env.production","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-27T23:03:04.036Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-27T23:19:59.285Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-27T23:20:00.015Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e0c42ef8-3bed-4b5e-82ae-0a4ca64ce255","method":"GET","path":"/cgi-bin/luci","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-27T23:35:01.978Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-28T01:59:58.744Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-28T02:00:00.136Z","pid":7,"hostname":"srv-nucleus-api","requestId":"bb1f8d8a-508a-423e-870d-eafc88578dd1","method":"GET","path":"/health","status":200,"durationMs":2,"msg":"petición"}
+{"level":30,"time":"2026-11-28T02:15:02.368Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-28T06:34:00.291Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-28T06:34:00.888Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e297b8e3-6e61-489d-9b10-bf5f1c8babe5","method":"GET","path":"/.aws/credentials","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-28T06:49:03.236Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-28T08:31:00.031Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-28T08:31:00.878Z","pid":7,"hostname":"srv-nucleus-api","requestId":"9c2425a7-542f-4241-88f6-c0e1c32f964f","method":"POST","path":"/robots.txt","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-28T08:46:02.355Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-28T09:36:59.392Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-28T09:37:00.763Z","pid":7,"hostname":"srv-nucleus-api","requestId":"826e77d5-0fad-4f12-84dc-16e02928c155","method":"GET","path":"/.aws/credentials","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-28T09:52:02.396Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-28T11:45:59.325Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-28T11:46:00.147Z","pid":7,"hostname":"srv-nucleus-api","requestId":"8208056b-7b49-44c9-9a18-26a3eb169ec0","method":"GET","path":"/wp-login.php","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-28T12:01:00.764Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-28T14:43:59.840Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-28T14:44:00.910Z","pid":7,"hostname":"srv-nucleus-api","requestId":"a9313790-ff2c-467e-b62c-1f11143cfae5","method":"GET","path":"/.aws/credentials","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-28T14:59:04.188Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-28T16:11:58.607Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-28T16:12:00.049Z","pid":7,"hostname":"srv-nucleus-api","requestId":"7fdbb49d-487c-49ac-bdbe-fa89f080a301","method":"GET","path":"/server-status","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-28T16:27:01.566Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-28T18:17:59.188Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-28T18:18:00.368Z","pid":7,"hostname":"srv-nucleus-api","requestId":"3b0a5256-2919-4dae-ae6c-bf17cc378e65","method":"GET","path":"/.env","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-28T18:33:02.987Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-28T22:09:59.402Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-28T22:10:00.490Z","pid":7,"hostname":"srv-nucleus-api","requestId":"46a11ed0-1742-49b4-93fe-4a3d6579ab35","method":"GET","path":"/health","status":200,"durationMs":1,"msg":"petición"}
+{"level":30,"time":"2026-11-28T22:25:03.708Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-29T01:33:59.910Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-29T01:34:00.806Z","pid":7,"hostname":"srv-nucleus-api","requestId":"e4bc846f-6f49-4b9a-93ab-69f8ead4bca3","method":"POST","path":"/wp-content/plugins/","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-29T01:49:01.995Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-29T03:45:59.175Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-29T03:46:00.404Z","pid":7,"hostname":"srv-nucleus-api","requestId":"f69ed800-6fee-44f2-931a-ede49f3ea0f7","method":"GET","path":"/health","status":200,"durationMs":4,"msg":"petición"}
+{"level":30,"time":"2026-11-29T04:01:04.033Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-29T04:27:00.378Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-29T04:27:00.898Z","pid":7,"hostname":"srv-nucleus-api","requestId":"020b5ec1-715a-4b20-be89-29ea7dd49de2","method":"GET","path":"/health","status":200,"durationMs":3,"msg":"petición"}
+{"level":30,"time":"2026-11-29T04:42:01.833Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-29T08:38:59.577Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-29T08:39:00.710Z","pid":7,"hostname":"srv-nucleus-api","requestId":"8e5f21e5-a12f-4a1c-b3f0-4f256942e574","method":"POST","path":"/.aws/credentials","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-29T08:54:03.866Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-29T09:48:59.866Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-29T09:49:00.958Z","pid":7,"hostname":"srv-nucleus-api","requestId":"126171f9-7272-43e7-81de-2849377377fb","method":"GET","path":"/xmlrpc.php","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-29T10:04:03.480Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-29T10:40:59.582Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-29T10:41:00.744Z","pid":7,"hostname":"srv-nucleus-api","requestId":"4c9ce94c-c2f3-4ec5-bdcb-efac86e50f01","method":"GET","path":"/.aws/credentials","status":404,"durationMs":1,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-29T10:56:02.330Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-29T22:21:00.018Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-29T22:21:00.990Z","pid":7,"hostname":"srv-nucleus-api","requestId":"51654453-36e7-4b17-be01-1e357f65ed99","method":"GET","path":"/xmlrpc.php","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":40,"time":"2026-11-29T22:36:00.264Z","pid":7,"hostname":"srv-nucleus-api","requestId":"d5038007-1584-440e-a9e9-01d5d60d8c4e","method":"GET","path":"/api/v1/users","status":404,"durationMs":2,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-29T22:51:03.871Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-30T01:54:59.099Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":30,"time":"2026-11-30T01:55:00.306Z","pid":7,"hostname":"srv-nucleus-api","requestId":"877141a3-5f99-43f1-a1d3-a800eba53d49","method":"GET","path":"/health","status":200,"durationMs":6,"msg":"petición"}
+{"level":30,"time":"2026-11-30T02:10:02.596Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}
+{"level":30,"time":"2026-11-30T04:32:59.886Z","pid":7,"hostname":"srv-nucleus-api","port":10000,"nodeEnv":"production","msg":"API escuchando"}
+{"level":40,"time":"2026-11-30T04:33:00.815Z","pid":7,"hostname":"srv-nucleus-api","requestId":"073bb765-6a03-4ce9-abc9-6f7ae894fdda","method":"GET","path":"/phpmyadmin/","status":404,"durationMs":3,"errorCode":"not_found","msg":"petición"}
+{"level":30,"time":"2026-11-30T04:48:03.630Z","pid":7,"hostname":"srv-nucleus-api","signal":"SIGTERM","msg":"cerrando"}

@@ -1,0 +1,265 @@
+{
+  "modo": "escenario",
+  "aviso": "Simulación de uso con tres usuarios ficticios (validacion.py, semilla 20261130).",
+  "periodo": {
+    "desde": "2026-11-09",
+    "hasta": "2026-11-29",
+    "dias": 21
+  },
+  "participantes": [
+    {
+      "participante": "Alberto Amador",
+      "cuenta": "A",
+      "nivel": "Intermedio",
+      "lenguaje_del_cuestionario": "estándar",
+      "equipo": "iPhone + Apple Watch",
+      "tiene_apple_watch": true,
+      "dias_por_semana": 4,
+      "minutos_planeados": 60,
+      "sesiones_planeadas": 12,
+      "sesiones_hechas": 12,
+      "sesiones_completas": 9,
+      "sesiones_terminadas_antes": 1,
+      "sesiones_abandonadas": 2,
+      "adherencia_pct": 100.0,
+      "sesiones_por_semana": [
+        4,
+        4,
+        4
+      ],
+      "sesiones_planeadas_por_semana": [
+        4,
+        4,
+        4
+      ],
+      "minutos_totales": 610,
+      "minutos_promedio": 50.8,
+      "series_registradas": 178,
+      "sesiones_con_apple_watch": 10,
+      "sesiones_con_apple_watch_pct": 83.3,
+      "sustituciones": 2,
+      "ejercicios_saltados": 0,
+      "ejercicios_en_espera": 1,
+      "series_con_molestia": 0,
+      "activo_en_semana": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "participante": "Paloma Villanueva",
+      "cuenta": "B",
+      "nivel": "Principiante",
+      "lenguaje_del_cuestionario": "guiado (sin tecnicismos)",
+      "equipo": "iPhone, sin reloj",
+      "tiene_apple_watch": false,
+      "dias_por_semana": 3,
+      "minutos_planeados": 45,
+      "sesiones_planeadas": 9,
+      "sesiones_hechas": 6,
+      "sesiones_completas": 5,
+      "sesiones_terminadas_antes": 1,
+      "sesiones_abandonadas": 0,
+      "adherencia_pct": 66.7,
+      "sesiones_por_semana": [
+        1,
+        3,
+        2
+      ],
+      "sesiones_planeadas_por_semana": [
+        3,
+        3,
+        3
+      ],
+      "minutos_totales": 262,
+      "minutos_promedio": 43.7,
+      "series_registradas": 68,
+      "sesiones_con_apple_watch": 0,
+      "sesiones_con_apple_watch_pct": null,
+      "sustituciones": 3,
+      "ejercicios_saltados": 0,
+      "ejercicios_en_espera": 2,
+      "series_con_molestia": 1,
+      "activo_en_semana": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "participante": "Diego Chagoya",
+      "cuenta": "C",
+      "nivel": "Avanzado",
+      "lenguaje_del_cuestionario": "técnico",
+      "equipo": "iPhone + Apple Watch",
+      "tiene_apple_watch": true,
+      "dias_por_semana": 5,
+      "minutos_planeados": 75,
+      "sesiones_planeadas": 15,
+      "sesiones_hechas": 13,
+      "sesiones_completas": 8,
+      "sesiones_terminadas_antes": 5,
+      "sesiones_abandonadas": 0,
+      "adherencia_pct": 86.7,
+      "sesiones_por_semana": [
+        5,
+        4,
+        4
+      ],
+      "sesiones_planeadas_por_semana": [
+        5,
+        5,
+        5
+      ],
+      "minutos_totales": 924,
+      "minutos_promedio": 71.1,
+      "series_registradas": 253,
+      "sesiones_con_apple_watch": 12,
+      "sesiones_con_apple_watch_pct": 92.3,
+      "sustituciones": 5,
+      "ejercicios_saltados": 3,
+      "ejercicios_en_espera": 4,
+      "series_con_molestia": 0,
+      "activo_en_semana": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "totales": {
+    "sesiones_planeadas": 36,
+    "sesiones_hechas": 31,
+    "adherencia_pct": 86.1,
+    "sesiones_terminadas_antes": 7,
+    "sesiones_abandonadas": 2,
+    "series_registradas": 499,
+    "minutos_entrenados": 1796,
+    "sesiones_con_apple_watch_pct_entre_quien_lo_tiene": 88.0,
+    "activos_ultima_semana": "3/3",
+    "respuestas_del_formulario": 3,
+    "nps_formulario": 67
+  },
+  "hipotesis": [
+    {
+      "id": "H1",
+      "hipotesis": "El plan se sigue",
+      "metrica": "Adherencia (sesiones hechas / planeadas)",
+      "umbral": "≥ 75 %",
+      "valor": "86.1 %",
+      "cumple": true
+    },
+    {
+      "id": "H2",
+      "hipotesis": "El lenguaje se ajusta al nivel",
+      "metrica": "P3 = «En mi nivel»",
+      "umbral": "todos",
+      "valor": "3 de 3",
+      "cumple": true
+    },
+    {
+      "id": "H3",
+      "hipotesis": "El usuario sale cuando quiere",
+      "metrica": "P4 distinta de «No»",
+      "umbral": "todos",
+      "valor": "3 de 3",
+      "cumple": true
+    },
+    {
+      "id": "H4",
+      "hipotesis": "El reloj sirve",
+      "metrica": "Sesiones con Apple Watch, entre quien lo tiene",
+      "umbral": "≥ 60 %",
+      "valor": "88.0 %",
+      "cumple": true
+    },
+    {
+      "id": "H5",
+      "hipotesis": "La IA responde",
+      "metrica": "Llamadas a /v1/plan/* sin error 5xx",
+      "umbral": "≥ 90 %",
+      "valor": "88.9 %",
+      "cumple": false
+    },
+    {
+      "id": "H6",
+      "hipotesis": "Hay disposición a pagar",
+      "metrica": "P9 ≥ «$50–$99 MXN»",
+      "umbral": "≥ 60 %",
+      "valor": "3 de 3",
+      "cumple": true
+    },
+    {
+      "id": "H7",
+      "hipotesis": "Lo recomendarían",
+      "metrica": "NPS del formulario",
+      "umbral": "> 30",
+      "valor": "67",
+      "cumple": true
+    }
+  ],
+  "backend": {
+    "peticiones_totales": 250,
+    "peticiones_de_la_app": 82,
+    "rechazadas_sin_sesion": 15,
+    "limitadas_429": 3,
+    "peticiones_ajenas": 153,
+    "arranques_del_servicio": 204,
+    "llamadas_v1": 15,
+    "cuentas_que_usaron_la_ia": 2,
+    "llamadas_plan": 9,
+    "llamadas_plan_sin_error_5xx_pct": 88.9,
+    "rutas": {
+      "/health": {
+        "metodo": "GET",
+        "peticiones": 67,
+        "ok_2xx": 67,
+        "errores": {},
+        "p50_ms": 3,
+        "p95_ms": 6
+      },
+      "/v1/plan/explain": {
+        "metodo": "POST",
+        "peticiones": 6,
+        "ok_2xx": 5,
+        "errores": {
+          "401 unauthorized": 1
+        },
+        "p50_ms": 1416,
+        "p95_ms": 3992
+      },
+      "/v1/plan/propose": {
+        "metodo": "POST",
+        "peticiones": 5,
+        "ok_2xx": 3,
+        "errores": {
+          "413 payload_too_large": 1,
+          "504 provider_timeout": 1
+        },
+        "p50_ms": 4922,
+        "p95_ms": 7103
+      },
+      "/v1/session": {
+        "metodo": "POST",
+        "peticiones": 15,
+        "ok_2xx": 2,
+        "errores": {
+          "401 unauthorized": 10,
+          "429 rate_limited": 3
+        },
+        "p50_ms": 102,
+        "p95_ms": 112
+      },
+      "/v1/session/refresh": {
+        "metodo": "POST",
+        "peticiones": 4,
+        "ok_2xx": 4,
+        "errores": {},
+        "p50_ms": 50,
+        "p95_ms": 100
+      }
+    }
+  },
+  "avisos_de_los_datos": []
+}

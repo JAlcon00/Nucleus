@@ -1,0 +1,5298 @@
+{
+  "blocks": [],
+  "exercises": [],
+  "exportedAt": "2026-11-30T03:00:00Z",
+  "gyms": [],
+  "profile": {
+    "experience": "advanced",
+    "trainingDaysPerWeek": 5,
+    "usualSessionMinutes": 75
+  },
+  "restrictions": [],
+  "schemaVersion": 1,
+  "sessions": [
+    {
+      "endedAt": "2026-11-09T13:12:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "DF353F62-38B5-49AA-AA2C-01A2D1D695D3"
+      },
+      "lifecycle": "completed",
+      "queue": {
+        "deferred": [
+          {
+            "rawValue": "7A9516AB-4F37-45A2-8E91-C92E14C54B9F"
+          }
+        ],
+        "skipped": []
+      },
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "7A9516AB-4F37-45A2-8E91-C92E14C54B9F"
+          },
+          "id": {
+            "rawValue": "F558C04E-A6F9-4ABC-A84F-50D9DF93767C"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T11:59:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "7A9516AB-4F37-45A2-8E91-C92E14C54B9F"
+          },
+          "id": {
+            "rawValue": "D0925DC8-49E6-4FB0-85B3-79A92BCC57AE"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:02:28Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "7A9516AB-4F37-45A2-8E91-C92E14C54B9F"
+          },
+          "id": {
+            "rawValue": "BBAD7816-C69E-4681-98CE-D66548ED5DEF"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:05:57Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "87301926-EFC1-4963-AFF5-9A0BCB012D2B"
+          },
+          "id": {
+            "rawValue": "D48A4148-423E-4126-A41D-2B98D5949C48"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:09:25Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "87301926-EFC1-4963-AFF5-9A0BCB012D2B"
+          },
+          "id": {
+            "rawValue": "102E5C43-0477-47E7-9748-2A1CA4D3B2B5"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:12:54Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "87301926-EFC1-4963-AFF5-9A0BCB012D2B"
+          },
+          "id": {
+            "rawValue": "9A10BB00-6E3C-4A13-9997-7F3D0E2ABBD3"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:16:22Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5E0E12C9-0BCC-4C1E-AEBE-5BE3C25F36B0"
+          },
+          "id": {
+            "rawValue": "D9A2D7D4-F216-4967-B5F2-4D236E2896E7"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:19:51Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5E0E12C9-0BCC-4C1E-AEBE-5BE3C25F36B0"
+          },
+          "id": {
+            "rawValue": "120914A3-4404-4764-8EC8-1F4A6B1362DB"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:23:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5E0E12C9-0BCC-4C1E-AEBE-5BE3C25F36B0"
+          },
+          "id": {
+            "rawValue": "5DFE3190-57B9-44A6-BF07-592ED30BA4C3"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:26:48Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "E2C32569-3691-4357-BA50-5D1725E53AE5"
+          },
+          "id": {
+            "rawValue": "EA4B607B-BFA3-41C0-9748-186E3F723A5F"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:30:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "E2C32569-3691-4357-BA50-5D1725E53AE5"
+          },
+          "id": {
+            "rawValue": "052F57F4-9D6D-4D91-B084-CABF3F06347F"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:33:45Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "E2C32569-3691-4357-BA50-5D1725E53AE5"
+          },
+          "id": {
+            "rawValue": "4AD0E90C-BAF7-4C77-A788-3B04D1915847"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:37:14Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "FC087558-5B1D-4600-94F2-7CF989906D9A"
+          },
+          "id": {
+            "rawValue": "37C4E952-A6F4-4102-A4AC-D487C06929B6"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:40:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "FC087558-5B1D-4600-94F2-7CF989906D9A"
+          },
+          "id": {
+            "rawValue": "71DCE7BD-9AA0-4E8F-ABDC-BB2AD2CF4A6B"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:44:11Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "FC087558-5B1D-4600-94F2-7CF989906D9A"
+          },
+          "id": {
+            "rawValue": "32B1DA62-F7C7-4CE2-88F4-4A09E4D09169"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:47:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "61BF1506-2CC1-4DF8-A146-41002E15BFF0"
+          },
+          "id": {
+            "rawValue": "34B66A37-9727-42CD-96D6-8B208E9EC100"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:51:08Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "61BF1506-2CC1-4DF8-A146-41002E15BFF0"
+          },
+          "id": {
+            "rawValue": "59174FF7-00A4-46A1-83A1-589E736AC0EE"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:54:37Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "61BF1506-2CC1-4DF8-A146-41002E15BFF0"
+          },
+          "id": {
+            "rawValue": "88A44F1C-9FBA-4B93-82EB-3BC814D71C19"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T12:58:05Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "35546154-EA50-4570-8E15-4B93A4B47250"
+          },
+          "id": {
+            "rawValue": "69943414-D374-4FD1-B889-E5F66EE4797A"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T13:01:34Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "35546154-EA50-4570-8E15-4B93A4B47250"
+          },
+          "id": {
+            "rawValue": "CB4A8AF2-9C1A-4832-9D4E-0A0916A97C1A"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T13:05:02Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "35546154-EA50-4570-8E15-4B93A4B47250"
+          },
+          "id": {
+            "rawValue": "FD50B56D-F557-4CA1-8BB6-554B61E0BB4D"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-09T13:08:31Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-09T11:59:00Z",
+      "substitutions": [
+        {
+          "date": "2026-11-09T11:59:00Z",
+          "original": {
+            "rawValue": "7A9516AB-4F37-45A2-8E91-C92E14C54B9F"
+          },
+          "reason": "occupied",
+          "replacement": {
+            "rawValue": "99A8E01F-6051-472F-A427-FB27528AD322"
+          }
+        }
+      ],
+      "template": {
+        "id": "54CAE951-0609-4AE1-9D10-83F9C63F359A",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "7A9516AB-4F37-45A2-8E91-C92E14C54B9F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "7A9516AB-4F37-45A2-8E91-C92E14C54B9F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "7A9516AB-4F37-45A2-8E91-C92E14C54B9F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "87301926-EFC1-4963-AFF5-9A0BCB012D2B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "87301926-EFC1-4963-AFF5-9A0BCB012D2B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "87301926-EFC1-4963-AFF5-9A0BCB012D2B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5E0E12C9-0BCC-4C1E-AEBE-5BE3C25F36B0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5E0E12C9-0BCC-4C1E-AEBE-5BE3C25F36B0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5E0E12C9-0BCC-4C1E-AEBE-5BE3C25F36B0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "E2C32569-3691-4357-BA50-5D1725E53AE5"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "E2C32569-3691-4357-BA50-5D1725E53AE5"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "E2C32569-3691-4357-BA50-5D1725E53AE5"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "FC087558-5B1D-4600-94F2-7CF989906D9A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "FC087558-5B1D-4600-94F2-7CF989906D9A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "FC087558-5B1D-4600-94F2-7CF989906D9A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "61BF1506-2CC1-4DF8-A146-41002E15BFF0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "61BF1506-2CC1-4DF8-A146-41002E15BFF0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "61BF1506-2CC1-4DF8-A146-41002E15BFF0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "35546154-EA50-4570-8E15-4B93A4B47250"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "35546154-EA50-4570-8E15-4B93A4B47250"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "35546154-EA50-4570-8E15-4B93A4B47250"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-10T13:00:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "8B4EC4DB-7A76-45A1-85DE-6E5A836DD4BF"
+      },
+      "lifecycle": "completed",
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "1BD58E98-8F40-42F8-9A6D-D464490B70BB"
+          },
+          "id": {
+            "rawValue": "A683C769-9CD6-41D4-8FA4-8F75F4CAA27B"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T11:43:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "1BD58E98-8F40-42F8-9A6D-D464490B70BB"
+          },
+          "id": {
+            "rawValue": "45D9FDC6-EFC9-4A53-B10C-E46380FA7CD2"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T11:46:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "1BD58E98-8F40-42F8-9A6D-D464490B70BB"
+          },
+          "id": {
+            "rawValue": "A127949D-C36B-453A-AB8D-FD3F94DBEB71"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T11:50:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "10714311-96E7-43F2-8C60-17B1EDDE8C68"
+          },
+          "id": {
+            "rawValue": "B6ED430D-9540-41C1-AEC6-65DD48011A39"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T11:54:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "10714311-96E7-43F2-8C60-17B1EDDE8C68"
+          },
+          "id": {
+            "rawValue": "3FBF3B41-5025-4BED-841A-3605FC1D4A53"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T11:57:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "10714311-96E7-43F2-8C60-17B1EDDE8C68"
+          },
+          "id": {
+            "rawValue": "6D741A8E-C00F-4DDF-A114-FF8179CC542A"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:01:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "F2968779-3B10-4122-97E2-D1332156D0C9"
+          },
+          "id": {
+            "rawValue": "3059EE94-0E8C-4468-AC7C-CD639F3BFCA9"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:05:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "F2968779-3B10-4122-97E2-D1332156D0C9"
+          },
+          "id": {
+            "rawValue": "6525DDC6-5A7A-4C57-AFA5-094E098620F7"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:08:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "F2968779-3B10-4122-97E2-D1332156D0C9"
+          },
+          "id": {
+            "rawValue": "F39B6118-4A7D-460D-8948-B0D0F52B1245"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:12:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "78914236-E875-4DEF-AE7E-CB775CA0050E"
+          },
+          "id": {
+            "rawValue": "2CA00BC1-3DB5-4E7B-A068-EB4F257E0EA1"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:16:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "78914236-E875-4DEF-AE7E-CB775CA0050E"
+          },
+          "id": {
+            "rawValue": "B5220351-2018-4CF1-9BBD-B8F0BF0FA99F"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:19:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "78914236-E875-4DEF-AE7E-CB775CA0050E"
+          },
+          "id": {
+            "rawValue": "C6A3C713-7E43-45A3-8E1E-AB699B1721B1"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:23:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "BD3D330A-3908-4BB2-9A62-0459A0737206"
+          },
+          "id": {
+            "rawValue": "9BECC7A9-9BA7-493D-AAE0-5A48C76CC4CE"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:27:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "BD3D330A-3908-4BB2-9A62-0459A0737206"
+          },
+          "id": {
+            "rawValue": "CFF8F15D-B3C9-4735-B772-4D0B0E509583"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:30:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "BD3D330A-3908-4BB2-9A62-0459A0737206"
+          },
+          "id": {
+            "rawValue": "176FBB61-1390-4C99-ACEA-2E77D25096BD"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:34:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "768CBE59-A90D-4607-9252-41378D0F2E0B"
+          },
+          "id": {
+            "rawValue": "21F9DBAF-A51E-4AD1-A964-E3F91E8DCF04"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:38:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "768CBE59-A90D-4607-9252-41378D0F2E0B"
+          },
+          "id": {
+            "rawValue": "B92DED5C-CC10-4A90-A201-007E7A35F10B"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:41:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "768CBE59-A90D-4607-9252-41378D0F2E0B"
+          },
+          "id": {
+            "rawValue": "746C6238-7921-4B0D-831C-CFF878155691"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:45:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "CB924740-FB33-484F-8DC6-CBF9AD4E58AA"
+          },
+          "id": {
+            "rawValue": "32158A1F-A4AF-432F-9A5C-E68AE7F6581A"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:49:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "CB924740-FB33-484F-8DC6-CBF9AD4E58AA"
+          },
+          "id": {
+            "rawValue": "4B9597E4-A4B5-49A8-A320-F9899829E582"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:52:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "CB924740-FB33-484F-8DC6-CBF9AD4E58AA"
+          },
+          "id": {
+            "rawValue": "A4566054-9B61-422B-8CF2-8FCDF2B1A4A6"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-10T12:56:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-10T11:43:00Z",
+      "substitutions": [
+        {
+          "date": "2026-11-10T11:43:00Z",
+          "original": {
+            "rawValue": "1BD58E98-8F40-42F8-9A6D-D464490B70BB"
+          },
+          "reason": "occupied",
+          "replacement": {
+            "rawValue": "A6CCD1ED-F288-4597-8BA9-7122E2EFD61B"
+          }
+        }
+      ],
+      "template": {
+        "id": "B8642C18-CC0B-4C9E-B0B1-21A633D220C2",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "1BD58E98-8F40-42F8-9A6D-D464490B70BB"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "1BD58E98-8F40-42F8-9A6D-D464490B70BB"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "1BD58E98-8F40-42F8-9A6D-D464490B70BB"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "10714311-96E7-43F2-8C60-17B1EDDE8C68"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "10714311-96E7-43F2-8C60-17B1EDDE8C68"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "10714311-96E7-43F2-8C60-17B1EDDE8C68"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "F2968779-3B10-4122-97E2-D1332156D0C9"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "F2968779-3B10-4122-97E2-D1332156D0C9"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "F2968779-3B10-4122-97E2-D1332156D0C9"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "78914236-E875-4DEF-AE7E-CB775CA0050E"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "78914236-E875-4DEF-AE7E-CB775CA0050E"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "78914236-E875-4DEF-AE7E-CB775CA0050E"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "BD3D330A-3908-4BB2-9A62-0459A0737206"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "BD3D330A-3908-4BB2-9A62-0459A0737206"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "BD3D330A-3908-4BB2-9A62-0459A0737206"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "768CBE59-A90D-4607-9252-41378D0F2E0B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "768CBE59-A90D-4607-9252-41378D0F2E0B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "768CBE59-A90D-4607-9252-41378D0F2E0B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "CB924740-FB33-484F-8DC6-CBF9AD4E58AA"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "CB924740-FB33-484F-8DC6-CBF9AD4E58AA"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "CB924740-FB33-484F-8DC6-CBF9AD4E58AA"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-11T13:19:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "0412A8E2-229F-4FC6-8310-9152E46D6155"
+      },
+      "lifecycle": "completed",
+      "queue": {
+        "deferred": [
+          {
+            "rawValue": "211042EB-A9F8-4926-AC93-A0B94BA95FA7"
+          }
+        ],
+        "skipped": []
+      },
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "211042EB-A9F8-4926-AC93-A0B94BA95FA7"
+          },
+          "id": {
+            "rawValue": "C5C22BAA-A921-4698-AB01-4595A911FFA5"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:00:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "211042EB-A9F8-4926-AC93-A0B94BA95FA7"
+          },
+          "id": {
+            "rawValue": "C2358BBC-9233-4F13-BBE6-7A9F2EB24CD7"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:03:45Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "211042EB-A9F8-4926-AC93-A0B94BA95FA7"
+          },
+          "id": {
+            "rawValue": "79AE2B20-44D8-4948-9A60-33D27CFF86AD"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:07:31Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "24E2A3ED-BE1E-4E12-9705-CE29102D19F9"
+          },
+          "id": {
+            "rawValue": "274CB965-7D20-4214-AF58-1D46211336A2"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:11:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "24E2A3ED-BE1E-4E12-9705-CE29102D19F9"
+          },
+          "id": {
+            "rawValue": "26DA1A12-E04C-4E87-B00C-76F505169171"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:15:02Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "24E2A3ED-BE1E-4E12-9705-CE29102D19F9"
+          },
+          "id": {
+            "rawValue": "4695E645-DB78-4C7A-8522-443ECC99CDD5"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:18:48Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "4984B35C-99C9-45E0-BAAE-E5BDA30CB863"
+          },
+          "id": {
+            "rawValue": "B2480414-1F26-433C-AD92-EB74FFE7E712"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:22:34Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "4984B35C-99C9-45E0-BAAE-E5BDA30CB863"
+          },
+          "id": {
+            "rawValue": "041DA5B6-6F96-4724-A673-61D5F4B660AD"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:26:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "4984B35C-99C9-45E0-BAAE-E5BDA30CB863"
+          },
+          "id": {
+            "rawValue": "6BB751E2-3270-4CF3-9FE5-47E2A6A2DE98"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:30:05Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "413ABD32-12FB-4A7D-B302-C84C68A8BED6"
+          },
+          "id": {
+            "rawValue": "E3DB7EE0-662B-4853-8B39-11BFEE9D8429"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:33:51Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "413ABD32-12FB-4A7D-B302-C84C68A8BED6"
+          },
+          "id": {
+            "rawValue": "7BC2BB06-8FF7-4778-A6EA-261479A20EDA"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:37:37Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "413ABD32-12FB-4A7D-B302-C84C68A8BED6"
+          },
+          "id": {
+            "rawValue": "BA70FB8D-A75C-448F-83D7-7C41EBCA4F59"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:41:22Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "F9E2CD7F-A3B3-4C67-ABAC-B1DE3D9B9EB3"
+          },
+          "id": {
+            "rawValue": "2AD8A66A-1F4F-4D03-BA24-70B203B68B37"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:45:08Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "F9E2CD7F-A3B3-4C67-ABAC-B1DE3D9B9EB3"
+          },
+          "id": {
+            "rawValue": "8A3646F8-1821-44F0-BA5D-CE7FF9D0F703"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:48:54Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "F9E2CD7F-A3B3-4C67-ABAC-B1DE3D9B9EB3"
+          },
+          "id": {
+            "rawValue": "B108DB75-CC51-47A3-8A00-FE61B15428FC"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:52:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "3465DF0E-645B-4F7F-A364-208FB6867E0A"
+          },
+          "id": {
+            "rawValue": "C5A3BC98-0E25-466C-B99A-FF5D093035BA"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T12:56:25Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "3465DF0E-645B-4F7F-A364-208FB6867E0A"
+          },
+          "id": {
+            "rawValue": "1528F3D8-8520-46D3-B08C-23DFFF186AA4"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T13:00:11Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "3465DF0E-645B-4F7F-A364-208FB6867E0A"
+          },
+          "id": {
+            "rawValue": "0987D68B-F774-4F20-B741-EDDC2C6A7CD2"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T13:03:57Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "CF001F1D-AC5C-41C2-A0FF-7B7708B2C0F7"
+          },
+          "id": {
+            "rawValue": "A61DEACF-5F5D-4C7D-81FA-8153F5719C5B"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T13:07:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "CF001F1D-AC5C-41C2-A0FF-7B7708B2C0F7"
+          },
+          "id": {
+            "rawValue": "EFEE2F31-154D-43B4-A1AD-33E9122AE20B"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T13:11:28Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "CF001F1D-AC5C-41C2-A0FF-7B7708B2C0F7"
+          },
+          "id": {
+            "rawValue": "6B091B1A-C449-4EAE-87F5-BBAA3BE62F9A"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-11T13:15:14Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-11T12:00:00Z",
+      "template": {
+        "id": "46B5F08D-B89A-4CCE-8F06-D3C4E10EF409",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "211042EB-A9F8-4926-AC93-A0B94BA95FA7"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "211042EB-A9F8-4926-AC93-A0B94BA95FA7"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "211042EB-A9F8-4926-AC93-A0B94BA95FA7"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "24E2A3ED-BE1E-4E12-9705-CE29102D19F9"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "24E2A3ED-BE1E-4E12-9705-CE29102D19F9"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "24E2A3ED-BE1E-4E12-9705-CE29102D19F9"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4984B35C-99C9-45E0-BAAE-E5BDA30CB863"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4984B35C-99C9-45E0-BAAE-E5BDA30CB863"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4984B35C-99C9-45E0-BAAE-E5BDA30CB863"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "413ABD32-12FB-4A7D-B302-C84C68A8BED6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "413ABD32-12FB-4A7D-B302-C84C68A8BED6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "413ABD32-12FB-4A7D-B302-C84C68A8BED6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "F9E2CD7F-A3B3-4C67-ABAC-B1DE3D9B9EB3"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "F9E2CD7F-A3B3-4C67-ABAC-B1DE3D9B9EB3"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "F9E2CD7F-A3B3-4C67-ABAC-B1DE3D9B9EB3"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "3465DF0E-645B-4F7F-A364-208FB6867E0A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "3465DF0E-645B-4F7F-A364-208FB6867E0A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "3465DF0E-645B-4F7F-A364-208FB6867E0A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "CF001F1D-AC5C-41C2-A0FF-7B7708B2C0F7"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "CF001F1D-AC5C-41C2-A0FF-7B7708B2C0F7"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "CF001F1D-AC5C-41C2-A0FF-7B7708B2C0F7"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-12T13:26:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "B7C6C55A-925E-4A69-8CDD-A59B3737154B"
+      },
+      "lifecycle": "completed",
+      "queue": {
+        "deferred": [
+          {
+            "rawValue": "E3B7B282-F03F-4CEA-9E98-498D8C6B023E"
+          }
+        ],
+        "skipped": [
+          {
+            "rawValue": "7A3FBE7F-8352-46D5-A9EA-6B234B35282D"
+          }
+        ]
+      },
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "E3B7B282-F03F-4CEA-9E98-498D8C6B023E"
+          },
+          "id": {
+            "rawValue": "A8304371-6F65-422A-AB78-844798F84FA4"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T12:22:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "E3B7B282-F03F-4CEA-9E98-498D8C6B023E"
+          },
+          "id": {
+            "rawValue": "849C3B1C-DE03-42E8-98F9-B514AFC61CC3"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T12:25:33Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "E3B7B282-F03F-4CEA-9E98-498D8C6B023E"
+          },
+          "id": {
+            "rawValue": "F43E95ED-1A94-4244-9E4B-C04CDDAC484C"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T12:29:06Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "81E42FF3-C157-414F-9118-C6A8628CE07C"
+          },
+          "id": {
+            "rawValue": "405B324B-5C40-4E61-806D-4052770A55FC"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T12:32:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "81E42FF3-C157-414F-9118-C6A8628CE07C"
+          },
+          "id": {
+            "rawValue": "BEB0F693-A207-4774-8EF6-B0271E475839"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T12:36:13Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "81E42FF3-C157-414F-9118-C6A8628CE07C"
+          },
+          "id": {
+            "rawValue": "615EAF9D-6D1D-4676-A76D-1E5B1E189114"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T12:39:46Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "41376762-E271-47C1-AFE9-7764E8D068CF"
+          },
+          "id": {
+            "rawValue": "3B2EA038-111E-4863-BE9D-4300715C57EE"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T12:43:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "41376762-E271-47C1-AFE9-7764E8D068CF"
+          },
+          "id": {
+            "rawValue": "1786CB72-C345-4889-9AEF-BC07CD9CABDB"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T12:46:53Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "41376762-E271-47C1-AFE9-7764E8D068CF"
+          },
+          "id": {
+            "rawValue": "0E23FE44-FE3D-4534-9198-0DF57BD623E1"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T12:50:26Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "47C04236-700A-456F-BD8C-F283E30322BF"
+          },
+          "id": {
+            "rawValue": "97DE01F0-C00F-4D39-AE74-9488F1951696"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T12:54:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "47C04236-700A-456F-BD8C-F283E30322BF"
+          },
+          "id": {
+            "rawValue": "5B31C92E-8086-450A-BA48-DD56547CFA54"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T12:57:33Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "47C04236-700A-456F-BD8C-F283E30322BF"
+          },
+          "id": {
+            "rawValue": "34514F99-1D67-480B-B3C5-5E9FF7225A37"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T13:01:06Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "1D7D9BB1-110A-4EC0-9BF5-9EF2304FC59A"
+          },
+          "id": {
+            "rawValue": "514FE813-57D3-43F7-B8CA-1A670B98237A"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T13:04:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "1D7D9BB1-110A-4EC0-9BF5-9EF2304FC59A"
+          },
+          "id": {
+            "rawValue": "4EE0B869-33CA-4D28-8F0D-CF4F7FD5F24B"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T13:08:13Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "1D7D9BB1-110A-4EC0-9BF5-9EF2304FC59A"
+          },
+          "id": {
+            "rawValue": "BA9A4585-DB4B-4B27-9DE0-5CF9754DFB80"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T13:11:46Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "72A2A411-0CA7-4825-A07B-D3CDE54211BF"
+          },
+          "id": {
+            "rawValue": "6FA43955-12BB-4C0B-9577-50A3F60B496E"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T13:15:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "72A2A411-0CA7-4825-A07B-D3CDE54211BF"
+          },
+          "id": {
+            "rawValue": "6D75BAC0-AF8F-42BE-B896-3C1D5021D7D4"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T13:18:53Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "72A2A411-0CA7-4825-A07B-D3CDE54211BF"
+          },
+          "id": {
+            "rawValue": "724C8C39-6C4A-4D7B-924F-A90B5904431F"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-12T13:22:26Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-12T12:22:00Z",
+      "template": {
+        "id": "CE8FC4E9-7C23-43D7-9812-FAE3EB8DA46D",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "E3B7B282-F03F-4CEA-9E98-498D8C6B023E"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "E3B7B282-F03F-4CEA-9E98-498D8C6B023E"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "E3B7B282-F03F-4CEA-9E98-498D8C6B023E"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "81E42FF3-C157-414F-9118-C6A8628CE07C"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "81E42FF3-C157-414F-9118-C6A8628CE07C"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "81E42FF3-C157-414F-9118-C6A8628CE07C"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "41376762-E271-47C1-AFE9-7764E8D068CF"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "41376762-E271-47C1-AFE9-7764E8D068CF"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "41376762-E271-47C1-AFE9-7764E8D068CF"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "47C04236-700A-456F-BD8C-F283E30322BF"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "47C04236-700A-456F-BD8C-F283E30322BF"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "47C04236-700A-456F-BD8C-F283E30322BF"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "1D7D9BB1-110A-4EC0-9BF5-9EF2304FC59A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "1D7D9BB1-110A-4EC0-9BF5-9EF2304FC59A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "1D7D9BB1-110A-4EC0-9BF5-9EF2304FC59A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "72A2A411-0CA7-4825-A07B-D3CDE54211BF"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "72A2A411-0CA7-4825-A07B-D3CDE54211BF"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "72A2A411-0CA7-4825-A07B-D3CDE54211BF"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "7A3FBE7F-8352-46D5-A9EA-6B234B35282D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "7A3FBE7F-8352-46D5-A9EA-6B234B35282D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "7A3FBE7F-8352-46D5-A9EA-6B234B35282D"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-13T13:14:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "90649B03-064D-4769-A10A-C53556B75529"
+      },
+      "lifecycle": "completed",
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "E09F7C71-D8AF-48C1-AC74-36411A4B772D"
+          },
+          "id": {
+            "rawValue": "3B96F884-4086-4E9F-9F72-0DE3F49140EC"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T11:50:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "E09F7C71-D8AF-48C1-AC74-36411A4B772D"
+          },
+          "id": {
+            "rawValue": "28542902-8871-434B-A309-1E04E9328FF5"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T11:54:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "E09F7C71-D8AF-48C1-AC74-36411A4B772D"
+          },
+          "id": {
+            "rawValue": "47CC87DA-4E9D-4D0A-B3D8-E0CF4BD12754"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T11:58:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "4EAC6C7D-5B7D-47AD-91CD-E8FB48B4EB7D"
+          },
+          "id": {
+            "rawValue": "CC82A700-0BC4-4E93-92D6-1DEB89BFF996"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:02:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "4EAC6C7D-5B7D-47AD-91CD-E8FB48B4EB7D"
+          },
+          "id": {
+            "rawValue": "2A76D09A-A670-488A-9E60-496EE4555225"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:06:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "4EAC6C7D-5B7D-47AD-91CD-E8FB48B4EB7D"
+          },
+          "id": {
+            "rawValue": "4A822263-5D25-4740-BEF6-B8E0EC6E2D4E"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:10:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "F1C7BB56-2277-452A-9707-871931EFE373"
+          },
+          "id": {
+            "rawValue": "B15959DE-5751-45BD-BBC4-135B128AA173"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:14:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "F1C7BB56-2277-452A-9707-871931EFE373"
+          },
+          "id": {
+            "rawValue": "615FC7C5-BD6F-4A52-8B99-B3D3126BB8C5"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:18:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "F1C7BB56-2277-452A-9707-871931EFE373"
+          },
+          "id": {
+            "rawValue": "0A70BBA9-4231-49DF-84DE-7BDBC3F9AE15"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:22:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "FCB0CCFD-EECF-4FE9-B60D-3EC214C0C73D"
+          },
+          "id": {
+            "rawValue": "C0540500-181D-402D-A542-FCBE1FA8F422"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:26:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "FCB0CCFD-EECF-4FE9-B60D-3EC214C0C73D"
+          },
+          "id": {
+            "rawValue": "86B858F7-C0AF-466C-B5B4-90723E27BBDA"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:30:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "FCB0CCFD-EECF-4FE9-B60D-3EC214C0C73D"
+          },
+          "id": {
+            "rawValue": "DF6A18A6-9552-4278-9C93-043B29784E5A"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:34:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "1B50F7C9-B6A3-4F0A-9D02-0A02C75FC16A"
+          },
+          "id": {
+            "rawValue": "F062DD4F-44D6-4985-949B-D7BBFCEB1A17"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:38:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "1B50F7C9-B6A3-4F0A-9D02-0A02C75FC16A"
+          },
+          "id": {
+            "rawValue": "0A0B169A-D6C1-49FD-9FC9-2776C1D5CBB6"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:42:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "1B50F7C9-B6A3-4F0A-9D02-0A02C75FC16A"
+          },
+          "id": {
+            "rawValue": "0A8F65C1-D36C-4991-9397-E6729B7A1D52"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:46:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "0F122E7E-115C-4329-BD26-37A2F8B36A2D"
+          },
+          "id": {
+            "rawValue": "7B943C9D-E299-4B73-B30F-4795A7152797"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:50:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "0F122E7E-115C-4329-BD26-37A2F8B36A2D"
+          },
+          "id": {
+            "rawValue": "91036D94-1FFD-43D8-B3C5-2224D52EEA9B"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:54:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "0F122E7E-115C-4329-BD26-37A2F8B36A2D"
+          },
+          "id": {
+            "rawValue": "B8F07EB7-894D-4F2A-95E5-7D094EBB2878"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T12:58:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "9E2E2EC7-E8F5-4998-A70E-AF822C8B4672"
+          },
+          "id": {
+            "rawValue": "061F7E02-5F6C-4D6B-8F34-5EF73F645F40"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T13:02:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "9E2E2EC7-E8F5-4998-A70E-AF822C8B4672"
+          },
+          "id": {
+            "rawValue": "B1326E0F-BF08-4FBA-92B5-CB1B923C0B3F"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T13:06:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "9E2E2EC7-E8F5-4998-A70E-AF822C8B4672"
+          },
+          "id": {
+            "rawValue": "5D0B050B-C590-416A-9E66-E3DE071580E0"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-13T13:10:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-13T11:50:00Z",
+      "substitutions": [
+        {
+          "date": "2026-11-13T11:50:00Z",
+          "original": {
+            "rawValue": "E09F7C71-D8AF-48C1-AC74-36411A4B772D"
+          },
+          "reason": "occupied",
+          "replacement": {
+            "rawValue": "759E5A79-5132-4338-A564-A75C7DCB0C63"
+          }
+        }
+      ],
+      "template": {
+        "id": "BFCEB2D5-56B9-4591-A56C-3A11F638AF8C",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "E09F7C71-D8AF-48C1-AC74-36411A4B772D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "E09F7C71-D8AF-48C1-AC74-36411A4B772D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "E09F7C71-D8AF-48C1-AC74-36411A4B772D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4EAC6C7D-5B7D-47AD-91CD-E8FB48B4EB7D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4EAC6C7D-5B7D-47AD-91CD-E8FB48B4EB7D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4EAC6C7D-5B7D-47AD-91CD-E8FB48B4EB7D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "F1C7BB56-2277-452A-9707-871931EFE373"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "F1C7BB56-2277-452A-9707-871931EFE373"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "F1C7BB56-2277-452A-9707-871931EFE373"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "FCB0CCFD-EECF-4FE9-B60D-3EC214C0C73D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "FCB0CCFD-EECF-4FE9-B60D-3EC214C0C73D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "FCB0CCFD-EECF-4FE9-B60D-3EC214C0C73D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "1B50F7C9-B6A3-4F0A-9D02-0A02C75FC16A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "1B50F7C9-B6A3-4F0A-9D02-0A02C75FC16A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "1B50F7C9-B6A3-4F0A-9D02-0A02C75FC16A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "0F122E7E-115C-4329-BD26-37A2F8B36A2D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "0F122E7E-115C-4329-BD26-37A2F8B36A2D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "0F122E7E-115C-4329-BD26-37A2F8B36A2D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "9E2E2EC7-E8F5-4998-A70E-AF822C8B4672"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "9E2E2EC7-E8F5-4998-A70E-AF822C8B4672"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "9E2E2EC7-E8F5-4998-A70E-AF822C8B4672"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-17T13:09:00Z",
+      "id": {
+        "rawValue": "BAB3723D-23D2-45ED-A463-008DB3EC5E22"
+      },
+      "lifecycle": "completed",
+      "queue": {
+        "deferred": [
+          {
+            "rawValue": "09C6482C-F5BF-478A-900D-EBA6C24CDED6"
+          }
+        ],
+        "skipped": []
+      },
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "09C6482C-F5BF-478A-900D-EBA6C24CDED6"
+          },
+          "id": {
+            "rawValue": "7D4FB8F5-7DEC-4694-A096-29FCC242B04E"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T11:47:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "09C6482C-F5BF-478A-900D-EBA6C24CDED6"
+          },
+          "id": {
+            "rawValue": "33C576B7-272B-4839-A5DC-171C4C2D94F3"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T11:50:54Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "09C6482C-F5BF-478A-900D-EBA6C24CDED6"
+          },
+          "id": {
+            "rawValue": "CF01F506-43FE-4039-8498-3FCFA45FF9AA"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T11:54:48Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "41EE762D-8DE1-49AF-A827-3037472884CA"
+          },
+          "id": {
+            "rawValue": "4B4AA011-0BCD-4EF1-80A3-93DF6D7F270B"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T11:58:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "41EE762D-8DE1-49AF-A827-3037472884CA"
+          },
+          "id": {
+            "rawValue": "6202D079-E9AC-4CB2-81EE-BA94D12D5310"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:02:37Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "41EE762D-8DE1-49AF-A827-3037472884CA"
+          },
+          "id": {
+            "rawValue": "9247BF93-14A7-4D96-AAB7-AFDC164D793E"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:06:31Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "0D448CB7-8BAB-4DEB-A38B-9F223CCA2774"
+          },
+          "id": {
+            "rawValue": "8E14E563-9113-40A8-B402-EB43A48B6919"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:10:25Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "0D448CB7-8BAB-4DEB-A38B-9F223CCA2774"
+          },
+          "id": {
+            "rawValue": "79DDF666-4316-46E6-84B0-4B88DA34C4D3"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:14:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "0D448CB7-8BAB-4DEB-A38B-9F223CCA2774"
+          },
+          "id": {
+            "rawValue": "DF42A763-CB6D-4860-BE38-0A4336349535"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:18:14Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "4697FDD6-6E8A-4867-B1D8-E6EA7B8F56E3"
+          },
+          "id": {
+            "rawValue": "AA3A6563-D8D8-42D5-9011-AEF42E3B3B0F"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:22:08Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "4697FDD6-6E8A-4867-B1D8-E6EA7B8F56E3"
+          },
+          "id": {
+            "rawValue": "E7DF292E-FD68-46FD-A261-C003E22BBF93"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:26:02Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "4697FDD6-6E8A-4867-B1D8-E6EA7B8F56E3"
+          },
+          "id": {
+            "rawValue": "13CF85A8-777A-4EA7-B470-E357368B0276"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:29:57Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "DA370E06-50EF-4D6A-9C72-071115D3DCE7"
+          },
+          "id": {
+            "rawValue": "BBDCC2EC-8468-40A4-8044-7234DC119E02"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:33:51Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "DA370E06-50EF-4D6A-9C72-071115D3DCE7"
+          },
+          "id": {
+            "rawValue": "03E00BAD-6266-4851-99C2-FEDF58CAAF34"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:37:45Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "DA370E06-50EF-4D6A-9C72-071115D3DCE7"
+          },
+          "id": {
+            "rawValue": "259F19CB-0645-4CFE-BFF0-3B6AD5717C82"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:41:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "684B71E0-060D-4DBB-90A5-8B0536F54392"
+          },
+          "id": {
+            "rawValue": "4586BCD6-B0DA-44BF-8292-C91E89892160"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:45:34Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "684B71E0-060D-4DBB-90A5-8B0536F54392"
+          },
+          "id": {
+            "rawValue": "69135EC8-4B4C-4049-B409-179EF155A7FA"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:49:28Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "684B71E0-060D-4DBB-90A5-8B0536F54392"
+          },
+          "id": {
+            "rawValue": "E36C3997-7CC0-43AD-B909-E5A8D18C6E15"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:53:22Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "06319133-5AB9-4237-B3B9-3B8A251BFE2A"
+          },
+          "id": {
+            "rawValue": "3D19D320-B21C-4AC7-A3A5-AE2712E48684"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T12:57:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "06319133-5AB9-4237-B3B9-3B8A251BFE2A"
+          },
+          "id": {
+            "rawValue": "39A2F9C3-3454-44FB-BFF5-FCF20C3861E7"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T13:01:11Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "06319133-5AB9-4237-B3B9-3B8A251BFE2A"
+          },
+          "id": {
+            "rawValue": "2F2BC33C-40A5-4816-A47F-EF8890AC3D86"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-17T13:05:05Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-17T11:47:00Z",
+      "template": {
+        "id": "085FDA41-D889-4943-831F-BE5D2D36559E",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "09C6482C-F5BF-478A-900D-EBA6C24CDED6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "09C6482C-F5BF-478A-900D-EBA6C24CDED6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "09C6482C-F5BF-478A-900D-EBA6C24CDED6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "41EE762D-8DE1-49AF-A827-3037472884CA"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "41EE762D-8DE1-49AF-A827-3037472884CA"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "41EE762D-8DE1-49AF-A827-3037472884CA"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "0D448CB7-8BAB-4DEB-A38B-9F223CCA2774"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "0D448CB7-8BAB-4DEB-A38B-9F223CCA2774"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "0D448CB7-8BAB-4DEB-A38B-9F223CCA2774"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4697FDD6-6E8A-4867-B1D8-E6EA7B8F56E3"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4697FDD6-6E8A-4867-B1D8-E6EA7B8F56E3"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4697FDD6-6E8A-4867-B1D8-E6EA7B8F56E3"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "DA370E06-50EF-4D6A-9C72-071115D3DCE7"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "DA370E06-50EF-4D6A-9C72-071115D3DCE7"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "DA370E06-50EF-4D6A-9C72-071115D3DCE7"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "684B71E0-060D-4DBB-90A5-8B0536F54392"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "684B71E0-060D-4DBB-90A5-8B0536F54392"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "684B71E0-060D-4DBB-90A5-8B0536F54392"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "06319133-5AB9-4237-B3B9-3B8A251BFE2A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "06319133-5AB9-4237-B3B9-3B8A251BFE2A"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "06319133-5AB9-4237-B3B9-3B8A251BFE2A"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-18T13:35:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "134F1D68-F932-43FB-9125-49C203CC73C5"
+      },
+      "lifecycle": "completed",
+      "queue": {
+        "deferred": [],
+        "skipped": [
+          {
+            "rawValue": "2DF3F143-3927-4C9C-96A2-666604042884"
+          }
+        ]
+      },
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "40EC1A5A-6A16-4000-8314-EA954B224D06"
+          },
+          "id": {
+            "rawValue": "4F0540AC-87D6-44EF-A4E6-94EDEA4B32CC"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T12:31:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "40EC1A5A-6A16-4000-8314-EA954B224D06"
+          },
+          "id": {
+            "rawValue": "B079734E-C988-4CCA-B413-51B186C65565"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T12:34:33Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "40EC1A5A-6A16-4000-8314-EA954B224D06"
+          },
+          "id": {
+            "rawValue": "FFC56239-8BBA-4E3D-B278-AD14892AE856"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T12:38:06Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "33968C7F-9F5F-4108-AA02-FD140348A9F0"
+          },
+          "id": {
+            "rawValue": "BF7A268C-6558-49C9-9EF6-16D48D5891F9"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T12:41:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "33968C7F-9F5F-4108-AA02-FD140348A9F0"
+          },
+          "id": {
+            "rawValue": "C1011750-2BBB-4B67-B662-9548C06E0CE6"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T12:45:13Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "33968C7F-9F5F-4108-AA02-FD140348A9F0"
+          },
+          "id": {
+            "rawValue": "920A8A9B-F174-4828-B29B-042ECA994650"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T12:48:46Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "57AD6C43-6F82-400D-A441-5F4639050BA6"
+          },
+          "id": {
+            "rawValue": "32952BCD-7BAE-4C36-80FB-F3D9AAADF366"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T12:52:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "57AD6C43-6F82-400D-A441-5F4639050BA6"
+          },
+          "id": {
+            "rawValue": "1F9D6623-9FA1-476F-8BB2-ACA71E48F84E"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T12:55:53Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "57AD6C43-6F82-400D-A441-5F4639050BA6"
+          },
+          "id": {
+            "rawValue": "E45BA7B9-830E-45C0-876C-640BCF36EA68"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T12:59:26Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "017671BE-F3DB-43BC-8741-6EF09F1BEC87"
+          },
+          "id": {
+            "rawValue": "FE30EA48-0B78-4568-86A0-68387B3F545F"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T13:03:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "017671BE-F3DB-43BC-8741-6EF09F1BEC87"
+          },
+          "id": {
+            "rawValue": "CEE5232B-D42D-43DF-B9E2-65BD53ABD7B2"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T13:06:33Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "017671BE-F3DB-43BC-8741-6EF09F1BEC87"
+          },
+          "id": {
+            "rawValue": "5433120F-0BED-407B-9D53-5C80AFC73928"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T13:10:06Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "849082B8-53FC-483D-8E81-A57FDCE06DA1"
+          },
+          "id": {
+            "rawValue": "0E504A91-E5A9-482F-9479-56CC770641E8"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T13:13:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "849082B8-53FC-483D-8E81-A57FDCE06DA1"
+          },
+          "id": {
+            "rawValue": "D010C46E-83D7-4287-A6A5-6B45917B3F59"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T13:17:13Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "849082B8-53FC-483D-8E81-A57FDCE06DA1"
+          },
+          "id": {
+            "rawValue": "61AEE397-B544-4971-BA88-E33DE1BF3B60"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T13:20:46Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "86C96A6F-054C-4A07-8BAF-D26F0819B488"
+          },
+          "id": {
+            "rawValue": "72F7F24E-99BB-412C-A9BA-372B2F2B0B56"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T13:24:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "86C96A6F-054C-4A07-8BAF-D26F0819B488"
+          },
+          "id": {
+            "rawValue": "8D12BA9A-F5DD-4279-865D-207F127A5535"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T13:27:53Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "86C96A6F-054C-4A07-8BAF-D26F0819B488"
+          },
+          "id": {
+            "rawValue": "14157CB9-5BD7-49C3-8E7B-23B913ABF194"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-18T13:31:26Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-18T12:31:00Z",
+      "template": {
+        "id": "9D6A4BB8-0321-4D0C-9C31-4E2BBDADC4CA",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "40EC1A5A-6A16-4000-8314-EA954B224D06"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "40EC1A5A-6A16-4000-8314-EA954B224D06"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "40EC1A5A-6A16-4000-8314-EA954B224D06"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "33968C7F-9F5F-4108-AA02-FD140348A9F0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "33968C7F-9F5F-4108-AA02-FD140348A9F0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "33968C7F-9F5F-4108-AA02-FD140348A9F0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "57AD6C43-6F82-400D-A441-5F4639050BA6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "57AD6C43-6F82-400D-A441-5F4639050BA6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "57AD6C43-6F82-400D-A441-5F4639050BA6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "017671BE-F3DB-43BC-8741-6EF09F1BEC87"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "017671BE-F3DB-43BC-8741-6EF09F1BEC87"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "017671BE-F3DB-43BC-8741-6EF09F1BEC87"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "849082B8-53FC-483D-8E81-A57FDCE06DA1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "849082B8-53FC-483D-8E81-A57FDCE06DA1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "849082B8-53FC-483D-8E81-A57FDCE06DA1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "86C96A6F-054C-4A07-8BAF-D26F0819B488"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "86C96A6F-054C-4A07-8BAF-D26F0819B488"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "86C96A6F-054C-4A07-8BAF-D26F0819B488"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2DF3F143-3927-4C9C-96A2-666604042884"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2DF3F143-3927-4C9C-96A2-666604042884"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2DF3F143-3927-4C9C-96A2-666604042884"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-19T12:47:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "27EF7DE4-90F8-4D6D-A72E-7A5CBF131AAD"
+      },
+      "lifecycle": "completed",
+      "queue": {
+        "deferred": [],
+        "skipped": [
+          {
+            "rawValue": "2135DCBB-7FAA-4370-8DAD-65CCBD612140"
+          }
+        ]
+      },
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "20AD1F99-12CD-41F5-B4E0-5265C68223D6"
+          },
+          "id": {
+            "rawValue": "E1CCA258-F8B9-4E72-A9E0-44EAEBC80D1D"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T11:46:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "20AD1F99-12CD-41F5-B4E0-5265C68223D6"
+          },
+          "id": {
+            "rawValue": "92843B21-11CF-40C9-AC77-AFD9D0374A8D"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T11:49:23Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "20AD1F99-12CD-41F5-B4E0-5265C68223D6"
+          },
+          "id": {
+            "rawValue": "9D734E16-41FB-4E00-BBA5-E949C8C7EEDA"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T11:52:46Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "3FBDAF5F-BC35-4E58-9B7C-F01CC08D6845"
+          },
+          "id": {
+            "rawValue": "1A1E142B-CC8E-4BD4-8C9C-015837DA53F0"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T11:56:10Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "3FBDAF5F-BC35-4E58-9B7C-F01CC08D6845"
+          },
+          "id": {
+            "rawValue": "3D212578-69F9-4963-A174-684F73A643C0"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T11:59:33Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "3FBDAF5F-BC35-4E58-9B7C-F01CC08D6845"
+          },
+          "id": {
+            "rawValue": "3C02F8EF-0C04-489A-B608-0EA2023C79EB"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:02:56Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "523EDCC9-32E3-43E4-B9D0-6A5CDFCC8F7F"
+          },
+          "id": {
+            "rawValue": "02460FA4-879A-412B-838F-2FAE02025BC8"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:06:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "523EDCC9-32E3-43E4-B9D0-6A5CDFCC8F7F"
+          },
+          "id": {
+            "rawValue": "E2725BA2-8C62-4198-AE11-91FDC34F2C27"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:09:43Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "523EDCC9-32E3-43E4-B9D0-6A5CDFCC8F7F"
+          },
+          "id": {
+            "rawValue": "C7CF778B-9641-4980-9F28-88FDAE961C29"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:13:06Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "BD3B7421-9284-4497-B622-ED9CBDA357CB"
+          },
+          "id": {
+            "rawValue": "803B17EB-1F29-4693-91F6-83E28D4F4A6E"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:16:30Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "BD3B7421-9284-4497-B622-ED9CBDA357CB"
+          },
+          "id": {
+            "rawValue": "458E95FE-BD9D-42D1-8B7A-A835C274515C"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:19:53Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "BD3B7421-9284-4497-B622-ED9CBDA357CB"
+          },
+          "id": {
+            "rawValue": "DCC7779E-1F1D-4D6D-B619-B820E8486E55"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:23:16Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "51581705-296B-4C2C-B318-267D9E930D48"
+          },
+          "id": {
+            "rawValue": "9FE64772-26D4-4649-A8BC-C5CBC4A99DA8"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:26:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "51581705-296B-4C2C-B318-267D9E930D48"
+          },
+          "id": {
+            "rawValue": "5CA26492-CFC3-4DAD-BEA6-C74086E7B8DA"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:30:03Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "51581705-296B-4C2C-B318-267D9E930D48"
+          },
+          "id": {
+            "rawValue": "34511957-44EB-4E5E-9BE1-EDF83559D2D5"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:33:26Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "956910DA-7AFB-4887-816C-260803E8D52F"
+          },
+          "id": {
+            "rawValue": "715B876B-42BE-4FD8-9EDE-FB941A8783C4"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:36:50Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "956910DA-7AFB-4887-816C-260803E8D52F"
+          },
+          "id": {
+            "rawValue": "FBB28472-4CDB-4EAD-A89C-AFD05E260EC1"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:40:13Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "956910DA-7AFB-4887-816C-260803E8D52F"
+          },
+          "id": {
+            "rawValue": "9C2B0314-82D6-4E09-A48C-BB41918C93B1"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-19T12:43:36Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-19T11:46:00Z",
+      "template": {
+        "id": "B0D6F8A6-2E9B-41B9-8216-7E6A70F86E56",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "20AD1F99-12CD-41F5-B4E0-5265C68223D6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "20AD1F99-12CD-41F5-B4E0-5265C68223D6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "20AD1F99-12CD-41F5-B4E0-5265C68223D6"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "3FBDAF5F-BC35-4E58-9B7C-F01CC08D6845"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "3FBDAF5F-BC35-4E58-9B7C-F01CC08D6845"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "3FBDAF5F-BC35-4E58-9B7C-F01CC08D6845"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "523EDCC9-32E3-43E4-B9D0-6A5CDFCC8F7F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "523EDCC9-32E3-43E4-B9D0-6A5CDFCC8F7F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "523EDCC9-32E3-43E4-B9D0-6A5CDFCC8F7F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "BD3B7421-9284-4497-B622-ED9CBDA357CB"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "BD3B7421-9284-4497-B622-ED9CBDA357CB"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "BD3B7421-9284-4497-B622-ED9CBDA357CB"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "51581705-296B-4C2C-B318-267D9E930D48"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "51581705-296B-4C2C-B318-267D9E930D48"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "51581705-296B-4C2C-B318-267D9E930D48"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "956910DA-7AFB-4887-816C-260803E8D52F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "956910DA-7AFB-4887-816C-260803E8D52F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "956910DA-7AFB-4887-816C-260803E8D52F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2135DCBB-7FAA-4370-8DAD-65CCBD612140"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2135DCBB-7FAA-4370-8DAD-65CCBD612140"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2135DCBB-7FAA-4370-8DAD-65CCBD612140"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-20T13:07:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "E22FC85B-855F-4B3F-8329-BCB97AD26DE6"
+      },
+      "lifecycle": "completed",
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "2EF6EC71-C025-46A0-9CFE-D20BBCBB9717"
+          },
+          "id": {
+            "rawValue": "5E34DAB6-9E3C-48BC-AD90-47E9D76EC048"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T11:55:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "2EF6EC71-C025-46A0-9CFE-D20BBCBB9717"
+          },
+          "id": {
+            "rawValue": "CB9FD1A3-E4FC-4020-87D2-11ABE4AE42B3"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T11:58:25Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "2EF6EC71-C025-46A0-9CFE-D20BBCBB9717"
+          },
+          "id": {
+            "rawValue": "C7DC1385-8970-4090-801B-F9416C56A8FD"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:01:51Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5A7C1847-F1E0-4C18-8D0D-D4DDEA6E2D2B"
+          },
+          "id": {
+            "rawValue": "3AFEAC46-22E5-4200-B613-0AEABA37DE1D"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:05:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5A7C1847-F1E0-4C18-8D0D-D4DDEA6E2D2B"
+          },
+          "id": {
+            "rawValue": "B83846FA-04F3-4138-BB5B-DAE4785E6B54"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:08:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5A7C1847-F1E0-4C18-8D0D-D4DDEA6E2D2B"
+          },
+          "id": {
+            "rawValue": "8B9BA1CE-FF72-4865-A742-CC4FB2D77231"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:12:08Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "EB00F555-A768-427F-95C2-D7D12F6D6C2C"
+          },
+          "id": {
+            "rawValue": "852E8D5F-D87B-4676-8ECC-321A015E35B4"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:15:34Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "EB00F555-A768-427F-95C2-D7D12F6D6C2C"
+          },
+          "id": {
+            "rawValue": "16AF2ECE-1AFC-4408-8725-D5B1C8632D22"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:19:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "EB00F555-A768-427F-95C2-D7D12F6D6C2C"
+          },
+          "id": {
+            "rawValue": "D764413E-80F0-4C4D-B770-1BCFAD929AA9"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:22:25Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "BEABB99B-E9B6-4169-A095-A9D1219B6984"
+          },
+          "id": {
+            "rawValue": "26CD8E24-C02F-4E3A-B105-6B583171888F"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:25:51Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "BEABB99B-E9B6-4169-A095-A9D1219B6984"
+          },
+          "id": {
+            "rawValue": "F5EC7EE0-B83A-4850-9C05-BCFCBB9F6DD7"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:29:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "BEABB99B-E9B6-4169-A095-A9D1219B6984"
+          },
+          "id": {
+            "rawValue": "C860F60B-583A-40CF-A0E6-4FBD29877D78"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:32:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "A2F0D40C-18C8-4989-A913-A3AF26BCEE4B"
+          },
+          "id": {
+            "rawValue": "D9AE3A59-2A40-4971-B1E4-A9F8F208A016"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:36:08Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "A2F0D40C-18C8-4989-A913-A3AF26BCEE4B"
+          },
+          "id": {
+            "rawValue": "0966BFCB-5FA8-4CD3-83A2-620430417229"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:39:34Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "A2F0D40C-18C8-4989-A913-A3AF26BCEE4B"
+          },
+          "id": {
+            "rawValue": "0F249176-99EF-4658-881D-D7A9F65F0ADB"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:43:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "CC85DC70-B067-41D4-B838-E4C813BADDEA"
+          },
+          "id": {
+            "rawValue": "5F12A93C-0820-470A-BCD9-BB67A6952361"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:46:25Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "CC85DC70-B067-41D4-B838-E4C813BADDEA"
+          },
+          "id": {
+            "rawValue": "ABEC7D0F-99D7-4960-831C-DC8165023B13"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:49:51Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "CC85DC70-B067-41D4-B838-E4C813BADDEA"
+          },
+          "id": {
+            "rawValue": "3A108E63-E679-4563-8060-FD3FC80446CE"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:53:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "91DE6518-1802-4148-A68D-442FBB53A8AD"
+          },
+          "id": {
+            "rawValue": "C678A6D1-1666-470B-88E6-328960102BE0"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T12:56:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "91DE6518-1802-4148-A68D-442FBB53A8AD"
+          },
+          "id": {
+            "rawValue": "2C7F7791-6DFB-4115-B656-56F7A24599CE"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T13:00:08Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "91DE6518-1802-4148-A68D-442FBB53A8AD"
+          },
+          "id": {
+            "rawValue": "95A21A4B-7760-4B41-82C4-17D1F433A1C9"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-20T13:03:34Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-20T11:55:00Z",
+      "template": {
+        "id": "89365EC1-DF9A-4C61-A8FC-EC31367F8EA7",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "2EF6EC71-C025-46A0-9CFE-D20BBCBB9717"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2EF6EC71-C025-46A0-9CFE-D20BBCBB9717"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2EF6EC71-C025-46A0-9CFE-D20BBCBB9717"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5A7C1847-F1E0-4C18-8D0D-D4DDEA6E2D2B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5A7C1847-F1E0-4C18-8D0D-D4DDEA6E2D2B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5A7C1847-F1E0-4C18-8D0D-D4DDEA6E2D2B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "EB00F555-A768-427F-95C2-D7D12F6D6C2C"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "EB00F555-A768-427F-95C2-D7D12F6D6C2C"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "EB00F555-A768-427F-95C2-D7D12F6D6C2C"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "BEABB99B-E9B6-4169-A095-A9D1219B6984"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "BEABB99B-E9B6-4169-A095-A9D1219B6984"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "BEABB99B-E9B6-4169-A095-A9D1219B6984"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "A2F0D40C-18C8-4989-A913-A3AF26BCEE4B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "A2F0D40C-18C8-4989-A913-A3AF26BCEE4B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "A2F0D40C-18C8-4989-A913-A3AF26BCEE4B"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "CC85DC70-B067-41D4-B838-E4C813BADDEA"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "CC85DC70-B067-41D4-B838-E4C813BADDEA"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "CC85DC70-B067-41D4-B838-E4C813BADDEA"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "91DE6518-1802-4148-A68D-442FBB53A8AD"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "91DE6518-1802-4148-A68D-442FBB53A8AD"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "91DE6518-1802-4148-A68D-442FBB53A8AD"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-24T12:39:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "0C50529E-FC7E-43E6-B0A6-B386F39E6EE2"
+      },
+      "lifecycle": "completed",
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "89678151-E112-4D89-A895-AADFDB8191F0"
+          },
+          "id": {
+            "rawValue": "87ACBC24-07DF-4DC4-8613-FA639A410ED0"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T11:45:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "89678151-E112-4D89-A895-AADFDB8191F0"
+          },
+          "id": {
+            "rawValue": "8B9DCFE2-5336-4D71-A741-910D91101BBE"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T11:48:51Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "89678151-E112-4D89-A895-AADFDB8191F0"
+          },
+          "id": {
+            "rawValue": "46BF49A6-835E-49F7-9D94-B3C3E9EDE5F2"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T11:52:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "77268B63-FFFF-458A-8A93-3D0BF21AC258"
+          },
+          "id": {
+            "rawValue": "9D289B4B-7CB5-4946-9243-405D6E70E25D"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T11:56:34Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "77268B63-FFFF-458A-8A93-3D0BF21AC258"
+          },
+          "id": {
+            "rawValue": "E294750C-5CB3-4F7E-B605-7EE079EF4A38"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T12:00:25Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "77268B63-FFFF-458A-8A93-3D0BF21AC258"
+          },
+          "id": {
+            "rawValue": "746B3047-A4FB-4516-A7CD-077DD15E4484"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T12:04:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "2CBC5CDB-286F-4DF9-8E0F-38DAC8B8D436"
+          },
+          "id": {
+            "rawValue": "FE7D8983-404A-426A-B321-9E7347E9E26C"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T12:08:08Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "2CBC5CDB-286F-4DF9-8E0F-38DAC8B8D436"
+          },
+          "id": {
+            "rawValue": "749930AF-CC92-4262-99F8-F02E2F9B6200"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T12:12:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "2CBC5CDB-286F-4DF9-8E0F-38DAC8B8D436"
+          },
+          "id": {
+            "rawValue": "F5C14BFA-020F-4806-BC18-E512661CAFD9"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T12:15:51Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "FF2F3F9D-DA81-49D2-BE14-776D74D94A16"
+          },
+          "id": {
+            "rawValue": "BD9A4E75-378A-4DF6-8D72-A62212BF7EBF"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T12:19:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "FF2F3F9D-DA81-49D2-BE14-776D74D94A16"
+          },
+          "id": {
+            "rawValue": "F1F8BE67-0BAA-4FF8-9FC7-76E3C344D1C3"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T12:23:34Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "FF2F3F9D-DA81-49D2-BE14-776D74D94A16"
+          },
+          "id": {
+            "rawValue": "08F0DCB1-3CF7-426F-AEEC-A95B870EA4CA"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T12:27:25Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "8C75EAC4-97CC-4595-9BA1-C2DDE3D72CF1"
+          },
+          "id": {
+            "rawValue": "16E49682-6C9F-4DA4-A0BC-60F2AA48760C"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T12:31:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "8C75EAC4-97CC-4595-9BA1-C2DDE3D72CF1"
+          },
+          "id": {
+            "rawValue": "64C61A48-4724-450D-B5F6-E7D7338842DA"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-24T12:35:08Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-24T11:45:00Z",
+      "template": {
+        "id": "E729A2BE-D068-40DF-BFEB-99145FE26F86",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "89678151-E112-4D89-A895-AADFDB8191F0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "89678151-E112-4D89-A895-AADFDB8191F0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "89678151-E112-4D89-A895-AADFDB8191F0"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "77268B63-FFFF-458A-8A93-3D0BF21AC258"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "77268B63-FFFF-458A-8A93-3D0BF21AC258"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "77268B63-FFFF-458A-8A93-3D0BF21AC258"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2CBC5CDB-286F-4DF9-8E0F-38DAC8B8D436"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2CBC5CDB-286F-4DF9-8E0F-38DAC8B8D436"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2CBC5CDB-286F-4DF9-8E0F-38DAC8B8D436"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "FF2F3F9D-DA81-49D2-BE14-776D74D94A16"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "FF2F3F9D-DA81-49D2-BE14-776D74D94A16"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "FF2F3F9D-DA81-49D2-BE14-776D74D94A16"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "8C75EAC4-97CC-4595-9BA1-C2DDE3D72CF1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "8C75EAC4-97CC-4595-9BA1-C2DDE3D72CF1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "8C75EAC4-97CC-4595-9BA1-C2DDE3D72CF1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "B0FA39A5-C63F-406B-955A-2CA1D87C2289"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "B0FA39A5-C63F-406B-955A-2CA1D87C2289"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "B0FA39A5-C63F-406B-955A-2CA1D87C2289"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "030AF49C-9BD1-41D0-AD59-B12153BC34B5"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "030AF49C-9BD1-41D0-AD59-B12153BC34B5"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "030AF49C-9BD1-41D0-AD59-B12153BC34B5"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-25T13:07:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "D448600A-760B-40D1-88EF-527E2D167D94"
+      },
+      "lifecycle": "completed",
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "08FE4EBF-1B59-4125-8E13-EB4E69FAA1F1"
+          },
+          "id": {
+            "rawValue": "DEAC9EA0-CE2F-4E22-A3E6-C37B877A6F6B"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:08:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "08FE4EBF-1B59-4125-8E13-EB4E69FAA1F1"
+          },
+          "id": {
+            "rawValue": "4B63A097-3FE4-4CC1-BD47-C38E6C8938AF"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:11:28Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "08FE4EBF-1B59-4125-8E13-EB4E69FAA1F1"
+          },
+          "id": {
+            "rawValue": "925B185A-F7AC-4A58-988C-2F25D73046A2"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:14:56Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5030CE71-F188-40AC-ADA2-C56619BAD3EB"
+          },
+          "id": {
+            "rawValue": "07AD0A82-B4C3-4FE8-BC86-C5F8086E4D9C"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:18:24Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5030CE71-F188-40AC-ADA2-C56619BAD3EB"
+          },
+          "id": {
+            "rawValue": "75C05B41-2E11-428B-AF5C-61B44C6218AE"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:21:52Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5030CE71-F188-40AC-ADA2-C56619BAD3EB"
+          },
+          "id": {
+            "rawValue": "FA7DD856-492C-404D-BA0F-D37BD009FFA3"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:25:21Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "A7B56F56-254B-4820-A50C-325213895486"
+          },
+          "id": {
+            "rawValue": "71392B25-D4DB-46DD-AB2C-DD722B5BD552"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:28:49Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "A7B56F56-254B-4820-A50C-325213895486"
+          },
+          "id": {
+            "rawValue": "F3950BB9-4E59-42B7-A12E-1B275FD2D0F0"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:32:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "A7B56F56-254B-4820-A50C-325213895486"
+          },
+          "id": {
+            "rawValue": "C74CB2F2-036F-48B5-9165-D5CCA1508852"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:35:45Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "8E7246A7-D0A6-43C4-8905-A6BDBB41A31F"
+          },
+          "id": {
+            "rawValue": "4C829E60-B855-49F5-90CC-E44271E9899E"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:39:14Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "8E7246A7-D0A6-43C4-8905-A6BDBB41A31F"
+          },
+          "id": {
+            "rawValue": "E172BFAC-60B9-4EB2-9012-84912957A307"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:42:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "8E7246A7-D0A6-43C4-8905-A6BDBB41A31F"
+          },
+          "id": {
+            "rawValue": "72ED1C6B-F71A-480C-A052-60CA695CC237"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:46:10Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "931AE665-59B4-4C73-87BF-BFA98D006055"
+          },
+          "id": {
+            "rawValue": "0483FC96-E4D7-4DD6-87FE-155FE6E4259F"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:49:38Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "931AE665-59B4-4C73-87BF-BFA98D006055"
+          },
+          "id": {
+            "rawValue": "A9FACD2E-719A-46E4-9255-BE49150F91E4"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:53:07Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "931AE665-59B4-4C73-87BF-BFA98D006055"
+          },
+          "id": {
+            "rawValue": "4113086E-4A20-4508-B33D-03D17C50A184"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T12:56:35Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "B3876666-8966-4045-952D-6C74D58A7892"
+          },
+          "id": {
+            "rawValue": "C1B261C4-C1A4-446A-A67C-F0A89B8B6DDC"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T13:00:03Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "B3876666-8966-4045-952D-6C74D58A7892"
+          },
+          "id": {
+            "rawValue": "4776A1F0-E1C9-409C-9AC4-DC9E800D8544"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-25T13:03:31Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-25T12:08:00Z",
+      "template": {
+        "id": "D0856B51-536F-436E-9066-50A4F834F827",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "08FE4EBF-1B59-4125-8E13-EB4E69FAA1F1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "08FE4EBF-1B59-4125-8E13-EB4E69FAA1F1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "08FE4EBF-1B59-4125-8E13-EB4E69FAA1F1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5030CE71-F188-40AC-ADA2-C56619BAD3EB"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5030CE71-F188-40AC-ADA2-C56619BAD3EB"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5030CE71-F188-40AC-ADA2-C56619BAD3EB"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "A7B56F56-254B-4820-A50C-325213895486"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "A7B56F56-254B-4820-A50C-325213895486"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "A7B56F56-254B-4820-A50C-325213895486"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "8E7246A7-D0A6-43C4-8905-A6BDBB41A31F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "8E7246A7-D0A6-43C4-8905-A6BDBB41A31F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "8E7246A7-D0A6-43C4-8905-A6BDBB41A31F"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "931AE665-59B4-4C73-87BF-BFA98D006055"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "931AE665-59B4-4C73-87BF-BFA98D006055"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "931AE665-59B4-4C73-87BF-BFA98D006055"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "B3876666-8966-4045-952D-6C74D58A7892"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "B3876666-8966-4045-952D-6C74D58A7892"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "B3876666-8966-4045-952D-6C74D58A7892"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4997AC05-6AEF-4613-8BC0-6CBB0A6E97DD"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4997AC05-6AEF-4613-8BC0-6CBB0A6E97DD"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "4997AC05-6AEF-4613-8BC0-6CBB0A6E97DD"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-26T13:29:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "B947B856-8880-4A11-8DA5-46EB9B0FB572"
+      },
+      "lifecycle": "completed",
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "FFA9983B-F22D-4959-AFE2-E255BA7AC472"
+          },
+          "id": {
+            "rawValue": "D44487C6-842C-4CCB-A8E5-C0A172F8C19C"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:11:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "FFA9983B-F22D-4959-AFE2-E255BA7AC472"
+          },
+          "id": {
+            "rawValue": "6242F40F-C614-4667-AD9E-1A4D22777437"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:14:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "FFA9983B-F22D-4959-AFE2-E255BA7AC472"
+          },
+          "id": {
+            "rawValue": "CF9FEE24-7EA5-4430-A359-9F445079437D"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:18:25Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "AA9CC57C-8900-4852-A59B-7B1F7854D6D8"
+          },
+          "id": {
+            "rawValue": "A6E44A46-0AB9-4E2F-AD83-4766379D04A1"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:22:08Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "AA9CC57C-8900-4852-A59B-7B1F7854D6D8"
+          },
+          "id": {
+            "rawValue": "86888DA3-6693-47EC-A6BD-3988D1EEFC0C"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:25:51Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "AA9CC57C-8900-4852-A59B-7B1F7854D6D8"
+          },
+          "id": {
+            "rawValue": "CECE8643-9B7C-4CE0-A7D9-774191F30A1F"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:29:34Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "2F09C534-97D9-4EF8-99C2-B2D3D0727FF9"
+          },
+          "id": {
+            "rawValue": "0D29B140-E047-413B-826C-C539E5C3DDDE"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:33:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "2F09C534-97D9-4EF8-99C2-B2D3D0727FF9"
+          },
+          "id": {
+            "rawValue": "7D4D8C62-0D72-4D66-8427-FA2DB64B68F4"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:37:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "2F09C534-97D9-4EF8-99C2-B2D3D0727FF9"
+          },
+          "id": {
+            "rawValue": "A1F21CC3-C4FB-4DC3-B194-3990B67D84B2"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:40:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5330007E-FA6C-4B51-A535-7EAB98C4FD54"
+          },
+          "id": {
+            "rawValue": "BF447454-892F-4C51-B5D6-9A8F840DB0CB"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:44:25Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5330007E-FA6C-4B51-A535-7EAB98C4FD54"
+          },
+          "id": {
+            "rawValue": "13717725-5B1D-427C-8D70-DE9DC8C93163"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:48:08Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5330007E-FA6C-4B51-A535-7EAB98C4FD54"
+          },
+          "id": {
+            "rawValue": "8A9908EC-6920-41B6-8B02-0AFC58917D05"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:51:51Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "C9E366E4-4645-4F43-B4C6-D637FC52632D"
+          },
+          "id": {
+            "rawValue": "B37A7E12-3718-462C-9411-6E9FB33CF791"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:55:34Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "C9E366E4-4645-4F43-B4C6-D637FC52632D"
+          },
+          "id": {
+            "rawValue": "20CA0440-08C4-4135-8FC6-BC9D8ECF269E"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T12:59:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "C9E366E4-4645-4F43-B4C6-D637FC52632D"
+          },
+          "id": {
+            "rawValue": "AD18EF36-CD63-4D46-B006-1940CFA15B68"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T13:03:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "9C1331A7-3C62-46C7-8FB9-D51B8EBC1F38"
+          },
+          "id": {
+            "rawValue": "28511EEC-1631-444F-8B71-2A480FB8AD94"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T13:06:42Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "9C1331A7-3C62-46C7-8FB9-D51B8EBC1F38"
+          },
+          "id": {
+            "rawValue": "2879D399-20AA-487B-9044-92E11C0ADB4D"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T13:10:25Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "9C1331A7-3C62-46C7-8FB9-D51B8EBC1F38"
+          },
+          "id": {
+            "rawValue": "72A86945-18FC-4FCB-A905-2A7FE9A034BB"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T13:14:08Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5704DC83-F68E-428A-8ACC-D520E0C8E3E2"
+          },
+          "id": {
+            "rawValue": "F11D37E4-F0BC-4AFA-904E-4BCE65926BDE"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T13:17:51Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5704DC83-F68E-428A-8ACC-D520E0C8E3E2"
+          },
+          "id": {
+            "rawValue": "CFFCB559-489A-4506-B673-15C1C5ADC05D"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T13:21:34Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "5704DC83-F68E-428A-8ACC-D520E0C8E3E2"
+          },
+          "id": {
+            "rawValue": "2BBAB46D-6A25-4286-BC5E-46B87312F9D2"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-26T13:25:17Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-26T12:11:00Z",
+      "substitutions": [
+        {
+          "date": "2026-11-26T12:11:00Z",
+          "original": {
+            "rawValue": "FFA9983B-F22D-4959-AFE2-E255BA7AC472"
+          },
+          "reason": "occupied",
+          "replacement": {
+            "rawValue": "26D963D6-8220-4125-8D1D-CDDD715A82EE"
+          }
+        }
+      ],
+      "template": {
+        "id": "5A0B48BE-E4C6-4293-B79B-FB2D5F7385B5",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "FFA9983B-F22D-4959-AFE2-E255BA7AC472"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "FFA9983B-F22D-4959-AFE2-E255BA7AC472"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "FFA9983B-F22D-4959-AFE2-E255BA7AC472"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "AA9CC57C-8900-4852-A59B-7B1F7854D6D8"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "AA9CC57C-8900-4852-A59B-7B1F7854D6D8"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "AA9CC57C-8900-4852-A59B-7B1F7854D6D8"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2F09C534-97D9-4EF8-99C2-B2D3D0727FF9"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2F09C534-97D9-4EF8-99C2-B2D3D0727FF9"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "2F09C534-97D9-4EF8-99C2-B2D3D0727FF9"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5330007E-FA6C-4B51-A535-7EAB98C4FD54"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5330007E-FA6C-4B51-A535-7EAB98C4FD54"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5330007E-FA6C-4B51-A535-7EAB98C4FD54"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "C9E366E4-4645-4F43-B4C6-D637FC52632D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "C9E366E4-4645-4F43-B4C6-D637FC52632D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "C9E366E4-4645-4F43-B4C6-D637FC52632D"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "9C1331A7-3C62-46C7-8FB9-D51B8EBC1F38"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "9C1331A7-3C62-46C7-8FB9-D51B8EBC1F38"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "9C1331A7-3C62-46C7-8FB9-D51B8EBC1F38"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5704DC83-F68E-428A-8ACC-D520E0C8E3E2"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5704DC83-F68E-428A-8ACC-D520E0C8E3E2"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "5704DC83-F68E-428A-8ACC-D520E0C8E3E2"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    },
+    {
+      "endedAt": "2026-11-27T12:55:00Z",
+      "healthRecording": {
+        "state": "saved"
+      },
+      "id": {
+        "rawValue": "265FDE37-1AF8-4C5F-A0AF-B1303BFF3C67"
+      },
+      "lifecycle": "completed",
+      "sets": [
+        {
+          "exerciseID": {
+            "rawValue": "E724A30B-B1B6-40D8-93BA-48F369B611CC"
+          },
+          "id": {
+            "rawValue": "9D7C45A0-92F3-483F-8765-7D8BDD729AFE"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T11:38:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "E724A30B-B1B6-40D8-93BA-48F369B611CC"
+          },
+          "id": {
+            "rawValue": "C9B8B8A3-93F3-48A7-AE26-6B1B80D3EAA0"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T11:41:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "E724A30B-B1B6-40D8-93BA-48F369B611CC"
+          },
+          "id": {
+            "rawValue": "0CC264CD-FFB9-4374-B858-A7E668E02D33"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T11:45:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "387958FA-BA5B-4C6F-BF52-CEA97E1C5873"
+          },
+          "id": {
+            "rawValue": "2BFC318F-199A-4BE0-80B0-DAECF3E194C5"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T11:49:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "387958FA-BA5B-4C6F-BF52-CEA97E1C5873"
+          },
+          "id": {
+            "rawValue": "57E1662C-46C4-422D-A639-5455D704AE44"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T11:52:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "387958FA-BA5B-4C6F-BF52-CEA97E1C5873"
+          },
+          "id": {
+            "rawValue": "5DCC3A86-693B-4F58-9CBB-B3E57A9F5678"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T11:56:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "75BC94C1-A5A2-447B-8C0E-DFD2B8313830"
+          },
+          "id": {
+            "rawValue": "3318EA77-324B-4400-872A-A9B296AC3116"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:00:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "75BC94C1-A5A2-447B-8C0E-DFD2B8313830"
+          },
+          "id": {
+            "rawValue": "57835A00-FA55-4FE1-8D7A-CBACEF27DF88"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:03:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "75BC94C1-A5A2-447B-8C0E-DFD2B8313830"
+          },
+          "id": {
+            "rawValue": "B406FC8C-5013-4194-BAD4-0E7E3F1BA408"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:07:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "AD2E667E-7158-4257-9203-B1A090328E06"
+          },
+          "id": {
+            "rawValue": "BEFBADC7-128C-47A9-8069-E8C22D46A888"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:11:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "AD2E667E-7158-4257-9203-B1A090328E06"
+          },
+          "id": {
+            "rawValue": "953C9466-1FAD-4D2A-AB00-462011933A2C"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:14:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "AD2E667E-7158-4257-9203-B1A090328E06"
+          },
+          "id": {
+            "rawValue": "5582575E-6C49-4D1A-A9BA-9167C88C1344"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:18:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "0FBF29A7-F404-4731-B19E-FE2AD2AF91E1"
+          },
+          "id": {
+            "rawValue": "0D24D10F-AFB5-4C44-B2F0-6E89661F9DD0"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:22:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "0FBF29A7-F404-4731-B19E-FE2AD2AF91E1"
+          },
+          "id": {
+            "rawValue": "0B9295F0-93BB-4CF1-A498-6C64C25271B4"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:25:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "0FBF29A7-F404-4731-B19E-FE2AD2AF91E1"
+          },
+          "id": {
+            "rawValue": "E8D1634D-6F92-47FD-A2EC-F5A9D57F849A"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:29:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "40E027CA-87DD-4B46-BA6D-B524C07C8178"
+          },
+          "id": {
+            "rawValue": "4E0298FD-6FE9-4310-915F-3FBA9C42CBC8"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:33:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "40E027CA-87DD-4B46-BA6D-B524C07C8178"
+          },
+          "id": {
+            "rawValue": "3ECBE0EE-81CF-4E6E-A0A1-18D039A9A62E"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:36:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "40E027CA-87DD-4B46-BA6D-B524C07C8178"
+          },
+          "id": {
+            "rawValue": "67EFA241-CD45-49FE-AD2C-C2B1B9F671D9"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:40:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "7C5A0E12-9667-442E-BA24-266F3C1832BD"
+          },
+          "id": {
+            "rawValue": "C5E70867-FB1C-4185-BBB9-4456DD9F33E7"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:44:00Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "7C5A0E12-9667-442E-BA24-266F3C1832BD"
+          },
+          "id": {
+            "rawValue": "E403E3D3-B5DF-4778-A43F-1FABC8B67D7F"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:47:40Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        },
+        {
+          "exerciseID": {
+            "rawValue": "7C5A0E12-9667-442E-BA24-266F3C1832BD"
+          },
+          "id": {
+            "rawValue": "A48B7D3E-4F04-4B7C-8B96-1154B3767B77"
+          },
+          "lifecycle": "completed",
+          "performedAt": "2026-11-27T12:51:20Z",
+          "reps": 8,
+          "unit": "kilograms",
+          "weight": 40
+        }
+      ],
+      "startedAt": "2026-11-27T11:38:00Z",
+      "substitutions": [
+        {
+          "date": "2026-11-27T11:38:00Z",
+          "original": {
+            "rawValue": "E724A30B-B1B6-40D8-93BA-48F369B611CC"
+          },
+          "reason": "occupied",
+          "replacement": {
+            "rawValue": "6A1730E0-A9FA-4504-A5A0-6631E098E854"
+          }
+        }
+      ],
+      "template": {
+        "id": "E55ED7C6-4309-4E79-BEAB-7CB6F5E4D00A",
+        "plannedSets": [
+          {
+            "exerciseID": {
+              "rawValue": "E724A30B-B1B6-40D8-93BA-48F369B611CC"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "E724A30B-B1B6-40D8-93BA-48F369B611CC"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "E724A30B-B1B6-40D8-93BA-48F369B611CC"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "387958FA-BA5B-4C6F-BF52-CEA97E1C5873"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "387958FA-BA5B-4C6F-BF52-CEA97E1C5873"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "387958FA-BA5B-4C6F-BF52-CEA97E1C5873"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "75BC94C1-A5A2-447B-8C0E-DFD2B8313830"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "75BC94C1-A5A2-447B-8C0E-DFD2B8313830"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "75BC94C1-A5A2-447B-8C0E-DFD2B8313830"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "AD2E667E-7158-4257-9203-B1A090328E06"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "AD2E667E-7158-4257-9203-B1A090328E06"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "AD2E667E-7158-4257-9203-B1A090328E06"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "0FBF29A7-F404-4731-B19E-FE2AD2AF91E1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "0FBF29A7-F404-4731-B19E-FE2AD2AF91E1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "0FBF29A7-F404-4731-B19E-FE2AD2AF91E1"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "40E027CA-87DD-4B46-BA6D-B524C07C8178"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "40E027CA-87DD-4B46-BA6D-B524C07C8178"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "40E027CA-87DD-4B46-BA6D-B524C07C8178"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "7C5A0E12-9667-442E-BA24-266F3C1832BD"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "7C5A0E12-9667-442E-BA24-266F3C1832BD"
+            },
+            "prescription": {}
+          },
+          {
+            "exerciseID": {
+              "rawValue": "7C5A0E12-9667-442E-BA24-266F3C1832BD"
+            },
+            "prescription": {}
+          }
+        ],
+        "title": "Sesión"
+      }
+    }
+  ]
+}
